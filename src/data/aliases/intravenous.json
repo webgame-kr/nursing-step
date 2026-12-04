@@ -1,0 +1,106 @@
+{
+  "domain": "정맥주사·주입펌프",
+  "groups": [
+    { "id": "iv.fluid", "label": "수액", "terms": ["수액", "수액백", "수액팩", "수액병"] },
+    { "id": "iv.bag", "label": "수액백", "terms": ["수액백", "수액 백", "수액bag", "수액팩", "수액 팩", "수액봉지", "iv*bag"] },
+    {
+      "id": "iv.set",
+      "label": "수액세트",
+      "terms": ["수액세트", "수액 세트", "수액셋트", "수액set", "수액*세트", "iv*set", "주입*세트", "수액라인", "수액 라인", "수액줄", "수액 줄", "수액관", "주입관"],
+      "note": "수액세트(튜브 포함). 조절기는 iv.clamp로 따로 본다."
+    },
+    {
+      "id": "iv.clamp",
+      "label": "수액세트 조절기(clamp)",
+      "terms": ["조절기", "clamp", "클램프", "롤러*클램프", "roller*clamp"],
+      "note": "무엇을 열고 잠그는지 확인하려고 iv.open/iv.close와 함께 쓴다."
+    },
+    {
+      "id": "iv.close",
+      "label": "잠근다(조절기)",
+      "terms": ["잠그", "잠근", "잠가", "잠금", "잠갔", "잠기", "닫"],
+      "distinctFrom": ["iv.open"]
+    },
+    {
+      "id": "iv.open",
+      "label": "연다·푼다(조절기)",
+      "terms": ["열고", "연다", "열어", "열기", "열린", "열", "오픈", "open", "풀어", "푼다", "풀고", "개방"],
+      "distinctFrom": ["iv.close"],
+      "note": "'열'·'개방'은 짧거나 다른 뜻(개방성)이 있으므로 반드시 {iv.clamp}와 묶어 쓴다."
+    },
+    { "id": "iv.stopper", "label": "수액 고무마개", "terms": ["고무마개", "고무 마개", "고무*마개", "마개", "주입구", "고무*뚜껑"] },
+    { "id": "iv.spike", "label": "삽입침(spike)", "terms": ["삽입침", "spike", "스파이크"] },
+    { "id": "iv.aseptic", "label": "무균적으로", "terms": ["무균적", "무균", "멸균적", "aseptic"] },
+    { "id": "iv.drip-chamber", "label": "점적통(drip chamber)", "terms": ["점적통", "drip*chamber", "드립*챔버", "점적*챔버", "챔버", "점적관"] },
+    { "id": "iv.fill", "label": "채운다", "terms": ["채우", "채운", "채워", "채움", "차도록", "차게", "찰때까지"] },
+    { "id": "iv.pole", "label": "수액걸대(IV pole)", "terms": ["수액걸대", "수액 걸대", "걸대", "iv*pole", "폴대", "pole", "수액대"] },
+    { "id": "iv.air", "label": "공기", "terms": ["공기", "기포", "에어", "air"] },
+    {
+      "id": "iv.pump",
+      "label": "주입펌프(Infusion pump)",
+      "terms": ["infusion*pump", "인퓨전*펌프", "주입펌프", "주입 펌프", "수액펌프", "수액 펌프", "syringe*pump", "시린지*펌프", "실린지*펌프", "펌프", "pump"]
+    },
+    { "id": "iv.tourniquet", "label": "지혈대", "terms": ["지혈대", "tourniquet", "토니켓", "투니켓", "토니퀫", "토니켙"] },
+    {
+      "id": "iv.catheter",
+      "label": "혈관 카테터",
+      "terms": ["카테터", "catheter", "카테타", "캐뉼라", "cannula", "vinca", "빈카"],
+      "distinctFrom": ["iv.stylet"],
+      "note": "카테터(남겨 두는 관)와 탐침(빼내는 바늘)은 반대 행동을 받으므로 섞지 않는다."
+    },
+    {
+      "id": "iv.stylet",
+      "label": "탐침(내침)",
+      "terms": ["탐침", "스타일렛", "stylet", "내침", "속침", "유도침", "바늘"],
+      "distinctFrom": ["iv.catheter"]
+    },
+    { "id": "iv.film-dressing", "label": "투명 필름 드레싱", "terms": ["필름*드레싱", "필름드레싱", "투명*드레싱", "투명*필름", "tegaderm", "테가덤", "테가더름"] },
+    { "id": "iv.chlorhexidine", "label": "클로르헥시딘", "terms": ["클로르헥시딘", "chlorhexidine", "클로르헥시딘솜"] },
+    { "id": "iv.label", "label": "라벨", "terms": ["라벨", "레이블", "label", "스티커"] },
+    { "id": "iv.attach", "label": "부착한다", "terms": ["부착", "붙이", "붙인", "붙여", "붙임", "붙힌", "붙혀"] },
+    { "id": "iv.sign", "label": "서명", "terms": ["서명", "사인", "sign"] },
+    { "id": "iv.date", "label": "날짜", "terms": ["날짜", "일자", "날자"] },
+    {
+      "id": "iv.emr",
+      "label": "EMR(전자의무기록)",
+      "terms": ["emr", "전자의무기록", "전자*의무*기록", "전자*간호기록", "전자차트", "전산*기록"],
+      "distinctFrom": ["iv.film-dressing", "iv.label"],
+      "note": "EMR 기록(iv:39), 수액백 라벨(iv:5), 필름드레싱 기록(iv:29)은 서로 다른 기록이다."
+    },
+    {
+      "id": "iv.needle-size",
+      "label": "바늘(카테터) 크기",
+      "terms": ["바늘*크기", "바늘*굵기", "바늘*규격", "바늘*사이즈", "바늘*게이지", "카테터*크기", "카테터*굵기", "카테터*규격", "게이지", "gauge"]
+    },
+    { "id": "iv.swelling", "label": "부종", "terms": ["부종", "붓기", "부기", "부어", "부었", "붓는", "붓고", "부음"] },
+    { "id": "iv.pain", "label": "통증", "terms": ["통증", "아픈", "아프", "아픔"] },
+    { "id": "iv.redness", "label": "발적", "terms": ["발적", "붉어", "붉게", "붉은", "빨개", "빨갛"] },
+    {
+      "id": "iv.sharps",
+      "label": "손상성폐기물 전용 용기",
+      "terms": ["손상성*폐기물", "손상성폐기물", "손상성*용기", "sharps", "주사침*전용*용기", "주사침*폐기*용기"],
+      "distinctFrom": ["iv.general-waste"]
+    },
+    {
+      "id": "iv.general-waste",
+      "label": "일반 의료 폐기물 전용 용기",
+      "terms": ["일반*의료*폐기물", "일반의료폐기물", "일반*폐기물", "의료*폐기물*박스"],
+      "distinctFrom": ["iv.sharps"]
+    },
+    {
+      "id": "iv.drop-rate",
+      "label": "분당 방울 수(gtt/min)",
+      "terms": ["gtt", "분당", "방울"],
+      "distinctFrom": ["iv.hourly-volume"],
+      "note": "주입펌프 설정(시간당 주입량, ml/hr)과 다른 단위다. 단위 정규화로 '분당 N방울'·'방울/분'은 gtt/min이 된다."
+    },
+    {
+      "id": "iv.hourly-volume",
+      "label": "시간당 주입량(ml/hr)",
+      "terms": ["시간당*주입량", "시간당*주입*양", "시간당*용량", "시간당*주입*속도", "시간당*속도", "시간당*투여량", "시간당", "ml/hr"],
+      "distinctFrom": ["iv.drop-rate"],
+      "note": "'시간당 100cc'는 단위 정규화로 '100ml/hr'이 되므로 ml/hr도 넣는다."
+    },
+    { "id": "iv.set-value", "label": "설정한다", "terms": ["설정", "입력", "세팅", "setting", "맞추", "맞춘", "맞춰"] }
+  ]
+}

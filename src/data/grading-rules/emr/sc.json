@@ -1,0 +1,143 @@
+{
+  "skillId": "sc",
+  "version": "2.0.0-draft",
+  "status": "review_required",
+  "orderMatters": false,
+  "fields": [
+    {
+      "fieldId": "patient-name",
+      "sourceLabel": "대상자명",
+      "extraExpressions": [
+        "{pid.name}"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "drug",
+      "sourceLabel": "약명",
+      "extraExpressions": [
+        "약물*이름",
+        "약 이름",
+        "약품명",
+        "투여*약물"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "dose",
+      "sourceLabel": "용량",
+      "extraExpressions": [
+        "투약*용량",
+        "투여*용량",
+        "dose"
+      ],
+      "valueKind": "quantity"
+    },
+    {
+      "fieldId": "route",
+      "sourceLabel": "경로",
+      "extraExpressions": [
+        "투여*경로",
+        "투약*경로",
+        "route"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "time",
+      "sourceLabel": "시간",
+      "extraExpressions": [
+        "투약*시각",
+        "투여*시각",
+        "시각",
+        "투약*시간"
+      ],
+      "valueKind": "time"
+    },
+    {
+      "fieldId": "signature",
+      "sourceLabel": "서명",
+      "extraExpressions": [
+        "사인",
+        "sign",
+        "서명란"
+      ],
+      "valueKind": "signature"
+    },
+    {
+      "fieldId": "prn-purpose",
+      "sourceLabel": "필요시 투약목적",
+      "extraExpressions": [
+        "필요 시*목적",
+        "prn*목적",
+        "투약*목적",
+        "투여*목적"
+      ],
+      "valueKind": "text",
+      "conditionKey": "prn_medication"
+    },
+    {
+      "fieldId": "injection-site",
+      "sourceLabel": "주사부위",
+      "extraExpressions": [
+        "주사*부위",
+        "투여*부위",
+        "주사한*부위"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "patient-response",
+      "sourceLabel": "대상자의 반응",
+      "extraExpressions": [
+        "{pt.patient}*반응",
+        "반응*관찰",
+        "투약*후*반응"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "not-given-reason",
+      "sourceLabel": "투약 못한 이유",
+      "extraExpressions": [
+        "투약*못",
+        "투여*못",
+        "미투약",
+        "투약*안*한*이유",
+        "투약하지*못"
+      ],
+      "valueKind": "text",
+      "conditionKey": "medication_not_given"
+    },
+    {
+      "fieldId": "glucose-result",
+      "sourceLabel": "혈당측정결과",
+      "extraExpressions": [
+        "혈당*결과",
+        "혈당*수치",
+        "혈당*측정*결과",
+        "혈당측정치",
+        "bst*결과",
+        "bst"
+      ],
+      "valueKind": "quantity",
+      "conditionKey": "glucose_measured"
+    },
+    {
+      "fieldId": "insulin-dose",
+      "sourceLabel": "인슐린 투여량",
+      "extraExpressions": [
+        "인슐린*양",
+        "인슐린*용량",
+        "인슐린*단위"
+      ],
+      "valueKind": "quantity",
+      "conditionKey": "glucose_measured"
+    }
+  ],
+  "reviewNotes": [
+    "항목 이름과 별칭 원본은 src/data/emr/sc.json(fieldRules)에 있다. 이 파일은 채점용 표현과 값 종류만 덧붙인다.",
+    "별칭은 모두 교수 검토 전 초안이다(원본 status: draft_aliases_review_required).",
+    "원문이 기록 순서를 요구하지 않아 순서는 채점하지 않는다."
+  ]
+}

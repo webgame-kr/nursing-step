@@ -1,0 +1,1175 @@
+{
+  "id:2": {
+    "requiredConcepts": [
+      {
+        "label": "투약처방 확인",
+        "acceptedExpressions": [
+          "투약처방",
+          "처방"
+        ]
+      },
+      {
+        "label": "투약원칙(5 rights)",
+        "acceptedExpressions": [
+          "투약원칙",
+          "5 rights",
+          "5 right",
+          "투약 원칙",
+          "5가지 원칙",
+          "5원칙"
+        ]
+      },
+      {
+        "label": "대상자 등록번호",
+        "acceptedExpressions": [
+          "등록번호"
+        ]
+      },
+      {
+        "label": "대상자명",
+        "acceptedExpressions": [
+          "대상자명",
+          "대상자 이름",
+          "환자명",
+          "환자 이름",
+          "이름"
+        ]
+      },
+      {
+        "label": "약명",
+        "acceptedExpressions": [
+          "약명",
+          "약물명",
+          "약 이름",
+          "약물 이름"
+        ]
+      },
+      {
+        "label": "용량",
+        "acceptedExpressions": [
+          "용량",
+          "투여량"
+        ]
+      },
+      {
+        "label": "투여경로",
+        "acceptedExpressions": [
+          "투여경로",
+          "경로"
+        ]
+      },
+      {
+        "label": "시간",
+        "acceptedExpressions": [
+          "시간"
+        ]
+      },
+      {
+        "label": "확인",
+        "acceptedExpressions": [
+          "확인"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 속 예시(투약카드 또는 컴퓨터 출력물)는 필수로 두지 않음."
+  },
+  "id:3": {
+    "requiredConcepts": [
+      {
+        "label": "주사기로",
+        "acceptedExpressions": [
+          "주사기"
+        ]
+      },
+      {
+        "label": "주사용 증류수(또는 생리식염수)",
+        "acceptedExpressions": [
+          "증류수",
+          "생리식염수",
+          "식염수",
+          "normal saline"
+        ]
+      },
+      {
+        "label": "앰플에서 빼냄",
+        "acceptedExpressions": [
+          "앰플에서 빼",
+          "앰플*빼",
+          "앰플*뽑",
+          "앰플*재",
+          "앰풀*빼"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "증류수 5ml",
+        "unit": "ml",
+        "value": 5
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 속 기준(바이알 1g)은 필수로 두지 않음. 희석 수치는 학교 자료 기준(skill notes)."
+  },
+  "id:4": {
+    "requiredConcepts": [
+      {
+        "label": "바이알",
+        "acceptedExpressions": [
+          "바이알",
+          "vial"
+        ]
+      },
+      {
+        "label": "고무마개",
+        "acceptedExpressions": [
+          "고무마개",
+          "고무 마개",
+          "마개"
+        ]
+      },
+      {
+        "label": "알코올 솜",
+        "acceptedExpressions": [
+          "알코올 솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "닦음",
+        "acceptedExpressions": [
+          "닦",
+          "소독"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:5": {
+    "requiredConcepts": [
+      {
+        "label": "바이알",
+        "acceptedExpressions": [
+          "바이알",
+          "vial"
+        ]
+      },
+      {
+        "label": "증류수(또는 생리식염수)",
+        "acceptedExpressions": [
+          "증류수",
+          "생리식염수",
+          "식염수",
+          "normal saline"
+        ]
+      },
+      {
+        "label": "멸균적으로",
+        "acceptedExpressions": [
+          "멸균적으로",
+          "멸균적",
+          "무균적",
+          "무균"
+        ]
+      },
+      {
+        "label": "주입",
+        "acceptedExpressions": [
+          "주입",
+          "넣"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "증류수 5mL",
+        "unit": "ml",
+        "value": 5
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 속 농도(1000mg/5mL, 200mg/mL)와 참고 혼합량(0.5g/V-2.5mL 등)은 필수로 두지 않음. 필요하면 강사가 추가."
+  },
+  "id:6": {
+    "requiredConcepts": [
+      {
+        "label": "분말이 완전히 녹을 때까지",
+        "acceptedExpressions": [
+          "완전히 녹",
+          "완전히*녹",
+          "완전히*용해",
+          "다 녹",
+          "완전 용해"
+        ]
+      },
+      {
+        "label": "기포가 생기지 않게",
+        "acceptedExpressions": [
+          "기포가 생기지 않",
+          "기포*생기지 않",
+          "기포*없",
+          "기포*안 생",
+          "거품*생기지 않",
+          "거품*없",
+          "거품*안 생"
+        ]
+      },
+      {
+        "label": "조심스럽게",
+        "acceptedExpressions": [
+          "조심스럽게",
+          "조심",
+          "부드럽게",
+          "살살"
+        ]
+      },
+      {
+        "label": "흔듦",
+        "acceptedExpressions": [
+          "흔든",
+          "흔들"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "세게 흔든다",
+      "강하게 흔든다",
+      "세게 흔들어 준다"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:7": {
+    "requiredConcepts": [
+      {
+        "label": "고무마개",
+        "acceptedExpressions": [
+          "고무마개",
+          "고무 마개",
+          "마개"
+        ]
+      },
+      {
+        "label": "알코올 솜",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "다시 닦음",
+        "acceptedExpressions": [
+          "다시 닦",
+          "다시*닦",
+          "다시*소독",
+          "재소독",
+          "한번 더*닦",
+          "한 번 더*닦"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:8": {
+    "requiredConcepts": [
+      {
+        "label": "1mL 주사기",
+        "acceptedExpressions": [
+          "1ml 주사기",
+          "1ml*주사기"
+        ]
+      },
+      {
+        "label": "바이알에서 빼냄",
+        "acceptedExpressions": [
+          "바이알*빼",
+          "바이알*뽑",
+          "바이알*재"
+        ]
+      },
+      {
+        "label": "희석",
+        "acceptedExpressions": [
+          "희석"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "0.1mL",
+        "unit": "ml",
+        "value": 0.1
+      },
+      {
+        "label": "총량 1mL",
+        "unit": "ml",
+        "value": 1
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 속 결과 농도(20mg/mL)는 필수로 두지 않음. 필요하면 강사가 추가."
+  },
+  "id:9": {
+    "requiredConcepts": [
+      {
+        "label": "0.9mL는 버림",
+        "acceptedExpressions": [
+          "버리",
+          "버린",
+          "폐기",
+          "버려"
+        ]
+      },
+      {
+        "label": "다시 희석",
+        "acceptedExpressions": [
+          "희석"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "버리는 양 0.9mL",
+        "unit": "ml",
+        "value": 0.9
+      },
+      {
+        "label": "남기는 양 0.1mL",
+        "unit": "ml",
+        "value": 0.1
+      },
+      {
+        "label": "총량 1mL",
+        "unit": "ml",
+        "value": 1
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 속 결과 농도(2mg/mL)는 필수로 두지 않음."
+  },
+  "id:10": {
+    "requiredConcepts": [
+      {
+        "label": "트레이",
+        "acceptedExpressions": [
+          "트레이",
+          "tray"
+        ]
+      },
+      {
+        "label": "투약카드 라벨",
+        "acceptedExpressions": [
+          "투약카드 라벨",
+          "라벨",
+          "레이블",
+          "label"
+        ]
+      },
+      {
+        "label": "약물이 든 주사기",
+        "acceptedExpressions": [
+          "주사기"
+        ]
+      },
+      {
+        "label": "알코올 솜",
+        "acceptedExpressions": [
+          "알코올 솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "준비",
+        "acceptedExpressions": [
+          "준비"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:11": {
+    "requiredConcepts": [
+      {
+        "label": "간호사 자신 소개",
+        "acceptedExpressions": [
+          "자신을 소개",
+          "자기소개",
+          "자기 소개",
+          "본인*소개",
+          "소개"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:13": {
+    "requiredConcepts": [
+      {
+        "label": "개방형 질문",
+        "acceptedExpressions": [
+          "개방형으로 질문",
+          "개방형*질문",
+          "열린 질문",
+          "열린*질문"
+        ]
+      },
+      {
+        "label": "대상자 이름",
+        "acceptedExpressions": [
+          "이름",
+          "성함",
+          "대상자명",
+          "환자명"
+        ]
+      },
+      {
+        "label": "등록번호",
+        "acceptedExpressions": [
+          "등록번호"
+        ]
+      },
+      {
+        "label": "환자확인팔찌",
+        "acceptedExpressions": [
+          "환자확인팔찌",
+          "확인팔찌",
+          "팔찌",
+          "인식밴드"
+        ]
+      },
+      {
+        "label": "약카드",
+        "acceptedExpressions": [
+          "약카드",
+          "투약카드",
+          "약 카드"
+        ]
+      },
+      {
+        "label": "대조하여 확인",
+        "acceptedExpressions": [
+          "대조",
+          "비교하여 확인",
+          "맞춰*확인"
+        ]
+      },
+      {
+        "label": "무의식 대상자",
+        "acceptedExpressions": [
+          "무의식",
+          "의식이 없는"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "단서(무의식 대상자의 경우 팔찌와 카드로 확인)도 원문에 있어 필수로 넣음. 너무 엄격하면 무의식 개념을 빼도 됨."
+  },
+  "id:14": {
+    "requiredConcepts": [
+      {
+        "label": "피내주사",
+        "acceptedExpressions": [
+          "피내주사",
+          "피내 주사",
+          "피부반응검사",
+          "피부 반응 검사"
+        ]
+      },
+      {
+        "label": "목적",
+        "acceptedExpressions": [
+          "목적"
+        ]
+      },
+      {
+        "label": "절차",
+        "acceptedExpressions": [
+          "절차",
+          "방법",
+          "과정"
+        ]
+      },
+      {
+        "label": "설명",
+        "acceptedExpressions": [
+          "설명"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:15": {
+    "requiredConcepts": [
+      {
+        "label": "피내주사 부위 선택",
+        "acceptedExpressions": [
+          "부위를 선택",
+          "부위*선택",
+          "부위*결정",
+          "부위*정한",
+          "부위*고른"
+        ]
+      },
+      {
+        "label": "전완의 내측면",
+        "acceptedExpressions": [
+          "전완의 내측면",
+          "전완*내측",
+          "전완*안쪽",
+          "아래팔*안쪽",
+          "팔*안쪽"
+        ]
+      },
+      {
+        "label": "침대 바닥면이나 침상 밑 탁자",
+        "acceptedExpressions": [
+          "침대",
+          "침상",
+          "탁자",
+          "over-bed table",
+          "오버베드",
+          "테이블"
+        ]
+      },
+      {
+        "label": "팔을 바로 펴서 얹음",
+        "acceptedExpressions": [
+          "펴서 얹",
+          "펴서*얹",
+          "펴서*올",
+          "펴*올려",
+          "펴*놓",
+          "펴서"
+        ]
+      },
+      {
+        "label": "편안한 자세",
+        "acceptedExpressions": [
+          "편안한 자세",
+          "편한 자세",
+          "편안*자세"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:17": {
+    "requiredConcepts": [
+      {
+        "label": "알코올 솜",
+        "acceptedExpressions": [
+          "알코올 솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "안에서 바깥쪽으로",
+        "acceptedExpressions": [
+          "안에서 바깥쪽으로",
+          "안에서*바깥",
+          "안쪽에서*바깥",
+          "중심*바깥",
+          "중심*가장자리",
+          "안에서*밖"
+        ]
+      },
+      {
+        "label": "둥글게 닦음",
+        "acceptedExpressions": [
+          "둥글게 닦",
+          "둥글게*닦",
+          "원을 그리며*닦",
+          "원*그리*닦",
+          "원형*닦"
+        ]
+      },
+      {
+        "label": "알코올이 마를 때까지 기다림",
+        "acceptedExpressions": [
+          "마를 때까지",
+          "마를때까지",
+          "마른 후",
+          "마르면",
+          "건조",
+          "말린"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "직경 5-8cm",
+        "unit": "cm",
+        "min": 5,
+        "max": 8
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:18": {
+    "requiredConcepts": [
+      {
+        "label": "알코올 솜",
+        "acceptedExpressions": [
+          "알코올 솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "주사부위 위쪽 또는 아래쪽",
+        "acceptedExpressions": [
+          "위쪽 또는 아래쪽",
+          "위쪽*아래쪽",
+          "위나 아래",
+          "위 또는 아래",
+          "위아래",
+          "상하"
+        ]
+      },
+      {
+        "label": "피부를 팽팽하게 잡아당김",
+        "acceptedExpressions": [
+          "팽팽하게 잡아당",
+          "팽팽*당기",
+          "팽팽*당겨",
+          "팽팽하게",
+          "팽팽히"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "2-3cm 떨어진 부위",
+        "unit": "cm",
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:19": {
+    "requiredConcepts": [
+      {
+        "label": "사면이 위로",
+        "acceptedExpressions": [
+          "사면이 위로",
+          "사면*위",
+          "베벨*위",
+          "bevel*up",
+          "bevel*위"
+        ]
+      },
+      {
+        "label": "표피 아래 진피층",
+        "acceptedExpressions": [
+          "진피층",
+          "진피",
+          "dermis"
+        ]
+      },
+      {
+        "label": "피내에 삽입",
+        "acceptedExpressions": [
+          "삽입",
+          "찌르",
+          "찔러",
+          "넣"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "10~15° 각도",
+        "unit": "도",
+        "min": 10,
+        "max": 15
+      }
+    ],
+    "contradictions": [
+      "사면이 아래",
+      "사면을 아래",
+      "베벨이 아래",
+      "베벨을 아래"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:20": {
+    "requiredConcepts": [
+      {
+        "label": "피부를 잡아당겼던 손으로",
+        "acceptedExpressions": [
+          "잡아당겼던 손",
+          "당겼던 손",
+          "잡았던 손",
+          "당기던 손",
+          "잡아당긴 손"
+        ]
+      },
+      {
+        "label": "내관을 밀어",
+        "acceptedExpressions": [
+          "내관을 밀어",
+          "내관*밀",
+          "내관*눌",
+          "플런저*밀",
+          "피스톤*밀"
+        ]
+      },
+      {
+        "label": "낭포",
+        "acceptedExpressions": [
+          "낭포",
+          "수포",
+          "bleb"
+        ]
+      },
+      {
+        "label": "서서히 주입",
+        "acceptedExpressions": [
+          "서서히 주입",
+          "서서히*주입",
+          "천천히*주입",
+          "서서히",
+          "천천히"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "낭포 5-6mm",
+        "unit": "mm",
+        "min": 5,
+        "max": 6
+      },
+      {
+        "label": "0.05ml",
+        "unit": "ml",
+        "value": 0.05
+      }
+    ],
+    "contradictions": [
+      "빠르게 주입한다",
+      "빨리 주입한다",
+      "신속하게 주입한다"
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "낭포의 유사어로 수포(id:28 원문 표현)와 bleb을 넣음."
+  },
+  "id:21": {
+    "requiredConcepts": [
+      {
+        "label": "주사바늘을 빼냄",
+        "acceptedExpressions": [
+          "주사바늘을 빼",
+          "바늘*빼",
+          "바늘*뺀",
+          "바늘*제거",
+          "발침"
+        ]
+      },
+      {
+        "label": "약물이 나와 물기가 생긴 경우",
+        "acceptedExpressions": [
+          "물기",
+          "약물이 나",
+          "약물*나오",
+          "약물*새"
+        ]
+      },
+      {
+        "label": "마른 멸균 거즈 또는 알코올 솜",
+        "acceptedExpressions": [
+          "멸균 거즈",
+          "거즈",
+          "알코올 솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "살짝 닦아냄",
+        "acceptedExpressions": [
+          "살짝 닦아",
+          "살짝*닦",
+          "가볍게*닦"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "세게 닦는다",
+      "문질러 닦는다"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:22": {
+    "requiredConcepts": [
+      {
+        "label": "작은 낭포의 둘레",
+        "acceptedExpressions": [
+          "낭포",
+          "수포",
+          "bleb"
+        ]
+      },
+      {
+        "label": "볼펜",
+        "acceptedExpressions": [
+          "볼펜",
+          "펜"
+        ]
+      },
+      {
+        "label": "동그랗게 표시",
+        "acceptedExpressions": [
+          "동그랗게 표시",
+          "동그랗게*표시",
+          "둘레*표시",
+          "원*표시",
+          "동그라미",
+          "표시"
+        ]
+      },
+      {
+        "label": "주사약명",
+        "acceptedExpressions": [
+          "주사약명",
+          "약명",
+          "약물명",
+          "약 이름",
+          "약물 이름"
+        ]
+      },
+      {
+        "label": "투여시간",
+        "acceptedExpressions": [
+          "투여시간",
+          "투여 시간",
+          "투약 시간",
+          "주사 시간",
+          "시간"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:23": {
+    "requiredConcepts": [
+      {
+        "label": "마사지하지 않음",
+        "acceptedExpressions": [
+          "마사지 하지 않",
+          "마사지*하지 않",
+          "마사지*금지",
+          "마사지*안 한",
+          "마사지*안 함",
+          "마사지*말",
+          "문지르지 않"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "마사지한다",
+      "마사지 한다",
+      "마사지해준다",
+      "마사지 해준다",
+      "마사지를 한다",
+      "문지른다",
+      "문질러준다",
+      "문질러 준다"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:24": {
+    "requiredConcepts": [
+      {
+        "label": "대상자를 편안하게",
+        "acceptedExpressions": [
+          "편안하게",
+          "편안",
+          "편하게",
+          "안위"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id:26": {
+    "requiredConcepts": [
+      {
+        "label": "사용한 물품 정리",
+        "acceptedExpressions": [
+          "물품을 정리",
+          "물품*정리",
+          "정리"
+        ]
+      },
+      {
+        "label": "주사바늘",
+        "acceptedExpressions": [
+          "주사바늘",
+          "주삿바늘",
+          "바늘"
+        ]
+      },
+      {
+        "label": "뚜껑을 되씌우지 않음",
+        "acceptedExpressions": [
+          "뚜껑을 되씌우지 않",
+          "뚜껑*씌우지 않",
+          "뚜껑*안 씌",
+          "뚜껑*닫지 않",
+          "리캡*않",
+          "recap*않"
+        ]
+      },
+      {
+        "label": "손상성 폐기물 전용용기",
+        "acceptedExpressions": [
+          "손상성폐기물",
+          "손상성 폐기물",
+          "손상성*용기"
+        ]
+      },
+      {
+        "label": "알코올 솜",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알코올솜",
+          "알콜솜",
+          "소독솜"
+        ]
+      },
+      {
+        "label": "주사기",
+        "acceptedExpressions": [
+          "주사기"
+        ]
+      },
+      {
+        "label": "일반 의료폐기물 전용용기",
+        "acceptedExpressions": [
+          "일반 의료 폐기물",
+          "일반의료폐기물",
+          "일반*폐기물"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "뚜껑을 되씌워",
+      "뚜껑을 되씌운",
+      "뚜껑을 다시 씌워",
+      "뚜껑을 다시 씌운",
+      "뚜껑을 씌워",
+      "뚜껑을 씌운",
+      "주사바늘은 일반",
+      "주사바늘을 일반",
+      "바늘은 일반",
+      "바늘을 일반",
+      "주사기는 손상성",
+      "주사기를 손상성",
+      "알코올솜은 손상성",
+      "알코올솜을 손상성"
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "폐기 용기 바꿔 쓴 답(바늘→일반, 주사기·솜→손상성)은 반대 표현으로 잡음."
+  },
+  "id:28": {
+    "requiredConcepts": [
+      {
+        "label": "발적",
+        "acceptedExpressions": [
+          "발적",
+          "붉어",
+          "빨개"
+        ]
+      },
+      {
+        "label": "팽진 생성",
+        "acceptedExpressions": [
+          "팽진",
+          "wheal"
+        ]
+      },
+      {
+        "label": "소양증",
+        "acceptedExpressions": [
+          "소양증",
+          "가려움",
+          "소양감"
+        ]
+      },
+      {
+        "label": "수포의 크기증가",
+        "acceptedExpressions": [
+          "수포의 크기증가",
+          "수포*크기*증가",
+          "수포*커지",
+          "수포*커졌",
+          "낭포*크기*증가",
+          "낭포*커지",
+          "크기증가",
+          "크기 증가"
+        ]
+      },
+      {
+        "label": "확인",
+        "acceptedExpressions": [
+          "확인",
+          "관찰",
+          "판독",
+          "사정"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "15분 후",
+        "unit": "분",
+        "value": 15
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "※참고(의양성일 때 생리식염수 0.02~0.05mL를 3~4cm 옆 또는 반대쪽 팔 대칭 부위에 피내주사해 음성 대조군과 비교)는 조건부 절차라 필수로 두지 않음. 강사가 필요하면 개념·수치 추가."
+  },
+  "id:29": {
+    "requiredConcepts": [
+      {
+        "label": "투약카드를 보면서",
+        "acceptedExpressions": [
+          "투약카드",
+          "약카드",
+          "투약 카드"
+        ]
+      },
+      {
+        "label": "Chart 또는 EMR",
+        "acceptedExpressions": [
+          "emr",
+          "chart",
+          "차트",
+          "전자의무기록",
+          "간호기록"
+        ]
+      },
+      {
+        "label": "대상자명",
+        "acceptedExpressions": [
+          "대상자명",
+          "환자명",
+          "환자 이름",
+          "대상자 이름"
+        ]
+      },
+      {
+        "label": "약명",
+        "acceptedExpressions": [
+          "약명",
+          "약물명",
+          "약물 이름",
+          "약 이름"
+        ]
+      },
+      {
+        "label": "경로",
+        "acceptedExpressions": [
+          "경로",
+          "투여경로",
+          "투약경로"
+        ]
+      },
+      {
+        "label": "시간",
+        "acceptedExpressions": [
+          "시간",
+          "투약시간",
+          "투여시간"
+        ]
+      },
+      {
+        "label": "서명",
+        "acceptedExpressions": [
+          "서명",
+          "사인"
+        ]
+      },
+      {
+        "label": "피부반응결과",
+        "acceptedExpressions": [
+          "피부반응결과",
+          "피부반응 결과",
+          "피부 반응 결과",
+          "판독 결과",
+          "반응 결과"
+        ]
+      },
+      {
+        "label": "양성 혹은 음성",
+        "acceptedExpressions": [
+          "양성",
+          "음성"
+        ]
+      },
+      {
+        "label": "주사부위",
+        "acceptedExpressions": [
+          "주사부위",
+          "주사 부위",
+          "투여부위"
+        ]
+      },
+      {
+        "label": "대상자의 반응",
+        "acceptedExpressions": [
+          "대상자의 반응",
+          "대상자 반응",
+          "환자 반응"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문에 용량이 따로 없으므로 요구하지 않음(skill notes). 필요시 항목(투약목적, 투약못한 이유)은 필수 아님. 끝의 \"결과\"는 피부반응결과와 같은 것으로 봄."
+  }
+}

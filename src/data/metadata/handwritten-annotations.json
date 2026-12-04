@@ -1,0 +1,23 @@
+[
+  {
+    "skillId": "oral",
+    "item": "3-1",
+    "text": "소화제",
+    "status": "handwritten_example_not_printed",
+    "source": "KakaoTalk_20261204_024709784.webp"
+  },
+  {
+    "skillId": "oral",
+    "item": "4-1",
+    "text": "변비약",
+    "status": "handwritten_example_not_printed",
+    "source": "KakaoTalk_20261204_024709784.webp"
+  },
+  {
+    "skillId": "id",
+    "item": "14",
+    "text": "항생제 과민 반응 검사",
+    "status": "handwritten_note_not_printed",
+    "source": "KakaoTalk_20261204_024709784_10.webp"
+  }
+]

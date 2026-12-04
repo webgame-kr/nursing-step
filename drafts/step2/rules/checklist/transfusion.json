@@ -1,0 +1,1282 @@
+{
+  "transfusion:1": {
+    "requiredConcepts": [
+      {
+        "label": "수혈 처방 확인",
+        "acceptedExpressions": [
+          "수혈처방",
+          "수혈*처방",
+          "처방"
+        ]
+      },
+      {
+        "label": "수혈동의서 확인",
+        "acceptedExpressions": [
+          "수혈동의서",
+          "동의서",
+          "수혈*동의"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:2": {
+    "requiredConcepts": [
+      {
+        "label": "혈액 불출 전",
+        "acceptedExpressions": [
+          "혈액불출전",
+          "불출전",
+          "불출*전",
+          "불출하기전"
+        ]
+      },
+      {
+        "label": "활력징후",
+        "acceptedExpressions": [
+          "활력징후",
+          "활력징후",
+          "바이탈",
+          "vitalsign",
+          "v/s",
+          "체온*맥박*호흡*혈압"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 안 체온·맥박·호흡·혈압은 활력징후의 구성으로 보고 개별 필수로 두지 않음(\"체온*맥박*호흡*혈압\" 나열도 활력징후로 인정). 개별 요구 여부 교수 확인 필요."
+  },
+  "transfusion:2-1": {
+    "requiredConcepts": [
+      {
+        "label": "혈액수령요청서",
+        "acceptedExpressions": [
+          "혈액수령요청서",
+          "수령요청서",
+          "혈액*요청서"
+        ]
+      },
+      {
+        "label": "수혈바코드",
+        "acceptedExpressions": [
+          "수혈바코드",
+          "바코드"
+        ]
+      },
+      {
+        "label": "부착",
+        "acceptedExpressions": [
+          "부착",
+          "붙인",
+          "붙여",
+          "붙이"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문이 \"(기관 지침에 따라 필요시)\" 수행 항목. 문항 문장 그대로 채점하며 \"기관 지침/필요시\" 단서는 필수로 두지 않음. 이 항목을 출제·채점할지 교수 확인 필요."
+  },
+  "transfusion:3": {
+    "requiredConcepts": [
+      {
+        "label": "의료인 2인",
+        "acceptedExpressions": [
+          "2인",
+          "2인",
+          "2명",
+          "두명",
+          "두사람",
+          "2사람",
+          "의료인둘"
+        ]
+      },
+      {
+        "label": "적십자 혈액원 스티커",
+        "acceptedExpressions": [
+          "적십자혈액원스티커",
+          "적십자*스티커",
+          "혈액원스티커",
+          "적십자"
+        ]
+      },
+      {
+        "label": "병원의 혈액부착 스티커",
+        "acceptedExpressions": [
+          "혈액부착스티커",
+          "병원*스티커",
+          "병원의혈액부착"
+        ]
+      },
+      {
+        "label": "대상자 이름",
+        "acceptedExpressions": [
+          "대상자이름",
+          "대상자명",
+          "환자명",
+          "환자이름",
+          "이름"
+        ]
+      },
+      {
+        "label": "성별",
+        "acceptedExpressions": [
+          "성별"
+        ]
+      },
+      {
+        "label": "나이",
+        "acceptedExpressions": [
+          "나이",
+          "연령"
+        ]
+      },
+      {
+        "label": "등록번호",
+        "acceptedExpressions": [
+          "등록번호",
+          "병원번호"
+        ]
+      },
+      {
+        "label": "혈액제제",
+        "acceptedExpressions": [
+          "혈액제제",
+          "혈액제재",
+          "혈액성분"
+        ]
+      },
+      {
+        "label": "혈액고유번호",
+        "acceptedExpressions": [
+          "혈액고유번호",
+          "고유번호",
+          "혈액번호"
+        ]
+      },
+      {
+        "label": "혈액형",
+        "acceptedExpressions": [
+          "혈액형"
+        ]
+      },
+      {
+        "label": "불출시간",
+        "acceptedExpressions": [
+          "불출시간",
+          "불출시각",
+          "출고시간"
+        ]
+      },
+      {
+        "label": "불출 후 30분 이내 수혈",
+        "acceptedExpressions": [
+          "30분이내",
+          "30분안",
+          "30분내",
+          "30분*이내"
+        ]
+      },
+      {
+        "label": "irradiation 유무",
+        "acceptedExpressions": [
+          "irradiation",
+          "방사선조사",
+          "방사선 조사",
+          "조사여부",
+          "조사유무"
+        ]
+      },
+      {
+        "label": "교차검사 결과",
+        "acceptedExpressions": [
+          "교차검사",
+          "교차시험",
+          "교차적합",
+          "crossmatch",
+          "cross matching"
+        ]
+      },
+      {
+        "label": "유통기한",
+        "acceptedExpressions": [
+          "유통기한",
+          "유효기간",
+          "유효기한"
+        ]
+      },
+      {
+        "label": "혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)",
+        "acceptedExpressions": [
+          "혈액의상태",
+          "혈액*상태",
+          "공기방울*혼탁*색"
+        ]
+      },
+      {
+        "label": "Chart 또는 EMR",
+        "acceptedExpressions": [
+          "emr",
+          "chart",
+          "차트"
+        ]
+      },
+      {
+        "label": "확인란에 서명",
+        "acceptedExpressions": [
+          "확인란에서명",
+          "확인란*서명",
+          "서명",
+          "사인"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "불출 후 수혈 시작 한계 시간",
+        "unit": "분",
+        "value": 30
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "수혈 안전 항목: 원문 확인 항목 13개와 의료인 2인·서명을 모두 필수로 둠. 혈액 상태의 예시(공기방울·혼탁도·색깔)는 \"혈액의 상태\"로 대표하고 셋을 모두 나열한 경우도 인정. \"30분 이내\"는 숫자(30분)와 \"이내\" 개념을 모두 요구. 임상 기준(30분 규정 등)은 교수/기관 기준 확인 필요."
+  },
+  "transfusion:5": {
+    "requiredConcepts": [
+      {
+        "label": "혈액",
+        "acceptedExpressions": [
+          "혈액"
+        ]
+      },
+      {
+        "label": "수혈세트",
+        "acceptedExpressions": [
+          "수혈세트",
+          "수혈set",
+          "수혈용세트"
+        ]
+      },
+      {
+        "label": "알코올솜",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "알코올 스왑",
+          "alcohol swab"
+        ]
+      },
+      {
+        "label": "트레이",
+        "acceptedExpressions": [
+          "트레이",
+          "tray",
+          "쟁반"
+        ]
+      },
+      {
+        "label": "곡반",
+        "acceptedExpressions": [
+          "곡반",
+          "puspan",
+          "kidney basin"
+        ]
+      },
+      {
+        "label": "일회용 장갑",
+        "acceptedExpressions": [
+          "일회용장갑",
+          "일회용*장갑",
+          "1회용장갑",
+          "1회용*장갑",
+          "일회용글러브"
+        ]
+      },
+      {
+        "label": "청진기",
+        "acceptedExpressions": [
+          "청진기"
+        ]
+      },
+      {
+        "label": "체온계",
+        "acceptedExpressions": [
+          "체온계"
+        ]
+      },
+      {
+        "label": "혈압기",
+        "acceptedExpressions": [
+          "혈압기",
+          "혈압계"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:6": {
+    "requiredConcepts": [
+      {
+        "label": "담당 간호사",
+        "acceptedExpressions": [
+          "담당간호사",
+          "간호사"
+        ]
+      },
+      {
+        "label": "담당의사",
+        "acceptedExpressions": [
+          "담당의사",
+          "의사"
+        ]
+      },
+      {
+        "label": "의료인 2인",
+        "acceptedExpressions": [
+          "2인",
+          "2인",
+          "2명",
+          "두명",
+          "두사람",
+          "2사람",
+          "의료인둘"
+        ]
+      },
+      {
+        "label": "함께 대상자에게 감",
+        "acceptedExpressions": [
+          "함께대상자에게",
+          "함께*대상자",
+          "같이*대상자",
+          "함께*환자",
+          "같이*환자",
+          "함께",
+          "같이"
+        ]
+      },
+      {
+        "label": "간호사 자신을 소개",
+        "acceptedExpressions": [
+          "자신을소개",
+          "자기소개",
+          "본인*소개",
+          "소개"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:8": {
+    "requiredConcepts": [
+      {
+        "label": "개방형 질문",
+        "acceptedExpressions": [
+          "개방형*질문",
+          "개방형"
+        ]
+      },
+      {
+        "label": "이름",
+        "acceptedExpressions": [
+          "이름",
+          "성함",
+          "대상자명",
+          "환자명"
+        ]
+      },
+      {
+        "label": "등록번호",
+        "acceptedExpressions": [
+          "등록번호",
+          "병원번호"
+        ]
+      },
+      {
+        "label": "혈액형",
+        "acceptedExpressions": [
+          "혈액형"
+        ]
+      },
+      {
+        "label": "환자확인팔찌",
+        "acceptedExpressions": [
+          "환자확인팔찌",
+          "확인팔찌",
+          "팔찌",
+          "환자확인밴드",
+          "인식밴드"
+        ]
+      },
+      {
+        "label": "혈액백과 대조",
+        "acceptedExpressions": [
+          "혈액백",
+          "혈액bag",
+          "혈액팩"
+        ]
+      },
+      {
+        "label": "의료인 2인",
+        "acceptedExpressions": [
+          "2인",
+          "2인",
+          "2명",
+          "두명",
+          "두사람",
+          "2사람",
+          "의료인둘"
+        ]
+      },
+      {
+        "label": "무의식 대상자의 경우",
+        "acceptedExpressions": [
+          "무의식",
+          "의식이없는",
+          "의식없는"
+        ]
+      },
+      {
+        "label": "일치하지 않으면",
+        "acceptedExpressions": [
+          "일치하지않",
+          "불일치",
+          "맞지않",
+          "다르면"
+        ]
+      },
+      {
+        "label": "EMR 확인",
+        "acceptedExpressions": [
+          "emr확인",
+          "emr*확인",
+          "emr"
+        ]
+      },
+      {
+        "label": "혈액은행",
+        "acceptedExpressions": [
+          "혈액은행",
+          "bloodbank"
+        ]
+      },
+      {
+        "label": "혈액형검사 재확인",
+        "acceptedExpressions": [
+          "혈액형검사를재확인",
+          "혈액형검사*재확인",
+          "혈액형검사*다시*확인",
+          "혈액형*재검",
+          "혈액형검사"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "수혈 안전 항목: 의료인 2인 직접 실시, 무의식 대상자 단서, 불일치 시 조치(EMR 확인 후 혈액은행 혈액형검사 재확인)까지 모두 필수로 둠. 불일치 시 조치 순서·주체는 교수/기관 기준 확인 필요."
+  },
+  "transfusion:9": {
+    "requiredConcepts": [
+      {
+        "label": "수혈 필요성 설명",
+        "acceptedExpressions": [
+          "수혈필요성",
+          "필요성"
+        ]
+      },
+      {
+        "label": "수혈경험",
+        "acceptedExpressions": [
+          "수혈경험",
+          "수혈*경험",
+          "수혈받은경험",
+          "수혈력"
+        ]
+      },
+      {
+        "label": "부작용 경험 유무",
+        "acceptedExpressions": [
+          "부작용경험",
+          "부작용*경험",
+          "부작용*있었",
+          "부작용력"
+        ]
+      },
+      {
+        "label": "목적",
+        "acceptedExpressions": [
+          "목적"
+        ]
+      },
+      {
+        "label": "효과",
+        "acceptedExpressions": [
+          "효과"
+        ]
+      },
+      {
+        "label": "방법",
+        "acceptedExpressions": [
+          "방법"
+        ]
+      },
+      {
+        "label": "부작용 설명",
+        "acceptedExpressions": [
+          "부작용에대해설명",
+          "부작용*설명",
+          "부작용"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:10": {
+    "requiredConcepts": [
+      {
+        "label": "수혈 전 대상자 상태 확인",
+        "acceptedExpressions": [
+          "수혈전",
+          "수혈하기전",
+          "수혈시작전",
+          "수혈*전"
+        ]
+      },
+      {
+        "label": "활력징후",
+        "acceptedExpressions": [
+          "활력징후",
+          "활력징후",
+          "바이탈",
+          "vitalsign",
+          "v/s",
+          "체온*맥박*호흡*혈압"
+        ]
+      },
+      {
+        "label": "주입중인 수액 확인",
+        "acceptedExpressions": [
+          "주입중인수액",
+          "주입*수액",
+          "들어가고있는수액",
+          "수액*확인"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:11": {
+    "requiredConcepts": [
+      {
+        "label": "피부상태 확인",
+        "acceptedExpressions": [
+          "피부상태",
+          "피부*상태",
+          "피부*확인",
+          "피부*관찰"
+        ]
+      },
+      {
+        "label": "가려움",
+        "acceptedExpressions": [
+          "가려움",
+          "소양감",
+          "가려운"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:13": {
+    "requiredConcepts": [
+      {
+        "label": "장갑 착용",
+        "acceptedExpressions": [
+          "장갑을착용",
+          "장갑*착용",
+          "장갑*끼",
+          "장갑*낀",
+          "장갑*낌"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문에 장갑 종류가 없어 종류는 요구하지 않음."
+  },
+  "transfusion:14": {
+    "requiredConcepts": [
+      {
+        "label": "수혈세트와 혈액백 연결",
+        "acceptedExpressions": [
+          "혈액백*연결",
+          "혈액백",
+          "혈액bag",
+          "혈액팩"
+        ]
+      },
+      {
+        "label": "수혈세트",
+        "acceptedExpressions": [
+          "수혈세트",
+          "수혈set"
+        ]
+      },
+      {
+        "label": "조절기(clamp) 잠금",
+        "acceptedExpressions": [
+          "조절기*잠근",
+          "조절기*잠그",
+          "조절기*잠가",
+          "clamp*잠근",
+          "clamp*잠그",
+          "clamp*잠가",
+          "클램프*잠근",
+          "클램프*잠그",
+          "조절기*닫",
+          "clamp*닫",
+          "클램프*닫"
+        ]
+      },
+      {
+        "label": "완전히",
+        "acceptedExpressions": [
+          "완전히",
+          "꽉",
+          "확실히"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "조절기를 연다",
+      "clamp를 연다",
+      "조절기를 열고",
+      "clamp를 열고",
+      "클램프를 연다",
+      "클램프를 열고"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:15": {
+    "requiredConcepts": [
+      {
+        "label": "Puncture가 되지 않도록",
+        "acceptedExpressions": [
+          "puncture가되지않",
+          "puncture*않",
+          "천공*않",
+          "구멍*나지않",
+          "구멍*않",
+          "뚫리지않",
+          "찢어지지않"
+        ]
+      },
+      {
+        "label": "삽입침",
+        "acceptedExpressions": [
+          "삽입침",
+          "spike",
+          "스파이크"
+        ]
+      },
+      {
+        "label": "혈액백",
+        "acceptedExpressions": [
+          "혈액백",
+          "혈액bag",
+          "혈액팩"
+        ]
+      },
+      {
+        "label": "정확하게 삽입",
+        "acceptedExpressions": [
+          "정확하게삽입",
+          "정확히삽입",
+          "정확*삽입",
+          "정확*꽂"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:16": {
+    "requiredConcepts": [
+      {
+        "label": "수혈세트 공기 제거",
+        "acceptedExpressions": [
+          "공기를제거",
+          "공기*제거",
+          "공기*빼"
+        ]
+      },
+      {
+        "label": "Drip chamber(점적통)",
+        "acceptedExpressions": [
+          "dripchamber",
+          "점적통",
+          "드립챔버"
+        ]
+      },
+      {
+        "label": "2/3-3/4 이상",
+        "acceptedExpressions": [
+          "2/3-3/4",
+          "2/3~3/4",
+          "2/3에서3/4",
+          "3분의2*4분의3"
+        ]
+      },
+      {
+        "label": "이상",
+        "acceptedExpressions": [
+          "이상"
+        ]
+      },
+      {
+        "label": "혈액을 채움",
+        "acceptedExpressions": [
+          "혈액을채운",
+          "혈액*채",
+          "채운",
+          "채워"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문 \"2/3-3/4 이상\"을 그대로 채점(범위+\"이상\" 표현이 함께 있음). 숫자에 표준 단위가 없어 수치 조건 대신 개념으로 둠. 표현 의미(2/3 이상인지, 2/3~3/4인지) 교수 확인 필요."
+  },
+  "transfusion:17": {
+    "requiredConcepts": [
+      {
+        "label": "clamp를 연다",
+        "acceptedExpressions": [
+          "clamp를열",
+          "clamp*열",
+          "조절기*열",
+          "클램프*열",
+          "clamp*풀",
+          "조절기*풀",
+          "클램프*풀"
+        ]
+      },
+      {
+        "label": "공기를 완전히 제거",
+        "acceptedExpressions": [
+          "공기를완전히제거",
+          "공기*제거",
+          "공기*빼"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:18": {
+    "requiredConcepts": [
+      {
+        "label": "3-way stopcock",
+        "acceptedExpressions": [
+          "3waystopcock",
+          "3way",
+          "삼방향",
+          "3방향",
+          "스탑콕",
+          "stopcock",
+          "쓰리웨이"
+        ]
+      },
+      {
+        "label": "생리식염수 주입 line",
+        "acceptedExpressions": [
+          "생리식염수",
+          "식염수",
+          "normalsaline",
+          "n/s"
+        ]
+      },
+      {
+        "label": "보호덮개를 엶",
+        "acceptedExpressions": [
+          "보호덮개를열",
+          "보호덮개*열",
+          "덮개*열",
+          "캡*열",
+          "뚜껑*열",
+          "보호덮개*제거",
+          "덮개*제거",
+          "캡*제거"
+        ]
+      },
+      {
+        "label": "알코올솜",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "알코올 스왑",
+          "alcohol swab"
+        ]
+      },
+      {
+        "label": "연결부위 소독",
+        "acceptedExpressions": [
+          "연결부위를소독",
+          "연결부위*소독",
+          "연결부*소독",
+          "연결부위*닦",
+          "연결부*닦"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:19": {
+    "requiredConcepts": [
+      {
+        "label": "수혈세트",
+        "acceptedExpressions": [
+          "수혈세트",
+          "수혈set"
+        ]
+      },
+      {
+        "label": "연결",
+        "acceptedExpressions": [
+          "연결"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문이 \"2) 수혈세트를 연결한다.\" 한 문장뿐이라 두 개념만 둠(앞 항목의 3-way stopcock 맥락은 원문에 없어 요구하지 않음)."
+  },
+  "transfusion:20": {
+    "requiredConcepts": [
+      {
+        "label": "3-way의 조절기를 돌림",
+        "acceptedExpressions": [
+          "3way*조절기",
+          "3way*돌",
+          "stopcock*돌",
+          "삼방향*돌",
+          "조절기*돌",
+          "스탑콕*돌"
+        ]
+      },
+      {
+        "label": "수혈제제가 주입되도록",
+        "acceptedExpressions": [
+          "수혈제제가주입",
+          "수혈제제*주입",
+          "혈액*주입",
+          "수혈*주입",
+          "수혈제재*주입"
+        ]
+      },
+      {
+        "label": "다른 수액이 주입되지 않도록",
+        "acceptedExpressions": [
+          "다른수액이주입되지않",
+          "수액*주입되지않",
+          "수액*들어가지않",
+          "수액*차단",
+          "수액*막",
+          "수액*잠그",
+          "수액*잠근",
+          "수액*닫"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:21": {
+    "requiredConcepts": [
+      {
+        "label": "조절기(clamp)를 엶",
+        "acceptedExpressions": [
+          "조절기*열",
+          "clamp*열",
+          "클램프*열",
+          "조절기*풀",
+          "clamp*풀",
+          "클램프*풀"
+        ]
+      },
+      {
+        "label": "수혈 시작",
+        "acceptedExpressions": [
+          "수혈을시작",
+          "수혈*시작"
+        ]
+      },
+      {
+        "label": "잘 들어가는지 확인",
+        "acceptedExpressions": [
+          "잘들어가는지",
+          "잘들어가",
+          "들어가는지",
+          "주입*확인",
+          "주입되는지"
+        ]
+      },
+      {
+        "label": "팔이 붓지 않는지 확인",
+        "acceptedExpressions": [
+          "팔이붓지않",
+          "붓지않",
+          "붓는지",
+          "팔*붓",
+          "팔*부종",
+          "부종"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:22": {
+    "requiredConcepts": [
+      {
+        "label": "첫 15분 동안",
+        "acceptedExpressions": [
+          "첫15분",
+          "처음15분",
+          "초기15분",
+          "시작*15분",
+          "첫*15분",
+          "처음*15분"
+        ]
+      },
+      {
+        "label": "주입속도를 맞춤",
+        "acceptedExpressions": [
+          "주입속도",
+          "속도",
+          "점적속도"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "초기 관찰 시간",
+        "unit": "분",
+        "value": 15
+      },
+      {
+        "label": "초기 주입속도",
+        "unit": "gtt/min",
+        "min": 15,
+        "max": 20
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "수혈 안전 항목: 원문(첫 15분 15~20gtts/min) 그대로 채점. 임상 기준과 다를 수 있어 교수/기관 기준 확인 필요."
+  },
+  "transfusion:24": {
+    "requiredConcepts": [
+      {
+        "label": "주의 깊게 관찰",
+        "acceptedExpressions": [
+          "주의깊게관찰",
+          "관찰"
+        ]
+      },
+      {
+        "label": "수혈 직후",
+        "acceptedExpressions": [
+          "수혈직후",
+          "직후",
+          "수혈*후"
+        ]
+      },
+      {
+        "label": "대상자에게 설명",
+        "acceptedExpressions": [
+          "설명",
+          "교육",
+          "알려"
+        ]
+      },
+      {
+        "label": "주사부위 부종",
+        "acceptedExpressions": [
+          "부종",
+          "붓기",
+          "부어"
+        ]
+      },
+      {
+        "label": "주사부위 통증",
+        "acceptedExpressions": [
+          "통증",
+          "아픔",
+          "아프"
+        ]
+      },
+      {
+        "label": "혈액이 잘 들어가지 않음",
+        "acceptedExpressions": [
+          "혈액이잘들어가지않",
+          "잘들어가지않",
+          "안들어가",
+          "주입*안되",
+          "주입되지않"
+        ]
+      },
+      {
+        "label": "오심",
+        "acceptedExpressions": [
+          "오심",
+          "메스꺼",
+          "구역"
+        ]
+      },
+      {
+        "label": "구토",
+        "acceptedExpressions": [
+          "구토"
+        ]
+      },
+      {
+        "label": "피부 가려움",
+        "acceptedExpressions": [
+          "가려움",
+          "소양감",
+          "가려운"
+        ]
+      },
+      {
+        "label": "발적",
+        "acceptedExpressions": [
+          "발적",
+          "붉어",
+          "빨개"
+        ]
+      },
+      {
+        "label": "발열",
+        "acceptedExpressions": [
+          "발열",
+          "열이"
+        ]
+      },
+      {
+        "label": "오한",
+        "acceptedExpressions": [
+          "오한"
+        ]
+      },
+      {
+        "label": "바로 이야기할 것",
+        "acceptedExpressions": [
+          "바로이야기",
+          "바로*이야기",
+          "즉시*이야기",
+          "바로*알리",
+          "즉시*알리",
+          "바로*말",
+          "즉시*말",
+          "바로*알려",
+          "즉시*알려"
+        ]
+      },
+      {
+        "label": "혈액제재에 따른 주입시간",
+        "acceptedExpressions": [
+          "주입시간",
+          "주입*시간"
+        ]
+      },
+      {
+        "label": "15분에 활력징후 측정",
+        "acceptedExpressions": [
+          "활력징후를측정",
+          "활력징후*측정",
+          "활력징후*재",
+          "바이탈*측정",
+          "바이탈*재",
+          "vitalsign*측정",
+          "v/s*측정",
+          "활력징후"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "수혈 직후 관찰 시간 및 활력징후 측정 시점",
+        "unit": "분",
+        "value": 15
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "수혈 안전 항목: 원문의 설명 증상 8개(부종·통증·주입 불량·오심·구토·가려움·발적·발열·오한)와 3가지 설명 내용을 모두 필수로 둠. 원문 \"15분\"이 두 번(관찰 15분간, 시작 후 15분 활력징후) 나오지만 수치 조건은 15분 하나로만 확인됨. \"혈액제재\"는 원문 표기 그대로(혈액제제의 오기로 보임)."
+  },
+  "transfusion:25": {
+    "requiredConcepts": [
+      {
+        "label": "사용한 물품 정리",
+        "acceptedExpressions": [
+          "물품을정리",
+          "물품*정리",
+          "정리"
+        ]
+      },
+      {
+        "label": "주사바늘",
+        "acceptedExpressions": [
+          "주사바늘",
+          "바늘"
+        ]
+      },
+      {
+        "label": "손상성 폐기물 전용용기",
+        "acceptedExpressions": [
+          "손상성폐기물",
+          "손상성*폐기물",
+          "손상성"
+        ]
+      },
+      {
+        "label": "알코올솜과 주사기",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "주사기"
+        ]
+      },
+      {
+        "label": "일반 의료 폐기물 전용용기",
+        "acceptedExpressions": [
+          "일반의료폐기물",
+          "일반*의료*폐기물",
+          "일반의료"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "transfusion:27": {
+    "requiredConcepts": [
+      {
+        "label": "혈액제제의 종류",
+        "acceptedExpressions": [
+          "혈액제제의종류",
+          "혈액제제*종류",
+          "혈액제제종류",
+          "혈액성분",
+          "혈액제제",
+          "혈액제재"
+        ]
+      },
+      {
+        "label": "혈액형",
+        "acceptedExpressions": [
+          "혈액형"
+        ]
+      },
+      {
+        "label": "irradiation 유무",
+        "acceptedExpressions": [
+          "irradiation",
+          "방사선조사",
+          "방사선 조사",
+          "조사여부",
+          "조사유무"
+        ]
+      },
+      {
+        "label": "수혈 양",
+        "acceptedExpressions": [
+          "수혈양",
+          "수혈량",
+          "수혈*양"
+        ]
+      },
+      {
+        "label": "주입 시작시간",
+        "acceptedExpressions": [
+          "주입시작시간",
+          "수혈시작시간",
+          "시작시간",
+          "시작시각",
+          "시작*시간"
+        ]
+      },
+      {
+        "label": "주입속도",
+        "acceptedExpressions": [
+          "주입속도",
+          "수액속도",
+          "수혈속도",
+          "주입 속도"
+        ]
+      },
+      {
+        "label": "수혈 전·중·후",
+        "acceptedExpressions": [
+          "전중후",
+          "전/중/후",
+          "전,중,후"
+        ]
+      },
+      {
+        "label": "활력징후",
+        "acceptedExpressions": [
+          "활력징후",
+          "활력징후",
+          "바이탈",
+          "vitalsign",
+          "v/s",
+          "체온*맥박*호흡*혈압"
+        ]
+      },
+      {
+        "label": "수혈 부작용 발생 유무",
+        "acceptedExpressions": [
+          "수혈부작용",
+          "부작용*유무",
+          "부작용*여부",
+          "부작용발생",
+          "이상반응*유무",
+          "부작용"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문에 열거된 기록 항목 8개를 모두 요구함(\"수혈 전·중·후 활력징후\"는 시점과 활력징후 두 개념으로 나눔). 유사 표현은 skill.emr 별칭 참고."
+  }
+}

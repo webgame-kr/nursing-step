@@ -1,0 +1,1351 @@
+{
+  "skillId": "transfusion",
+  "fixtures": [
+    {
+      "itemId": "transfusion:1",
+      "mode": "strict_semantic",
+      "answer": "수혈 처방을 확인한 후 수혈동의서를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:1",
+      "mode": "strict_semantic",
+      "answer": "수혈 처방을 먼저 확인하고 나서 수혈 동의서를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:1",
+      "mode": "concept",
+      "answer": "처방과 동의서를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:1",
+      "mode": "strict_semantic",
+      "answer": "수혈동의서를 확인한 후 수혈 처방을 확인한다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "순서가 바뀜(처방 확인 후 동의서)"
+    },
+    {
+      "itemId": "transfusion:1",
+      "mode": "strict_semantic",
+      "answer": "수혈 처방은 확인하지 않고 수혈동의서만 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "처방 확인을 부정"
+    },
+    {
+      "itemId": "transfusion:2",
+      "mode": "near_verbatim",
+      "answer": "혈액 불출 전 활력징후(체온, 맥박, 호흡, 혈압)를 체크한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:2",
+      "mode": "strict_semantic",
+      "answer": "혈액을 불출하기 전에 체온, 맥박, 호흡, 혈압 등 활력징후를 측정한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:2",
+      "mode": "concept",
+      "answer": "불출 전 활력징후를 체크한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:2",
+      "mode": "strict_semantic",
+      "answer": "혈액 불출 전 활력징후(체온, 맥박, 혈압)를 체크한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "호흡 누락",
+      "expectedMissingConcepts": [
+        "resp"
+      ]
+    },
+    {
+      "itemId": "transfusion:2",
+      "mode": "strict_semantic",
+      "answer": "활력징후(체온, 맥박, 호흡, 혈압)를 체크한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "시점(혈액 불출 전) 누락",
+      "expectedMissingConcepts": [
+        "before-release"
+      ]
+    },
+    {
+      "itemId": "transfusion:2",
+      "mode": "strict_semantic",
+      "answer": "혈액 불출 전 활력징후는 체크하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "활력징후 체크를 부정"
+    },
+    {
+      "itemId": "transfusion:2-1",
+      "mode": "strict_semantic",
+      "answer": "(기관 지침에 따라 필요시) 혈액수령요청서에 수혈바코드를 부착한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(상황 없음)"
+    },
+    {
+      "itemId": "transfusion:2-1",
+      "mode": "strict_semantic",
+      "answer": "혈액수령요청서에 수혈바코드를 부착한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "원문 암기: 조건 문구 \"(기관 지침에 따라 필요시)\" 누락",
+      "expectedMissingConcepts": [
+        "policy-clause"
+      ]
+    },
+    {
+      "itemId": "transfusion:2-1",
+      "mode": "strict_semantic",
+      "answer": "혈액수령요청서에 수혈바코드를 붙인다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "기관 지침상 필요한 상황: 조건 문구 없이 부착 행동만",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "transfusion_request_form_by_policy": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "transfusion:2-1",
+      "mode": "strict_semantic",
+      "answer": "혈액수령요청서에 수혈바코드를 부착한다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "기관 지침상 필요 없는 상황: 항목 해당 없음",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "transfusion_request_form_by_policy": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "transfusion:2-1",
+      "mode": "strict_semantic",
+      "answer": "혈액수령요청서에 수혈바코드를 부착하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "필요한 상황에서 부착을 부정",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "transfusion_request_form_by_policy": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "near_verbatim",
+      "answer": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 받아 온 혈액을 간호사와 의사 두 명이 직접, 적십자 혈액원 스티커와 병원 혈액부착 스티커의 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(불출 후 30분 이내 수혈), irradiation 유무, 교차검사 결과, 유통기한, 혈액 상태(공기방울, 혼탁, 색 이상)를 대조하고 EMR 확인란에 서명한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현(간호사와 의사 두 명)"
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액을 확인하고 서명한다.",
+      "expectedStatus": "incorrect",
+      "case": "core_only",
+      "description": "\"혈액을 확인한다\" 일반 표현만 — 2인 확인·대조 항목 없음"
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 수령해 온 혈액을 간호사 혼자 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "의료인 1인이 혼자 확인",
+      "expectedContradictions": [
+        "single-person"
+      ]
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 수령해 온 혈액을 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "uncertain",
+      "case": "missing_detail",
+      "description": "2인 확인만 빠지고 나머지는 원문과 같음 — 핵심 누락이지만 충족률이 높아 엔진 정책상 검토 필요",
+      "expectedMissingConcepts": [
+        "two-person"
+      ]
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 교차검사 결과, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "대조 항목 중 유통기한 누락",
+      "expectedMissingConcepts": [
+        "expiry"
+      ]
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "대조 항목 중 교차검사 결과 누락",
+      "expectedMissingConcepts": [
+        "crossmatch"
+      ]
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "concept",
+      "answer": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "correct",
+      "case": "missing_detail",
+      "description": "일반 학습: irradiation 유무 누락은 피드백만"
+    },
+    {
+      "itemId": "transfusion:3",
+      "mode": "strict_semantic",
+      "answer": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 60분 이내 수혈), irradiation유무, 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "expectedStatus": "partial",
+      "case": "numeric_error",
+      "description": "불출 후 수혈 시한 값 오류(60분)",
+      "expectedNumericErrors": [
+        "within-30min"
+      ]
+    },
+    {
+      "itemId": "transfusion:4",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:4",
+      "mode": "strict_semantic",
+      "answer": "흐르는 물에 비누를 사용해 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:4",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손을 소독한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제",
+      "expectedContradictions": [
+        "rub-instead"
+      ]
+    },
+    {
+      "itemId": "transfusion:4",
+      "mode": "strict_semantic",
+      "answer": "손을 씻지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "손씻기를 부정"
+    },
+    {
+      "itemId": "transfusion:5",
+      "mode": "strict_semantic",
+      "answer": "혈액과 수혈세트, 알코올솜, 트레이, 곡반, 일회용 장갑, 청진기, 체온계, 혈압기를 준비한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:5",
+      "mode": "strict_semantic",
+      "answer": "혈액, 수혈 세트, 알콜솜, 트레이, 곡반, 일회용 장갑, 청진기, 체온계, 혈압계를 챙겨 둔다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:5",
+      "mode": "concept",
+      "answer": "수혈에 필요한 물품을 준비한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:5",
+      "mode": "strict_semantic",
+      "answer": "혈액과 수혈세트, 알코올솜, 트레이, 곡반, 일회용 장갑, 체온계, 혈압기를 준비한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "청진기 누락",
+      "expectedMissingConcepts": [
+        "stethoscope"
+      ]
+    },
+    {
+      "itemId": "transfusion:6",
+      "mode": "strict_semantic",
+      "answer": "담당 간호사와 담당의사(의료인 2인)가 함께 대상자에게 가서 간호사 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:6",
+      "mode": "strict_semantic",
+      "answer": "담당 간호사와 담당 의사가 함께 환자에게 가서 간호사 본인을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:6",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 가서 간호사 자신을 소개한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "의료인 2인(담당의사 동행) 누락",
+      "expectedMissingConcepts": [
+        "two-person"
+      ]
+    },
+    {
+      "itemId": "transfusion:6",
+      "mode": "strict_semantic",
+      "answer": "의료인 2인이 함께 대상자에게 가되 자신을 소개하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "자기소개를 부정"
+    },
+    {
+      "itemId": "transfusion:7",
+      "mode": "strict_semantic",
+      "answer": "손 소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:7",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:7",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "transfusion:7",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "손소독제 누락",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ]
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호, 혈액형 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. (의료인 2인이 직접 실시) 단, 무의식 대상자의 경우 환자확인팔찌와 혈액백을 통해 대상자를 확인한다. ※ 일치하지 않으면 EMR 확인 후 혈액은행에 혈액형검사를 재확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(상황 없음)"
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "near_verbatim",
+      "answer": "대상자의 이름, 등록번호, 혈액형 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. (의료인 2인이 직접 실시) 단, 무의식 대상자의 경우 환자확인팔찌와 혈액백을 통해 대상자를 확인한다. ※ 일치하지 않으면 EMR 확인 후 혈액은행에 혈액형검사를 재확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. 의료인 2인이 직접 실시한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "무의식 대상자: 팔찌와 혈액백으로 확인",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호, 혈액형을 개방형으로 질문하고 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. 의료인 2인이 직접 실시한다.",
+      "expectedStatus": "incorrect",
+      "case": "condition",
+      "description": "무의식 대상자에게 개방형 질문",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "expectedContradictions": [
+        "open-question-unconscious"
+      ]
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호, 혈액형을 개방형으로 질문하고 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. 의료인 2인이 직접 실시한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "의식 있는 대상자: 무의식 문구·불일치 시 절차 없이도 정답",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호를 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. 의료인 2인이 직접 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "의식 있는 대상자: 혈액형 질문 누락",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": false
+          }
+        }
+      },
+      "expectedMissingConcepts": [
+        "blood-type"
+      ]
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호, 혈액형 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 혈액백을 통해 대상자를 확인한다. ※ 일치하지 않으면 EMR 확인 후 혈액은행에 혈액형검사를 재확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "의료인 2인 실시 누락",
+      "expectedMissingConcepts": [
+        "two-person"
+      ]
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "혈액을 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "core_only",
+      "description": "\"혈액을 확인한다\" 일반 표현만 — 대상자 확인 아님"
+    },
+    {
+      "itemId": "transfusion:8",
+      "mode": "strict_semantic",
+      "answer": "간호사 혼자 대상자의 이름, 등록번호, 혈액형을 개방형으로 질문하고 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "의료인 1인이 혼자 실시",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": false
+          }
+        }
+      },
+      "expectedContradictions": [
+        "single-person"
+      ]
+    },
+    {
+      "itemId": "transfusion:9",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 수혈 필요성을 설명한 후 그동안 수혈경험 및 부작용 경험 유무를 확인하며, 수혈의 목적, 효과, 방법, 부작용에 대해 설명한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:9",
+      "mode": "strict_semantic",
+      "answer": "환자에게 수혈이 왜 필요한지 설명한 뒤 이전 수혈 경험과 부작용 경험이 있었는지 확인하고, 수혈의 목적, 효과, 방법, 부작용에 대해 설명한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:9",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 수혈 필요성을 설명한 후 수혈경험 유무를 확인하며, 수혈의 목적, 효과, 방법, 부작용에 대해 설명한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "부작용 경험 확인 누락",
+      "expectedMissingConcepts": [
+        "reaction-history"
+      ]
+    },
+    {
+      "itemId": "transfusion:9",
+      "mode": "concept",
+      "answer": "수혈의 목적, 효과, 방법, 부작용을 설명한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:9",
+      "mode": "strict_semantic",
+      "answer": "수혈 필요성이나 부작용은 설명하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "설명을 부정"
+    },
+    {
+      "itemId": "transfusion:10",
+      "mode": "strict_semantic",
+      "answer": "수혈 전 대상자 상태를 확인한다. 1) 활력징후를 체크하고, 주입중인 수액을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:10",
+      "mode": "strict_semantic",
+      "answer": "수혈하기 전에 환자 상태를 확인하기 위해 활력징후를 측정하고, 주입 중인 수액을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:10",
+      "mode": "strict_semantic",
+      "answer": "혈액 불출 전 대상자 상태를 확인한다. 활력징후를 체크하고, 주입중인 수액을 확인한다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "시점 혼동: 수혈 전 대신 불출 전",
+      "expectedMissingConcepts": [
+        "before-transfusion"
+      ],
+      "expectedContradictions": [
+        "timing-release"
+      ]
+    },
+    {
+      "itemId": "transfusion:10",
+      "mode": "strict_semantic",
+      "answer": "수혈 전 대상자 상태를 확인한다. 활력징후를 체크한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "주입중인 수액 확인 누락",
+      "expectedMissingConcepts": [
+        "iv-fluid"
+      ]
+    },
+    {
+      "itemId": "transfusion:10",
+      "mode": "strict_semantic",
+      "answer": "혈액을 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "core_only",
+      "description": "\"혈액을 확인한다\" 일반 표현만 — 활력징후 없음"
+    },
+    {
+      "itemId": "transfusion:11",
+      "mode": "strict_semantic",
+      "answer": "2) 피부상태를 확인하고, 가려움증 유무 등을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:11",
+      "mode": "strict_semantic",
+      "answer": "피부 상태를 살펴보고 가려운 곳이 있는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:11",
+      "mode": "strict_semantic",
+      "answer": "피부상태를 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "가려움증 유무 누락",
+      "expectedMissingConcepts": [
+        "itching"
+      ]
+    },
+    {
+      "itemId": "transfusion:11",
+      "mode": "strict_semantic",
+      "answer": "피부상태는 확인하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "피부상태 확인을 부정"
+    },
+    {
+      "itemId": "transfusion:12",
+      "mode": "near_verbatim",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:12",
+      "mode": "concept",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:12",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "transfusion:12",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "손위생을 부정"
+    },
+    {
+      "itemId": "transfusion:13",
+      "mode": "strict_semantic",
+      "answer": "장갑을 착용한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:13",
+      "mode": "strict_semantic",
+      "answer": "일회용 장갑을 낀다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:13",
+      "mode": "strict_semantic",
+      "answer": "장갑을 착용하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "장갑 착용을 부정"
+    },
+    {
+      "itemId": "transfusion:13",
+      "mode": "strict_semantic",
+      "answer": "장갑을 벗는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "착용 대신 벗음"
+    },
+    {
+      "itemId": "transfusion:14",
+      "mode": "strict_semantic",
+      "answer": "수혈세트와 혈액백을 연결한다. 1) 수혈세트를 꺼내어 조절기(clamp)를 완전히 잠근다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:14",
+      "mode": "strict_semantic",
+      "answer": "수혈세트와 혈액백을 연결하기 위해 수혈세트를 꺼내 클램프를 완전히 잠근다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:14",
+      "mode": "strict_semantic",
+      "answer": "수혈세트를 꺼내어 조절기(clamp)를 열어 둔다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "조절기를 잠그지 않고 엶",
+      "expectedContradictions": [
+        "clamp-open"
+      ]
+    },
+    {
+      "itemId": "transfusion:14",
+      "mode": "strict_semantic",
+      "answer": "수혈세트를 꺼내어 조절기를 잠근다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "\"완전히\"와 연결 문구 누락",
+      "expectedMissingConcepts": [
+        "completely",
+        "connect-heading"
+      ]
+    },
+    {
+      "itemId": "transfusion:14",
+      "mode": "concept",
+      "answer": "조절기를 잠근다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:15",
+      "mode": "strict_semantic",
+      "answer": "2) Puncture가 되지 않도록 삽입침을 혈액백에 정확하게 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:15",
+      "mode": "strict_semantic",
+      "answer": "삽입침을 혈액백에 정확하게 찔러 넣되, 구멍이 나지 않도록 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:15",
+      "mode": "strict_semantic",
+      "answer": "삽입침으로 혈액백을 puncture하여 삽입한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "Puncture가 되지 않도록 → puncture함"
+    },
+    {
+      "itemId": "transfusion:15",
+      "mode": "strict_semantic",
+      "answer": "삽입침을 혈액백에 삽입한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "정확하게·puncture 주의 누락",
+      "expectedMissingConcepts": [
+        "accurately",
+        "no-puncture"
+      ]
+    },
+    {
+      "itemId": "transfusion:16",
+      "mode": "strict_semantic",
+      "answer": "수혈세트의 공기를 제거한다. 1) Drip chamber에 2/3-3/4 이상 혈액을 채운다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:16",
+      "mode": "strict_semantic",
+      "answer": "수혈세트의 공기를 빼기 위해 혈액을 점적통의 2/3~3/4 이상 채운다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:16",
+      "mode": "strict_semantic",
+      "answer": "Drip chamber에 1/2 정도 혈액을 채우고 공기를 제거한다.",
+      "expectedStatus": "partial",
+      "case": "numeric_error",
+      "description": "채우는 높이 오류(1/2) — 분수 단위가 없어 누락으로 처리",
+      "expectedMissingConcepts": [
+        "fill-level"
+      ]
+    },
+    {
+      "itemId": "transfusion:16",
+      "mode": "concept",
+      "answer": "점적통에 혈액을 채운다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:17",
+      "mode": "strict_semantic",
+      "answer": "2) 수혈세트의 clamp를 열고 공기를 완전히 제거한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:17",
+      "mode": "strict_semantic",
+      "answer": "클램프를 열어 수혈세트 안의 공기를 모두 빼낸다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:17",
+      "mode": "strict_semantic",
+      "answer": "공기를 제거한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "clamp 열기·완전히 누락",
+      "expectedMissingConcepts": [
+        "clamp-open",
+        "completely"
+      ]
+    },
+    {
+      "itemId": "transfusion:17",
+      "mode": "strict_semantic",
+      "answer": "clamp를 열고 공기는 제거하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "공기 제거를 부정"
+    },
+    {
+      "itemId": "transfusion:18",
+      "mode": "strict_semantic",
+      "answer": "수혈세트와 3-way stopcock을 연결한다. 1) 생리식염수 주입 line에 있는 3-way stopcock 보호덮개를 열고 알코올 솜으로 연결부위를 소독한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:18",
+      "mode": "strict_semantic",
+      "answer": "수혈세트를 3-way stopcock에 연결하기 위해 생리식염수 라인의 3-way 보호덮개를 열고 알코올솜으로 연결 부위를 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:18",
+      "mode": "strict_semantic",
+      "answer": "알코올 솜으로 3-way 연결부위를 소독한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "보호덮개·생리식염수 line·연결 문구 누락",
+      "expectedMissingConcepts": [
+        "open-cap",
+        "saline-line",
+        "connect-heading"
+      ]
+    },
+    {
+      "itemId": "transfusion:18",
+      "mode": "strict_semantic",
+      "answer": "3-way 보호덮개를 열고 소독하지 않고 바로 연결한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "소독을 부정"
+    },
+    {
+      "itemId": "transfusion:19",
+      "mode": "strict_semantic",
+      "answer": "2) 수혈세트를 연결한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:19",
+      "mode": "strict_semantic",
+      "answer": "수혈세트를 3-way에 연결한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:19",
+      "mode": "strict_semantic",
+      "answer": "수혈세트를 연결하고 연결 부위가 단단한지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "extra_content",
+      "description": "원문에 없는 내용 덧붙임(감점 없음)"
+    },
+    {
+      "itemId": "transfusion:19",
+      "mode": "strict_semantic",
+      "answer": "수혈세트를 연결하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "연결을 부정"
+    },
+    {
+      "itemId": "transfusion:20",
+      "mode": "strict_semantic",
+      "answer": "3) 3-way의 조절기를 돌려서 수혈제제가 주입되도록 하고, 수액제제가 연결되어 있는 라인은 다른 수액이 주입되지 않도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:20",
+      "mode": "strict_semantic",
+      "answer": "3-way 조절기를 돌려 혈액이 들어가도록 하고, 수액 라인은 잠가서 다른 수액이 들어가지 않게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현(수액 라인 잠금)"
+    },
+    {
+      "itemId": "transfusion:20",
+      "mode": "strict_semantic",
+      "answer": "3-way 조절기를 돌려 수혈제제와 수액이 함께 주입되도록 한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "수액도 함께 주입되도록 함",
+      "expectedContradictions": [
+        "fluid-flows"
+      ]
+    },
+    {
+      "itemId": "transfusion:20",
+      "mode": "strict_semantic",
+      "answer": "3-way의 조절기를 돌려서 수혈제제가 주입되도록 한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "다른 수액 차단 누락"
+    },
+    {
+      "itemId": "transfusion:20",
+      "mode": "concept",
+      "answer": "수혈제제가 주입되도록 한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:21",
+      "mode": "strict_semantic",
+      "answer": "수혈 시작 및 주입속도를 조절한다. 1) 수혈세트 조절기(clamp)를 열어서 수혈을 시작하고 잘 들어가는지, 팔이 붓지 않는지를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:21",
+      "mode": "strict_semantic",
+      "answer": "수혈세트 클램프를 열어 수혈을 시작하고 주입속도를 조절하며, 잘 들어가는지와 팔이 붓는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현(팔이 붓는지 확인)"
+    },
+    {
+      "itemId": "transfusion:21",
+      "mode": "strict_semantic",
+      "answer": "조절기를 열어 수혈을 시작한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "주입 확인·부종 확인·속도 조절 누락",
+      "expectedMissingConcepts": [
+        "flow-check",
+        "rate-heading",
+        "no-swelling-neg",
+        "swelling-check"
+      ]
+    },
+    {
+      "itemId": "transfusion:21",
+      "mode": "strict_semantic",
+      "answer": "수혈을 시작하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "수혈 시작을 부정"
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "2) 첫 15분 동안 15~20gtts/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "near_verbatim",
+      "answer": "2) 첫 15분 동안 15~20gtts/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "처음 15분간은 분당 15~20방울로 주입속도를 맞춘다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현(분당 방울)"
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "첫 15분 동안 30~40gtt/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "주입속도 값 오류",
+      "expectedNumericErrors": [
+        "initial-rate"
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "첫 15분 동안 15~20mL/hr로 주입속도를 맞춘다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "주입속도 단위 오류(mL/hr)",
+      "expectedNumericErrors": [
+        "initial-rate"
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "concept",
+      "answer": "첫 15분 동안 15~20mL/hr로 주입속도를 맞춘다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "일반 학습에서도 단위 오류는 오답",
+      "expectedNumericErrors": [
+        "initial-rate"
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "첫 15분 동안 20gtt/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "partial",
+      "case": "numeric_error",
+      "description": "범위 일부만 씀",
+      "expectedNumericErrors": [
+        "initial-rate"
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "첫 30분 동안 15~20gtts/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "초기 시간 오류(30분)",
+      "expectedNumericErrors": [
+        "initial-period"
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "첫 15초 동안 15~20gtts/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "초기 시간 단위 오류(15초)",
+      "expectedNumericErrors": [
+        "initial-period"
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "mode": "strict_semantic",
+      "answer": "15~20gtts/min으로 주입속도를 맞춘다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "첫 15분 누락"
+    },
+    {
+      "itemId": "transfusion:23",
+      "mode": "strict_semantic",
+      "answer": "장갑을 벗은 후, 손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:23",
+      "mode": "strict_semantic",
+      "answer": "장갑을 벗고 나서 알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:23",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "장갑 벗기 누락",
+      "expectedMissingConcepts": [
+        "glove-off"
+      ]
+    },
+    {
+      "itemId": "transfusion:23",
+      "mode": "strict_semantic",
+      "answer": "장갑을 벗은 후 물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "transfusion:23",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한 후 장갑을 벗는다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "순서가 바뀜(장갑을 벗은 후 손위생)"
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "strict_semantic",
+      "answer": "수혈 직후 15분간 주의 깊게 관찰하고, 다음사항을 대상자에게 설명한다. 1) 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심/구토, 피부 가려움, 발적, 발열, 오한이 생기면 바로 이야기할 것 2) 혈액제재에 따른 주입시간 3) 수혈 시작 후 15분에 활력징후를 측정할 것",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "near_verbatim",
+      "answer": "수혈 직후 15분간 주의 깊게 관찰하고, 다음사항을 대상자에게 설명한다. 1) 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심/구토, 피부 가려움, 발적, 발열, 오한이 생기면 바로 이야기할 것 2) 혈액제재에 따른 주입시간 3) 수혈 시작 후 15분에 활력징후를 측정할 것",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "strict_semantic",
+      "answer": "수혈 시작 직후 15분간 주의 깊게 관찰하고, 대상자에게 다음을 교육한다. 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심, 구토, 피부 가려움, 발적, 발열, 오한이 있으면 즉시 말할 것, 혈액제제 종류에 따른 주입시간, 수혈 시작 후 15분에 활력징후를 측정한다는 것.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "strict_semantic",
+      "answer": "수혈 직후 30분간 주의 깊게 관찰하고, 다음사항을 대상자에게 설명한다. 1) 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심/구토, 피부 가려움, 발적, 발열, 오한이 생기면 바로 이야기할 것 2) 혈액제재에 따른 주입시간 3) 수혈 시작 후 15분에 활력징후를 측정할 것",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "초기 관찰 시간 오류(30분)",
+      "expectedNumericErrors": [
+        "observe-period"
+      ]
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "strict_semantic",
+      "answer": "수혈 직후 15분간 주의 깊게 관찰하고, 다음사항을 대상자에게 설명한다. 1) 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심/구토, 피부 가려움, 발적, 발열, 오한이 생기면 바로 이야기할 것 2) 혈액제재에 따른 주입시간 3) 수혈 시작 후 1시간에 활력징후를 측정할 것",
+      "expectedStatus": "partial",
+      "case": "numeric_error",
+      "description": "활력징후 측정 시점 오류(1시간)",
+      "expectedNumericErrors": [
+        "vs-time"
+      ]
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "strict_semantic",
+      "answer": "수혈 직후 15분간 주의 깊게 관찰하고, 다음사항을 대상자에게 설명한다. 1) 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심/구토, 피부 가려움, 발적, 발열이 생기면 바로 이야기할 것 2) 혈액제재에 따른 주입시간 3) 수혈 시작 후 15분에 활력징후를 측정할 것",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "오한 누락",
+      "expectedMissingConcepts": [
+        "chills"
+      ]
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "concept",
+      "answer": "수혈 직후 15분간 관찰하고, 부작용 증상이 생기면 바로 이야기하도록 설명한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:24",
+      "mode": "strict_semantic",
+      "answer": "수혈 직후 15분간 관찰한다.",
+      "expectedStatus": "incorrect",
+      "case": "missing_detail",
+      "description": "대상자 설명(교육) 전체 누락"
+    },
+    {
+      "itemId": "transfusion:25",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. (주사바늘은 손상성 폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:25",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리하고, 주사바늘은 손상성 폐기물 용기에, 알코올솜과 주사기는 일반 의료 폐기물 용기에 버린다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:25",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 주사바늘은 일반 의료 폐기물 용기에 버린다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "주사바늘을 일반 의료 폐기물에 버림",
+      "expectedContradictions": [
+        "needle-general"
+      ]
+    },
+    {
+      "itemId": "transfusion:25",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다.",
+      "expectedStatus": "partial",
+      "case": "core_only",
+      "description": "폐기 방법 누락"
+    },
+    {
+      "itemId": "transfusion:26",
+      "mode": "near_verbatim",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "transfusion:26",
+      "mode": "strict_semantic",
+      "answer": "손을 씻는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "물과 비누 누락",
+      "expectedMissingConcepts": [
+        "soap-water"
+      ]
+    },
+    {
+      "itemId": "transfusion:26",
+      "mode": "concept",
+      "answer": "손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:26",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손위생을 한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제",
+      "expectedContradictions": [
+        "rub-instead"
+      ]
+    },
+    {
+      "itemId": "transfusion:27",
+      "mode": "strict_semantic",
+      "answer": "Chart 또는 EMR에 기록한다. (혈액제제의 종류, 혈액형, irradiation 유무, 수혈 양, 주입 시작시간과 주입속도, 수혈 전·중·후 활력징후, 수혈 부작용 발생 유무)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "transfusion:27",
+      "mode": "strict_semantic",
+      "answer": "EMR에 혈액제제 종류, 혈액형, irradiation 유무, 수혈량, 주입 시작 시간과 주입 속도, 수혈 전·중·후 활력징후, 부작용 발생 유무를 기록한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "transfusion:27",
+      "mode": "strict_semantic",
+      "answer": "Chart 또는 EMR에 기록한다. (혈액제제의 종류, 혈액형, 수혈 양, 주입 시작시간과 주입속도, 수혈 전·중·후 활력징후, 수혈 부작용 발생 유무)",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "irradiation 유무 누락",
+      "expectedMissingConcepts": [
+        "irradiation"
+      ]
+    },
+    {
+      "itemId": "transfusion:27",
+      "mode": "concept",
+      "answer": "EMR에 기록한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "transfusion:27",
+      "mode": "strict_semantic",
+      "answer": "EMR에 기록하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "기록을 부정"
+    }
+  ]
+}

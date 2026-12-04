@@ -1,0 +1,54 @@
+[
+  {
+    "skillId": "id",
+    "status": "draft_review_required",
+    "areas": [
+      { "key": "drug-prep", "label": "약물 준비", "itemIds": ["id:2", "id:3", "id:4", "id:5", "id:6", "id:7", "id:10"] },
+      { "key": "dilution", "label": "단계별 약물 희석", "itemIds": ["id:8", "id:9"] },
+      { "key": "patient-id", "label": "대상자 확인", "itemIds": ["id:11", "id:13"] },
+      { "key": "site-selection", "label": "주사 부위 선정", "itemIds": ["id:15"] },
+      { "key": "injection", "label": "피내주사 시행", "itemIds": ["id:17", "id:18", "id:19", "id:20", "id:21", "id:23"] },
+      { "key": "bleb-check", "label": "낭포 확인", "itemIds": ["id:20"] },
+      { "key": "site-marking", "label": "주사 부위 표시", "itemIds": ["id:22"] },
+      { "key": "reading", "label": "피부반응 판독", "itemIds": ["id:28"] },
+      { "key": "emr", "label": "EMR 기록", "itemIds": ["id:29"] }
+    ]
+  },
+  {
+    "skillId": "iv",
+    "status": "draft_review_required",
+    "areas": [
+      { "key": "order-supplies", "label": "수액 처방 및 물품 확인", "itemIds": ["iv:2", "iv:3", "iv:4"] },
+      { "key": "bag-label", "label": "수액백 라벨 작성", "itemIds": ["iv:5"] },
+      { "key": "set-connect", "label": "수액세트 연결", "itemIds": ["iv:6"] },
+      { "key": "air-removal", "label": "공기 제거", "itemIds": ["iv:7"] },
+      { "key": "pump-prep", "label": "Infusion pump 준비", "itemIds": ["iv:8", "iv:9", "iv:14"] },
+      { "key": "patient-id", "label": "대상자 확인", "itemIds": ["iv:10", "iv:12"] },
+      { "key": "venipuncture", "label": "정맥 천자", "itemIds": ["iv:15", "iv:16", "iv:17", "iv:19", "iv:20", "iv:21", "iv:22", "iv:23", "iv:24"] },
+      { "key": "catheter-connect", "label": "카테터 연결", "itemIds": ["iv:25"] },
+      { "key": "patency", "label": "개방성 확인", "itemIds": ["iv:26", "iv:27", "iv:28"] },
+      { "key": "dressing", "label": "드레싱 및 고정", "itemIds": ["iv:28", "iv:29"] },
+      { "key": "rate-setting", "label": "주입속도 설정", "itemIds": ["iv:30", "iv:31", "iv:32", "iv:33"] },
+      { "key": "education", "label": "환자 교육", "itemIds": ["iv:13", "iv:35"] },
+      { "key": "emr", "label": "EMR 기록", "itemIds": ["iv:39"] }
+    ]
+  },
+  {
+    "skillId": "transfusion",
+    "status": "draft_review_required",
+    "areas": [
+      { "key": "order-consent", "label": "수혈 처방 및 동의서 확인", "itemIds": ["transfusion:1"] },
+      { "key": "pre-release-vitals", "label": "혈액 불출 전 활력징후 확인", "itemIds": ["transfusion:2"] },
+      { "key": "two-person-blood-check", "label": "의료인 2인의 혈액 확인", "itemIds": ["transfusion:3"] },
+      { "key": "patient-id", "label": "대상자 확인", "itemIds": ["transfusion:6", "transfusion:8"] },
+      { "key": "pre-transfusion-status", "label": "수혈 전 상태 확인", "itemIds": ["transfusion:9", "transfusion:10", "transfusion:11"] },
+      { "key": "set-connect", "label": "수혈세트 연결", "itemIds": ["transfusion:14", "transfusion:15"] },
+      { "key": "air-removal", "label": "공기 제거", "itemIds": ["transfusion:16", "transfusion:17"] },
+      { "key": "stopcock", "label": "3-way stopcock 연결", "itemIds": ["transfusion:18", "transfusion:19", "transfusion:20"] },
+      { "key": "start-rate", "label": "수혈 시작 및 주입속도 조절", "itemIds": ["transfusion:21", "transfusion:22"] },
+      { "key": "early-observation", "label": "수혈 초기 관찰", "itemIds": ["transfusion:24"] },
+      { "key": "reaction-education", "label": "수혈 부작용 교육", "itemIds": ["transfusion:24"] },
+      { "key": "emr", "label": "수혈 관련 EMR 기록", "itemIds": ["transfusion:27"] }
+    ]
+  }
+]

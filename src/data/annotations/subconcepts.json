@@ -1,0 +1,14 @@
+[
+  {
+    "parentItemId": "im:10",
+    "purpose": "특정 부위 선택 상황과 전체 부위 암기 학습을 구분하기 위한 하위 개념. 평가 항목은 10번 하나다.",
+    "officialItemCount": 1,
+    "status": "draft_review_required",
+    "subconcepts": [
+      { "key": "dorsogluteal", "marker": "①", "label": "둔부의 배면 부위" },
+      { "key": "ventrogluteal", "marker": "②", "label": "둔부의 복면 부위" },
+      { "key": "thigh", "marker": "③", "label": "대퇴 부위" },
+      { "key": "deltoid", "marker": "④", "label": "삼각근 중앙 부위" }
+    ]
+  }
+]

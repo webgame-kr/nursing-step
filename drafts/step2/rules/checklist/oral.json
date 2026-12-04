@@ -1,0 +1,1011 @@
+{
+  "oral:2": {
+    "requiredConcepts": [
+      {
+        "label": "약을 꺼냄",
+        "acceptedExpressions": [
+          "약을 꺼내",
+          "약*꺼내",
+          "약*꺼낸"
+        ]
+      },
+      {
+        "label": "투약처방 확인",
+        "acceptedExpressions": [
+          "투약처방",
+          "투약 처방",
+          "처방"
+        ]
+      },
+      {
+        "label": "투약원칙(5 rights)",
+        "acceptedExpressions": [
+          "투약원칙",
+          "투약 원칙",
+          "5 rights",
+          "5right",
+          "5가지 원칙",
+          "5r 원칙"
+        ]
+      },
+      {
+        "label": "대상자 등록번호",
+        "acceptedExpressions": [
+          "등록번호"
+        ]
+      },
+      {
+        "label": "대상자명",
+        "acceptedExpressions": [
+          "대상자명",
+          "환자명",
+          "대상자 이름",
+          "환자 이름",
+          "대상자의 이름",
+          "환자의 이름"
+        ]
+      },
+      {
+        "label": "약명",
+        "acceptedExpressions": [
+          "약명",
+          "약 이름",
+          "약물명",
+          "약물 이름",
+          "약의 이름",
+          "약물의 이름"
+        ]
+      },
+      {
+        "label": "용량",
+        "acceptedExpressions": [
+          "용량"
+        ]
+      },
+      {
+        "label": "투여경로",
+        "acceptedExpressions": [
+          "투여경로",
+          "투여 경로",
+          "경로"
+        ]
+      },
+      {
+        "label": "시간",
+        "acceptedExpressions": [
+          "시간"
+        ]
+      },
+      {
+        "label": "확인",
+        "acceptedExpressions": [
+          "확인",
+          "대조"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "5 rights 괄호 항목(등록번호·대상자명·약명·용량·투여경로·시간)을 모두 필수로 잡았다. 원문이 \"등\"으로 끝나므로 일부만 요구할지 교수자 검토 필요."
+  },
+  "oral:3-1": {
+    "requiredConcepts": [
+      {
+        "label": "약장에서 꺼낼 때",
+        "acceptedExpressions": [
+          "약장"
+        ]
+      },
+      {
+        "label": "용기표지",
+        "acceptedExpressions": [
+          "용기표지",
+          "용기 표지",
+          "표지",
+          "라벨"
+        ]
+      },
+      {
+        "label": "투약카드",
+        "acceptedExpressions": [
+          "투약카드",
+          "투약 카드",
+          "약카드",
+          "약 카드"
+        ]
+      },
+      {
+        "label": "일치 여부 대조",
+        "acceptedExpressions": [
+          "일치",
+          "대조",
+          "맞는지"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:3-2": {
+    "requiredConcepts": [
+      {
+        "label": "용기표지 다시 확인",
+        "acceptedExpressions": [
+          "용기표지를 다시 확인",
+          "다시*표지*확인",
+          "표지*다시*확인",
+          "표지*재확인",
+          "다시*라벨*확인",
+          "라벨*다시*확인",
+          "라벨*재확인"
+        ]
+      },
+      {
+        "label": "정확한 양",
+        "acceptedExpressions": [
+          "정확한 양",
+          "정량"
+        ]
+      },
+      {
+        "label": "약 수저",
+        "acceptedExpressions": [
+          "약 수저",
+          "약숟가락",
+          "약 숟가락"
+        ]
+      },
+      {
+        "label": "약포지",
+        "acceptedExpressions": [
+          "약포지"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:3-3": {
+    "requiredConcepts": [
+      {
+        "label": "투약카드",
+        "acceptedExpressions": [
+          "투약카드",
+          "투약 카드",
+          "약카드",
+          "약 카드"
+        ]
+      },
+      {
+        "label": "투약쟁반",
+        "acceptedExpressions": [
+          "투약쟁반",
+          "투약 쟁반",
+          "쟁반",
+          "트레이"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:3-4": {
+    "requiredConcepts": [
+      {
+        "label": "약장에 넣을 때",
+        "acceptedExpressions": [
+          "약장에 넣",
+          "약장*넣",
+          "약장*보관"
+        ]
+      },
+      {
+        "label": "투약카드",
+        "acceptedExpressions": [
+          "투약카드",
+          "투약 카드",
+          "약카드",
+          "약 카드"
+        ]
+      },
+      {
+        "label": "다시 대조",
+        "acceptedExpressions": [
+          "다시 대조",
+          "다시*대조",
+          "재대조",
+          "다시*확인",
+          "재확인"
+        ]
+      },
+      {
+        "label": "병실번호",
+        "acceptedExpressions": [
+          "병실번호",
+          "병실 번호",
+          "호실"
+        ]
+      },
+      {
+        "label": "침상번호",
+        "acceptedExpressions": [
+          "침상번호",
+          "침상 번호",
+          "침대번호",
+          "침대 번호"
+        ]
+      },
+      {
+        "label": "대상자명",
+        "acceptedExpressions": [
+          "대상자명",
+          "환자명",
+          "대상자 이름",
+          "환자 이름",
+          "대상자의 이름",
+          "환자의 이름"
+        ]
+      },
+      {
+        "label": "처방번호",
+        "acceptedExpressions": [
+          "처방번호",
+          "처방 번호"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-1": {
+    "requiredConcepts": [
+      {
+        "label": "약장에서 꺼낼 때",
+        "acceptedExpressions": [
+          "약장에서 꺼낼",
+          "약장*꺼내",
+          "약장*꺼낼",
+          "약장*꺼낸"
+        ]
+      },
+      {
+        "label": "약병 표지",
+        "acceptedExpressions": [
+          "약병의 표지",
+          "표지",
+          "라벨"
+        ]
+      },
+      {
+        "label": "확인",
+        "acceptedExpressions": [
+          "확인",
+          "대조"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-2": {
+    "requiredConcepts": [
+      {
+        "label": "약을 따르기 전",
+        "acceptedExpressions": [
+          "따르기 전",
+          "따르기*전",
+          "붓기 전"
+        ]
+      },
+      {
+        "label": "약병 표지 다시 확인",
+        "acceptedExpressions": [
+          "다시 약병의 표지를 확인",
+          "다시*표지*확인",
+          "표지*다시*확인",
+          "표지*재확인",
+          "다시*라벨*확인",
+          "라벨*다시*확인",
+          "라벨*재확인"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "따른 후에 확인",
+      "따른 후 확인",
+      "따른 후에 표지",
+      "따른 후 표지"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-3": {
+    "requiredConcepts": [
+      {
+        "label": "가라앉은 약",
+        "acceptedExpressions": [
+          "가라앉은",
+          "가라앉",
+          "침전"
+        ]
+      },
+      {
+        "label": "잘 섞이도록",
+        "acceptedExpressions": [
+          "섞이도록",
+          "섞이게",
+          "섞일",
+          "섞어",
+          "혼합"
+        ]
+      },
+      {
+        "label": "병을 흔든다",
+        "acceptedExpressions": [
+          "흔든다",
+          "흔들"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-4": {
+    "requiredConcepts": [
+      {
+        "label": "약 잔 눈금",
+        "acceptedExpressions": [
+          "눈금"
+        ]
+      },
+      {
+        "label": "눈높이",
+        "acceptedExpressions": [
+          "눈높이",
+          "눈 높이"
+        ]
+      },
+      {
+        "label": "약병 라벨을 위로",
+        "acceptedExpressions": [
+          "라벨을 위로",
+          "라벨*위로",
+          "라벨*위쪽",
+          "라벨이 위",
+          "표지*위로"
+        ]
+      },
+      {
+        "label": "정확한 양",
+        "acceptedExpressions": [
+          "정확한 양",
+          "정량"
+        ]
+      },
+      {
+        "label": "따른다",
+        "acceptedExpressions": [
+          "따른다",
+          "따르",
+          "붓는"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "라벨을 아래로",
+      "라벨이 아래"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-5": {
+    "requiredConcepts": [
+      {
+        "label": "약 잔",
+        "acceptedExpressions": [
+          "약 잔",
+          "약잔",
+          "약컵",
+          "약 컵"
+        ]
+      },
+      {
+        "label": "투약카드",
+        "acceptedExpressions": [
+          "투약카드",
+          "투약 카드",
+          "약카드",
+          "약 카드"
+        ]
+      },
+      {
+        "label": "투약쟁반",
+        "acceptedExpressions": [
+          "투약쟁반",
+          "투약 쟁반",
+          "쟁반",
+          "트레이"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-6": {
+    "requiredConcepts": [
+      {
+        "label": "약이 흐른 자국",
+        "acceptedExpressions": [
+          "흐른 자국",
+          "흐른*자국",
+          "흘러내린*자국",
+          "흘린*자국"
+        ]
+      },
+      {
+        "label": "휴지나 깨끗한 거즈",
+        "acceptedExpressions": [
+          "휴지",
+          "거즈"
+        ]
+      },
+      {
+        "label": "닦는다",
+        "acceptedExpressions": [
+          "닦는다",
+          "닦"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:4-7": {
+    "requiredConcepts": [
+      {
+        "label": "약병 표지 다시 확인",
+        "acceptedExpressions": [
+          "약병의 표지를 다시 확인",
+          "다시*표지*확인",
+          "표지*다시*확인",
+          "표지*재확인",
+          "다시*라벨*확인",
+          "라벨*다시*확인",
+          "라벨*재확인"
+        ]
+      },
+      {
+        "label": "약장에 넣는다",
+        "acceptedExpressions": [
+          "약장에 넣",
+          "약장*넣",
+          "약장*보관"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:5": {
+    "requiredConcepts": [
+      {
+        "label": "약을 차린 트레이",
+        "acceptedExpressions": [
+          "트레이",
+          "쟁반"
+        ]
+      },
+      {
+        "label": "대상자에게 가지고 감",
+        "acceptedExpressions": [
+          "가지고 가",
+          "가져가",
+          "가지고 간"
+        ]
+      },
+      {
+        "label": "간호사 자신을 소개",
+        "acceptedExpressions": [
+          "자신을 소개",
+          "소개"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:7": {
+    "requiredConcepts": [
+      {
+        "label": "이름 질문",
+        "acceptedExpressions": [
+          "이름",
+          "성함"
+        ]
+      },
+      {
+        "label": "등록번호",
+        "acceptedExpressions": [
+          "등록번호"
+        ]
+      },
+      {
+        "label": "개방형 질문",
+        "acceptedExpressions": [
+          "개방형"
+        ]
+      },
+      {
+        "label": "환자확인팔찌",
+        "acceptedExpressions": [
+          "환자확인팔찌",
+          "환자 확인 팔찌",
+          "확인팔찌",
+          "팔찌"
+        ]
+      },
+      {
+        "label": "약카드",
+        "acceptedExpressions": [
+          "약카드",
+          "약 카드",
+          "투약카드",
+          "투약 카드"
+        ]
+      },
+      {
+        "label": "대조하여 확인",
+        "acceptedExpressions": [
+          "대조",
+          "비교"
+        ]
+      },
+      {
+        "label": "무의식 대상자",
+        "acceptedExpressions": [
+          "무의식",
+          "의식이 없",
+          "의식 없"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "폐쇄형"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:8": {
+    "requiredConcepts": [
+      {
+        "label": "약 종류",
+        "acceptedExpressions": [
+          "약 종류",
+          "약의 종류",
+          "약물 종류",
+          "약물의 종류"
+        ]
+      },
+      {
+        "label": "투여 목적",
+        "acceptedExpressions": [
+          "투여 목적",
+          "목적"
+        ]
+      },
+      {
+        "label": "부작용",
+        "acceptedExpressions": [
+          "부작용"
+        ]
+      },
+      {
+        "label": "설명",
+        "acceptedExpressions": [
+          "설명"
+        ]
+      },
+      {
+        "label": "질문하도록 함",
+        "acceptedExpressions": [
+          "질문하도록",
+          "질문",
+          "의문사항",
+          "궁금"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:9": {
+    "requiredConcepts": [
+      {
+        "label": "앉거나 파울러씨 체위",
+        "acceptedExpressions": [
+          "앉거나",
+          "파울러",
+          "fowler",
+          "앉도록",
+          "앉게",
+          "앉힌",
+          "앉아",
+          "좌위"
+        ]
+      },
+      {
+        "label": "앉는 것이 금기라면",
+        "acceptedExpressions": [
+          "금기",
+          "앉을 수 없"
+        ]
+      },
+      {
+        "label": "측위",
+        "acceptedExpressions": [
+          "측위",
+          "옆으로 누"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "\"앉는\"은 금기 문장에도 쓰여 앉기/파울러 개념의 표현에서 뺐다."
+  },
+  "oral:10": {
+    "requiredConcepts": [
+      {
+        "label": "흘리지 않도록",
+        "acceptedExpressions": [
+          "흘리지 않도록",
+          "흘리지",
+          "흘리는",
+          "흘림"
+        ]
+      },
+      {
+        "label": "휴지나 수건",
+        "acceptedExpressions": [
+          "휴지",
+          "수건",
+          "타월"
+        ]
+      },
+      {
+        "label": "대준다",
+        "acceptedExpressions": [
+          "대준다",
+          "대주",
+          "대어 준",
+          "받쳐"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:11": {
+    "requiredConcepts": [
+      {
+        "label": "연하곤란 확인",
+        "acceptedExpressions": [
+          "연하곤란",
+          "연하 곤란",
+          "삼킴곤란",
+          "삼킴 곤란",
+          "연하장애",
+          "삼킴장애",
+          "삼킴 장애"
+        ]
+      },
+      {
+        "label": "침을 삼키거나 물 한 모금",
+        "acceptedExpressions": [
+          "침을 삼켜",
+          "침*삼키",
+          "침*삼켜",
+          "물을 한 모금",
+          "물*한 모금",
+          "물*마셔",
+          "물*마시"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:12": {
+    "requiredConcepts": [
+      {
+        "label": "입 속에 부드럽게 넣음",
+        "acceptedExpressions": [
+          "입 속에",
+          "입속에",
+          "입 안에",
+          "입안에"
+        ]
+      },
+      {
+        "label": "한 번에 한 알씩",
+        "acceptedExpressions": [
+          "한 알씩",
+          "한알씩",
+          "하나씩"
+        ]
+      },
+      {
+        "label": "알약 복용 후 물약",
+        "acceptedExpressions": [
+          "알약 복용 후에 물약",
+          "알약*후*물약",
+          "물약*알약*후",
+          "물약은 마지막",
+          "물약은 나중"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "한꺼번에 복용한다",
+      "한꺼번에 복용하도록",
+      "한꺼번에 복용시킨",
+      "물약을 먼저",
+      "물약 복용 후에 알약",
+      "물약 복용 후 알약"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:13": {
+    "requiredConcepts": [
+      {
+        "label": "다 삼킬 때까지",
+        "acceptedExpressions": [
+          "삼킬 때까지",
+          "다 삼킬",
+          "삼키는 것을 확인",
+          "삼키는지 확인"
+        ]
+      },
+      {
+        "label": "대상자 옆에 있음",
+        "acceptedExpressions": [
+          "옆에 있",
+          "곁에 있",
+          "옆에서",
+          "곁에서"
+        ]
+      },
+      {
+        "label": "말을 시키거나 입을 벌려 봄",
+        "acceptedExpressions": [
+          "말을 시켜",
+          "말*시켜",
+          "입을 벌려",
+          "입*벌려",
+          "입*벌리"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:14": {
+    "requiredConcepts": [
+      {
+        "label": "투약카드를 뒤집어 놓음",
+        "acceptedExpressions": [
+          "투약카드*뒤집",
+          "약카드*뒤집",
+          "카드*뒤집"
+        ]
+      },
+      {
+        "label": "빈 약잔",
+        "acceptedExpressions": [
+          "빈 약잔",
+          "빈 약 잔",
+          "빈 약컵"
+        ]
+      },
+      {
+        "label": "쟁반 한 쪽 옆",
+        "acceptedExpressions": [
+          "쟁반 한 쪽",
+          "쟁반*옆",
+          "쟁반*한쪽",
+          "트레이*옆",
+          "트레이*한쪽"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:15": {
+    "requiredConcepts": [
+      {
+        "label": "투약 후",
+        "acceptedExpressions": [
+          "투약 후",
+          "복용 후",
+          "약을 먹은 후"
+        ]
+      },
+      {
+        "label": "편안한 체위",
+        "acceptedExpressions": [
+          "편안한 체위",
+          "편안한 자세",
+          "편안한*체위",
+          "편안한*자세",
+          "편한 자세",
+          "편한 체위"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:17": {
+    "requiredConcepts": [
+      {
+        "label": "사용한 물품",
+        "acceptedExpressions": [
+          "사용한 물품",
+          "물품"
+        ]
+      },
+      {
+        "label": "정리",
+        "acceptedExpressions": [
+          "정리"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral:19": {
+    "requiredConcepts": [
+      {
+        "label": "투약카드를 보면서",
+        "acceptedExpressions": [
+          "투약카드를 보면서",
+          "투약카드*보면서",
+          "투약카드*보며",
+          "투약카드*참고",
+          "약카드*보면서",
+          "약카드*보며"
+        ]
+      },
+      {
+        "label": "chart 또는 EMR",
+        "acceptedExpressions": [
+          "emr",
+          "chart",
+          "차트",
+          "전자의무기록"
+        ]
+      },
+      {
+        "label": "기록",
+        "acceptedExpressions": [
+          "기록",
+          "차팅"
+        ]
+      },
+      {
+        "label": "대상자명",
+        "acceptedExpressions": [
+          "대상자명",
+          "환자명",
+          "대상자 이름",
+          "환자 이름",
+          "대상자의 이름",
+          "환자의 이름"
+        ]
+      },
+      {
+        "label": "약명",
+        "acceptedExpressions": [
+          "약명",
+          "약 이름",
+          "약물명",
+          "약물 이름",
+          "약의 이름",
+          "약물의 이름"
+        ]
+      },
+      {
+        "label": "용량",
+        "acceptedExpressions": [
+          "용량"
+        ]
+      },
+      {
+        "label": "경로",
+        "acceptedExpressions": [
+          "경로"
+        ]
+      },
+      {
+        "label": "시간",
+        "acceptedExpressions": [
+          "시간"
+        ]
+      },
+      {
+        "label": "서명",
+        "acceptedExpressions": [
+          "서명",
+          "사인"
+        ]
+      },
+      {
+        "label": "대상자의 반응",
+        "acceptedExpressions": [
+          "대상자의 반응",
+          "반응"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "기록 항목 중 skill.emr.fieldRules에서 conditional(해당 시)인 항목(필요시투약목적, 투약못한이유)은 필수에서 뺐다. 다른 단원 EMR 규칙과 같은 기준."
+  },
+  "oral:20": {
+    "requiredConcepts": [
+      {
+        "label": "투약 종료한 카드",
+        "acceptedExpressions": [
+          "투약 종료",
+          "투약이 끝난",
+          "투약 끝난",
+          "투약 완료",
+          "투약이 완료"
+        ]
+      },
+      {
+        "label": "환자이름 확인",
+        "acceptedExpressions": [
+          "환자이름을 확인",
+          "환자이름*확인",
+          "이름*확인",
+          "대상자명*확인",
+          "이름*대조"
+        ]
+      },
+      {
+        "label": "약칸에 약카드를 넣음",
+        "acceptedExpressions": [
+          "약칸에 약카드를 넣",
+          "약칸*넣",
+          "약 칸*넣"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  }
+}

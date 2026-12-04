@@ -1,0 +1,2167 @@
+{
+  "skillId": "oral",
+  "version": "2.0.0-draft",
+  "authoredFrom": "checklist_original_text",
+  "rules": [
+    {
+      "itemId": "oral:1",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.wash-act}",
+            "{hh.hygiene-act}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손을 씻는다"
+        },
+        {
+          "id": "wash-method",
+          "label": "씻는 방법(물·비누 손씻기)",
+          "acceptedExpressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        },
+        {
+          "id": "soap-water",
+          "label": "물과 비누",
+          "acceptedExpressions": [
+            "{hh.soap-water}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "rub-instead",
+          "label": "물·비누 손씻기 대신 손소독제 사용",
+          "expressions": [
+            "{hh.rub-agent}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:2",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "check",
+          "label": "투약처방과 투약원칙 확인",
+          "acceptedExpressions": [
+            "{act.check}",
+            "{act.compare}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "확인한다"
+        },
+        {
+          "id": "take-out",
+          "label": "대상자의 약을 꺼냄",
+          "acceptedExpressions": [
+            "약*{med.take-out}",
+            "{med.take-out}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약을 꺼내어"
+        },
+        {
+          "id": "from-card-board",
+          "label": "투약카드(약 카드 판)에서",
+          "acceptedExpressions": [
+            "{pid.med-card}",
+            "카드판",
+            "카드 판"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드(또는 약 카드 판)에서"
+        },
+        {
+          "id": "order",
+          "label": "투약처방",
+          "acceptedExpressions": [
+            "{med.order}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약처방"
+        },
+        {
+          "id": "five-rights",
+          "label": "투약원칙(5 rights)",
+          "acceptedExpressions": [
+            "{med.five-rights}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약원칙(5 rights"
+        },
+        {
+          "id": "right-reg-no",
+          "label": "대상자 등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자 등록번호"
+        },
+        {
+          "id": "right-name",
+          "label": "대상자명",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자명"
+        },
+        {
+          "id": "right-drug",
+          "label": "약명",
+          "acceptedExpressions": [
+            "{med.drug-name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약명"
+        },
+        {
+          "id": "right-dose",
+          "label": "용량",
+          "acceptedExpressions": [
+            "{med.dose}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "용량"
+        },
+        {
+          "id": "right-route",
+          "label": "투여경로",
+          "acceptedExpressions": [
+            "{med.route}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투여경로"
+        },
+        {
+          "id": "right-time",
+          "label": "시간",
+          "acceptedExpressions": [
+            "{med.time}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "시간 등"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "order-source",
+          "label": "투약카드 또는 컴퓨터 출력물",
+          "acceptedExpressions": [
+            "컴퓨터*출력물",
+            "출력물",
+            "{pid.med-card}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "투약카드 또는 컴퓨터 출력물 등"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "원문 괄호의 5 rights 항목은 \"등\"으로 끝나지만 원문 암기 대상이라 required 세부사항(critical=false)으로 두었다. 일부만 요구할지 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "oral:3-1",
+      "itemCondition": "oral_form_tablet",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "compare",
+          "label": "용기표지와 투약카드 대조",
+          "acceptedExpressions": [
+            "{act.compare}",
+            "일치*보",
+            "같은지*보",
+            "같은지*{act.check}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약카드와 대조한다"
+        },
+        {
+          "id": "label",
+          "label": "용기표지",
+          "acceptedExpressions": [
+            "{med.label}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "용기표지에 쓰여 있는 내용"
+        },
+        {
+          "id": "card",
+          "label": "투약카드",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드에 쓰여 있는 내용"
+        },
+        {
+          "id": "timing-take-out",
+          "label": "약장에서 꺼낼 때(첫 번째 확인 시점)",
+          "acceptedExpressions": [
+            "{med.cabinet}*{med.take-out}",
+            "꺼낼*때",
+            "꺼내는*때",
+            "꺼내면서",
+            "꺼낼때"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약장에서 꺼낼 때"
+        },
+        {
+          "id": "container",
+          "label": "약통·약병",
+          "acceptedExpressions": [
+            "{med.container}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약통이나 약병을"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "find",
+          "label": "약을 찾음",
+          "acceptedExpressions": [
+            "찾아",
+            "찾는",
+            "찾고",
+            "찾은"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "약을 찾아서"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:3-2",
+      "itemCondition": "oral_form_tablet",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "recheck-label",
+          "label": "용기표지 다시 확인",
+          "acceptedExpressions": [
+            "{med.label}*{act.check}",
+            "{med.label}*{act.compare}",
+            "{med.label}*읽"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "용기표지를 다시 확인하고"
+        },
+        {
+          "id": "again",
+          "label": "다시(두 번째 확인)",
+          "acceptedExpressions": [
+            "{med.again}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "다시 확인하고"
+        },
+        {
+          "id": "dispense",
+          "label": "약을 꺼냄",
+          "acceptedExpressions": [
+            "{med.take-out}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "약을 약 수저로 꺼내어"
+        },
+        {
+          "id": "exact-amount",
+          "label": "정확한 양",
+          "acceptedExpressions": [
+            "{med.exact-amount}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "정확한 양의 약을"
+        },
+        {
+          "id": "spoon",
+          "label": "약 수저 사용",
+          "acceptedExpressions": [
+            "{med.spoon}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약 수저로"
+        },
+        {
+          "id": "wrap",
+          "label": "약포지에 쌈",
+          "acceptedExpressions": [
+            "{med.paper}*싸",
+            "{med.paper}*싼",
+            "{med.paper}*쌉",
+            "{med.paper}*담",
+            "{med.paper}*넣",
+            "{med.paper}*포장"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약포지에 싼다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "from-container",
+          "label": "병이나 통에서",
+          "acceptedExpressions": [
+            "{med.container}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "병이나 통에서"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:3-3",
+      "itemCondition": "oral_form_tablet",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "place-tray",
+          "label": "투약쟁반에 놓음",
+          "acceptedExpressions": [
+            "{med.tray}*놓",
+            "{med.tray}*올려",
+            "{med.tray}*올린",
+            "{med.tray}*올리",
+            "{med.tray}*둔",
+            "{med.tray}*두",
+            "{med.tray}*담"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약쟁반에 놓는다"
+        },
+        {
+          "id": "with-card",
+          "label": "투약카드와 같이",
+          "acceptedExpressions": [
+            "{pid.med-card}*{med.together}",
+            "{med.together}*{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드와 같이"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:3-4",
+      "itemCondition": "oral_form_tablet",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "compare",
+          "label": "투약카드와 대조",
+          "acceptedExpressions": [
+            "{act.compare}",
+            "{pid.med-card}*{act.check}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약카드와 다시 대조한다"
+        },
+        {
+          "id": "again",
+          "label": "다시(세 번째 확인)",
+          "acceptedExpressions": [
+            "{med.again}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "다시 대조한다"
+        },
+        {
+          "id": "card",
+          "label": "투약카드",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드와"
+        },
+        {
+          "id": "timing-return",
+          "label": "약장에 넣을 때",
+          "acceptedExpressions": [
+            "{med.cabinet}*넣",
+            "{med.cabinet}*돌려",
+            "{med.cabinet}*보관",
+            "{med.cabinet}*정리",
+            "넣을*때",
+            "넣을때",
+            "제자리"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약장에 넣을 때"
+        },
+        {
+          "id": "ward-no",
+          "label": "병실번호",
+          "acceptedExpressions": [
+            "병실번호",
+            "병실 번호",
+            "병실호수",
+            "호실"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "병실번호"
+        },
+        {
+          "id": "bed-no",
+          "label": "침상번호",
+          "acceptedExpressions": [
+            "침상번호",
+            "침상 번호",
+            "침대번호",
+            "침대 번호",
+            "베드번호"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "침상번호"
+        },
+        {
+          "id": "patient-name",
+          "label": "대상자명",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자명"
+        },
+        {
+          "id": "order-no",
+          "label": "처방번호",
+          "acceptedExpressions": [
+            "처방번호",
+            "처방 번호",
+            "오더번호"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "처방번호"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "container",
+          "label": "병이나 통",
+          "acceptedExpressions": [
+            "{med.container}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "병이나 통을"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "괄호 속 (병실번호와 침상번호, 대상자명, 처방번호)는 \"등\" 없이 나열되어 required 세부사항으로 두었다. 약장에 넣을 때 투약카드와 대조하는 내용이 대상자 정보라는 점이 원문상 어색함 — 원문 확인 필요."
+      ]
+    },
+    {
+      "itemId": "oral:4-1",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "check-label",
+          "label": "약병 표지 확인",
+          "acceptedExpressions": [
+            "{med.label}*{act.check}",
+            "{med.label}*{act.compare}",
+            "{med.label}*읽",
+            "{med.label}*재확인"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "약병의 표지에 쓰여 있는 내용을 확인한다"
+        },
+        {
+          "id": "timing-take-out",
+          "label": "약장에서 꺼낼 때(첫 번째 확인 시점)",
+          "acceptedExpressions": [
+            "{med.cabinet}*{med.take-out}",
+            "꺼낼*때",
+            "꺼내는*때",
+            "꺼내면서",
+            "꺼낼때"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약장에서 꺼낼 때"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "bottle",
+          "label": "약병",
+          "acceptedExpressions": [
+            "{med.container}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "약병의"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:4-2",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "check-label",
+          "label": "약병 표지 확인",
+          "acceptedExpressions": [
+            "{med.label}*{act.check}",
+            "{med.label}*{act.compare}",
+            "{med.label}*읽",
+            "{med.label}*재확인"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "약병의 표지를 확인한다"
+        },
+        {
+          "id": "again",
+          "label": "다시(두 번째 확인)",
+          "acceptedExpressions": [
+            "{med.again}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "다시 약병의 표지를"
+        },
+        {
+          "id": "timing-before-pour",
+          "label": "약을 따르기 전에",
+          "acceptedExpressions": [
+            "따르기*전",
+            "붓기*전",
+            "따르기*앞서",
+            "따르기에*앞서",
+            "붓기*앞서"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약을 따르기 전에"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:4-3",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "shake",
+          "label": "병을 흔듦",
+          "acceptedExpressions": [
+            "흔들",
+            "흔든",
+            "흔드",
+            "쉐이킹"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "병을 흔든다"
+        },
+        {
+          "id": "mix",
+          "label": "잘 섞이도록",
+          "acceptedExpressions": [
+            "섞이",
+            "섞",
+            "혼합",
+            "고루",
+            "골고루",
+            "균일"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "잘 섞이도록"
+        },
+        {
+          "id": "sediment",
+          "label": "밑에 가라앉은 약",
+          "acceptedExpressions": [
+            "가라앉",
+            "침전",
+            "밑에"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "밑에 가라앉은 약이"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:4-4",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "pour",
+          "label": "정확한 양을 따름",
+          "acceptedExpressions": [
+            "{med.pour}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "정확한 양을 따른다"
+        },
+        {
+          "id": "exact-amount",
+          "label": "정확한 양",
+          "acceptedExpressions": [
+            "{med.exact-amount}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "정확한 양을"
+        },
+        {
+          "id": "cup-scale",
+          "label": "약 잔 눈금",
+          "acceptedExpressions": [
+            "눈금"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약 잔 눈금을"
+        },
+        {
+          "id": "eye-level",
+          "label": "눈높이",
+          "acceptedExpressions": [
+            "눈높이",
+            "눈 높이",
+            "눈의*높이",
+            "눈과*같은*높이",
+            "눈과*수평",
+            "시선*수평",
+            "눈높이*맞"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "눈높이로 하고"
+        },
+        {
+          "id": "label-up",
+          "label": "약병 라벨을 위로",
+          "acceptedExpressions": [
+            "{med.label}*위로",
+            "{med.label}*위쪽",
+            "{med.label}*위를*향",
+            "{med.label}*손바닥"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약병 라벨을 위로 하여"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "label-down",
+          "label": "라벨을 아래로 하고 따름",
+          "expressions": [
+            "{med.label}*아래로",
+            "{med.label}*아래쪽",
+            "{med.label}*밑으로"
+          ],
+          "severity": "minor",
+          "sourceExcerpt": "약병 라벨을 위로 하여"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:4-5",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "place-tray",
+          "label": "투약쟁반에 놓음",
+          "acceptedExpressions": [
+            "{med.tray}*놓",
+            "{med.tray}*올려",
+            "{med.tray}*올린",
+            "{med.tray}*올리",
+            "{med.tray}*둔",
+            "{med.tray}*두",
+            "{med.tray}*담"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약쟁반에 놓는다"
+        },
+        {
+          "id": "cup",
+          "label": "약 잔",
+          "acceptedExpressions": [
+            "{med.cup}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약 잔을"
+        },
+        {
+          "id": "with-card",
+          "label": "투약카드와 함께",
+          "acceptedExpressions": [
+            "{pid.med-card}*{med.together}",
+            "{med.together}*{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드와 함께"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:4-6",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "wipe-drip",
+          "label": "약이 흐른 자국을 닦음",
+          "acceptedExpressions": [
+            "흐른*{act.wipe}",
+            "자국*{act.wipe}",
+            "흘린*{act.wipe}",
+            "묻은*{act.wipe}",
+            "{med.container}*{act.wipe}",
+            "흐른*자국*제거",
+            "흘린*자국*제거"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "약이 흐른 자국은 휴지나 깨끗한 거즈로 닦는다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "tissue",
+          "label": "휴지",
+          "acceptedExpressions": [
+            "휴지",
+            "티슈"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "휴지나"
+        },
+        {
+          "id": "gauze",
+          "label": "깨끗한 거즈",
+          "acceptedExpressions": [
+            "거즈",
+            "gauze"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "깨끗한 거즈로"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "wipe-material",
+          "label": "휴지 또는 깨끗한 거즈",
+          "conceptIds": [
+            "tissue",
+            "gauze"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "휴지나 깨끗한 거즈로"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:4-7",
+      "itemCondition": "oral_form_liquid",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "check-label",
+          "label": "약병 표지 확인",
+          "acceptedExpressions": [
+            "{med.label}*{act.check}",
+            "{med.label}*{act.compare}",
+            "{med.label}*읽",
+            "{med.label}*재확인"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "약병의 표지를 다시 확인하고"
+        },
+        {
+          "id": "again",
+          "label": "다시(세 번째 확인)",
+          "acceptedExpressions": [
+            "{med.again}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "다시 확인하고"
+        },
+        {
+          "id": "return-cabinet",
+          "label": "약장에 넣음",
+          "acceptedExpressions": [
+            "{med.cabinet}*넣",
+            "{med.cabinet}*보관",
+            "{med.cabinet}*돌려",
+            "{med.cabinet}*정리",
+            "{med.cabinet}*두",
+            "제자리"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약을 약장에 넣는다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:5",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "introduce",
+          "label": "자신을 소개",
+          "acceptedExpressions": [
+            "{act.introduce}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "자신을 소개한다"
+        },
+        {
+          "id": "self",
+          "label": "간호사 자신",
+          "acceptedExpressions": [
+            "{pt.self}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "간호사 자신을"
+        },
+        {
+          "id": "bring",
+          "label": "약을 차린 트레이를 가지고 감",
+          "acceptedExpressions": [
+            "{med.tray}*가지고",
+            "{med.tray}*들고",
+            "{med.tray}*가져",
+            "{med.tray}*챙겨"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약을 차린 트레이를 대상자에게 가지고 가서"
+        },
+        {
+          "id": "to-patient",
+          "label": "대상자에게 감",
+          "acceptedExpressions": [
+            "{pt.patient}에게",
+            "{pt.patient}한테",
+            "{pt.patient}*앞",
+            "{pt.patient}*곁",
+            "병실",
+            "침상",
+            "베드"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자에게"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:6",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:7",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "confirm",
+          "label": "대상자 확인",
+          "acceptedExpressions": [
+            "{pid.confirm}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "대상자를 확인한다"
+        },
+        {
+          "id": "name",
+          "label": "이름",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자의 이름",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "reg-no",
+          "label": "등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "등록번호",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "open-question",
+          "label": "개방형 질문",
+          "acceptedExpressions": [
+            "{pid.open-question}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "개방형으로 질문하여",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "wristband",
+          "label": "환자확인팔찌",
+          "acceptedExpressions": [
+            "{pid.wristband}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "환자확인팔찌"
+        },
+        {
+          "id": "med-card",
+          "label": "약카드",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약카드"
+        },
+        {
+          "id": "compare",
+          "label": "팔찌와 약카드 대조",
+          "acceptedExpressions": [
+            "{act.compare}",
+            "통해*확인"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대조하여"
+        },
+        {
+          "id": "unconscious-clause",
+          "label": "무의식 대상자 확인 방법",
+          "acceptedExpressions": [
+            "{pid.unconscious}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "단, 무의식 대상자의 경우",
+          "recallOnly": true
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "open-question-unconscious",
+          "label": "무의식 대상자에게 개방형 질문",
+          "expressions": [
+            "{pid.open-question}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다",
+          "appliesWhen": "patient_unconscious"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "patient_unconscious",
+          "whenUnknown": "required",
+          "sourceExcerpt": "단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다"
+        }
+      ],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:8",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "explain",
+          "label": "약에 대해 설명",
+          "acceptedExpressions": [
+            "설명",
+            "교육",
+            "안내",
+            "알려"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "에 대하여 설명한"
+        },
+        {
+          "id": "drug-kind",
+          "label": "약 종류",
+          "acceptedExpressions": [
+            "{med.drug-kind}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약 종류"
+        },
+        {
+          "id": "purpose",
+          "label": "투여 목적",
+          "acceptedExpressions": [
+            "{med.purpose}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투여 목적"
+        },
+        {
+          "id": "side-effect",
+          "label": "부작용",
+          "acceptedExpressions": [
+            "{med.side-effect}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "부작용"
+        },
+        {
+          "id": "invite-questions",
+          "label": "의문사항이 있으면 질문하도록 함",
+          "acceptedExpressions": [
+            "{act.ask-questions}",
+            "의문"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "의문사항이 있으면 질문하도록 한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:9",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "contraindicated",
+          "label": "앉는 것이 금기라면",
+          "acceptedExpressions": [
+            "금기",
+            "앉을*수*없",
+            "앉지*못",
+            "앉기*어려",
+            "앉기*힘들"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "앉는 것이 금기라면"
+        },
+        {
+          "id": "lateral",
+          "label": "측위",
+          "acceptedExpressions": [
+            "측위",
+            "옆으로*누",
+            "옆으로*눕",
+            "옆으로*눕"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "측위를 취하도록 돕는다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "sit",
+          "label": "앉은 자세",
+          "acceptedExpressions": [
+            "앉거나",
+            "앉은",
+            "앉아",
+            "앉도록",
+            "앉히",
+            "앉게",
+            "좌위"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "앉거나"
+        },
+        {
+          "id": "fowler",
+          "label": "파울러씨 체위",
+          "acceptedExpressions": [
+            "파울러",
+            "fowler",
+            "반좌위"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "파울러씨 체위"
+        },
+        {
+          "id": "purpose",
+          "label": "약을 먹을 수 있도록",
+          "acceptedExpressions": [
+            "먹을*수*있도록",
+            "복용*수*있도록",
+            "먹기*쉽",
+            "복용하기*쉽"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "약을 먹을 수 있도록"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "upright",
+          "label": "앉거나 파울러씨 체위",
+          "conceptIds": [
+            "sit",
+            "fowler"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "앉거나 파울러씨 체위를 취하도록"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:10",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "provide-cloth",
+          "label": "휴지나 수건을 대줌",
+          "acceptedExpressions": [
+            "{med.cloth}*대",
+            "{med.cloth}*받쳐",
+            "{med.cloth}*받치",
+            "{med.cloth}*깔",
+            "{med.cloth}*드리",
+            "{med.cloth}*제공",
+            "{med.cloth}*준비"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "휴지나 수건을 대준다"
+        },
+        {
+          "id": "prevent-spill",
+          "label": "흘리지 않도록",
+          "acceptedExpressions": [
+            "흘리",
+            "흐르",
+            "흘러"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "흘리지 않도록",
+          "polarity": "negative"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "\"흘림 방지\"처럼 부정 표지 없이 쓴 목적 표현은 엔진이 부정으로 보지 못해 목적 개념을 충족하지 못한다(실전 대비 모드 부분 정답)."
+      ]
+    },
+    {
+      "itemId": "oral:11",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "dysphagia-check",
+          "label": "연하곤란 확인",
+          "acceptedExpressions": [
+            "{med.dysphagia}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "연하곤란이 있는지 확인하기 위해"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "saliva",
+          "label": "침을 삼켜봄",
+          "acceptedExpressions": [
+            "침*삼키",
+            "침*삼켜",
+            "침*삼킨",
+            "침*삼킴"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "침을 삼켜보거나"
+        },
+        {
+          "id": "water",
+          "label": "물을 한 모금 마셔봄",
+          "acceptedExpressions": [
+            "물*모금",
+            "물*마셔",
+            "물*마시",
+            "물*마심",
+            "물*삼켜"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "물을 한 모금 마셔보도록 한다"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "test-method",
+          "label": "침 삼키기 또는 물 한 모금",
+          "conceptIds": [
+            "saliva",
+            "water"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "침을 삼켜보거나 물을 한 모금 마셔보도록 한다"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:12",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "one-at-a-time",
+          "label": "한 번에 한 알씩 복용",
+          "acceptedExpressions": [
+            "한*알씩",
+            "하나씩",
+            "한*개씩",
+            "한알*한알"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "한 번에 한 알씩 복용하도록 돕는다"
+        },
+        {
+          "id": "not-all-at-once",
+          "label": "한꺼번에 복용하지 않음",
+          "acceptedExpressions": [
+            "한꺼번에*복용",
+            "한꺼번에*먹",
+            "한꺼번에*삼키",
+            "동시에*복용",
+            "동시에*먹",
+            "여러*알*한번에",
+            "모두*한번에"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알약은 한꺼번에 복용하지 말고",
+          "polarity": "negative"
+        },
+        {
+          "id": "gently",
+          "label": "입 속에 부드럽게 넣어줌",
+          "acceptedExpressions": [
+            "입*부드럽게",
+            "부드럽게*넣",
+            "부드럽게*입",
+            "조심스럽게*넣",
+            "입*살며시"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "입 속에 부드럽게 넣어주고"
+        },
+        {
+          "id": "tablet-then-liquid",
+          "label": "알약 복용 후에 물약",
+          "acceptedExpressions": [
+            "알약*후*물약",
+            "알약*먼저*물약",
+            "알약*다음*물약",
+            "알약*뒤*물약",
+            "물약*알약*후",
+            "물약*알약*다음",
+            "물약*나중",
+            "물약은*마지막"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알약 복용 후에 물약을 복용하도록 한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "liquid-first",
+          "label": "물약을 알약보다 먼저 복용",
+          "expressions": [
+            "물약*먼저",
+            "물약*후*알약",
+            "물약*다음*알약",
+            "물약*뒤*알약",
+            "알약*나중"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "알약 복용 후에 물약을 복용하도록 한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [
+        {
+          "id": "tablet-before-liquid",
+          "label": "알약 → 물약 순서",
+          "kind": "ordered",
+          "subjectExpressions": [
+            "알약"
+          ],
+          "objectExpressions": [
+            "물약"
+          ],
+          "critical": false,
+          "sourceExcerpt": "알약 복용 후에 물약을 복용하도록 한다"
+        }
+      ],
+      "reviewNotes": [
+        "순서 규칙(ordered)은 답안 안에서 \"알약\"이 \"물약\"보다 먼저 나오는지만 본다. \"물약은 알약 복용 후에 먹인다\"처럼 물약을 먼저 쓰고 순서를 바르게 말한 답은 순서 오류(비핵심, 부분 정답)로 잡힌다 — 엔진 한계."
+      ]
+    },
+    {
+      "itemId": "oral:13",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "stay",
+          "label": "대상자 옆에 있음",
+          "acceptedExpressions": [
+            "옆에*있",
+            "곁에*있",
+            "곁*지키",
+            "옆*지키",
+            "옆*머무",
+            "곁*머무",
+            "옆에서*지켜",
+            "곁에서*지켜",
+            "옆에서*확인",
+            "옆에서*기다"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "대상자 옆에 있으면서"
+        },
+        {
+          "id": "until-swallowed",
+          "label": "약물을 다 삼킬 때까지",
+          "acceptedExpressions": [
+            "삼킬*때까지",
+            "먹을*때까지",
+            "복용할*때까지",
+            "삼킬때까지",
+            "삼키는*것*확인",
+            "삼킨*것*확인",
+            "다*삼킬"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약물을 다 삼킬 때까지"
+        },
+        {
+          "id": "confirm-intake",
+          "label": "약물복용 여부 확인",
+          "acceptedExpressions": [
+            "복용*여부",
+            "삼켰는지",
+            "먹었는지",
+            "복용했는지",
+            "복용*확인",
+            "삼킨*확인",
+            "삼켰는*지"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약물복용 여부를 확인하기가 어려우면"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "talk",
+          "label": "말을 시켜봄",
+          "acceptedExpressions": [
+            "말을*시켜",
+            "말을*시키",
+            "말*걸",
+            "말하게",
+            "말해*보",
+            "대화"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "말을 시켜보거나"
+        },
+        {
+          "id": "open-mouth",
+          "label": "입을 벌려봄",
+          "acceptedExpressions": [
+            "입*벌려",
+            "입*벌리",
+            "입*벌린",
+            "입안*확인",
+            "입 안*확인",
+            "구강*확인",
+            "입속*확인"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "입을 벌려보도록 한다"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "verify-method",
+          "label": "말을 시켜보거나 입을 벌려보도록 함",
+          "conceptIds": [
+            "talk",
+            "open-mouth"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "말을 시켜보거나 입을 벌려보도록 한다"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:14",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "flip-card",
+          "label": "투약카드를 뒤집어 놓음",
+          "acceptedExpressions": [
+            "{pid.med-card}*뒤집",
+            "뒤집*{pid.med-card}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약카드를 쟁반 한 쪽 옆에 뒤집어 놓고"
+        },
+        {
+          "id": "tray-side",
+          "label": "쟁반 한 쪽 옆",
+          "acceptedExpressions": [
+            "{med.tray}*옆",
+            "{med.tray}*한쪽",
+            "{med.tray}*한 쪽",
+            "{med.tray}*가장자리"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "쟁반 한 쪽 옆에"
+        },
+        {
+          "id": "empty-cup",
+          "label": "빈 약잔을 놓음",
+          "acceptedExpressions": [
+            "빈*{med.cup}",
+            "비운*{med.cup}",
+            "{med.cup}*비운",
+            "사용한*{med.cup}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "빈 약잔을 쟁반 한 쪽 옆에 놓는다"
+        },
+        {
+          "id": "after-giving",
+          "label": "약을 준 후에",
+          "acceptedExpressions": [
+            "준*후",
+            "준*뒤",
+            "투약*후",
+            "투약한*뒤",
+            "투약*뒤에",
+            "복용*후",
+            "드린*후",
+            "먹인*후",
+            "먹은*후",
+            "준다음"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자에게 약을 준 후에"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:15",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "comfort-position",
+          "label": "편안한 체위",
+          "acceptedExpressions": [
+            "편안*체위",
+            "편안*자세",
+            "편한*체위",
+            "편한*자세",
+            "체위*편안",
+            "자세*편안",
+            "안위"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "편안한 체위를 취하도록 도와준다"
+        },
+        {
+          "id": "after-med",
+          "label": "투약 후",
+          "acceptedExpressions": [
+            "투약*후",
+            "투약한*뒤",
+            "투약*뒤에",
+            "복용*후",
+            "약*먹은*후",
+            "투약이*끝",
+            "투약*마친",
+            "투약*완료"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약 후에는"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "help",
+          "label": "도와줌",
+          "acceptedExpressions": [
+            "도와",
+            "돕",
+            "도움"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "도와준다"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:16",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 시행한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 시행한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:17",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "organize",
+          "label": "물품 정리",
+          "acceptedExpressions": [
+            "{act.organize}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "정리한다"
+        },
+        {
+          "id": "supplies",
+          "label": "사용한 물품",
+          "acceptedExpressions": [
+            "{obj.supplies}",
+            "사용한*것"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "사용한 물품을"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:18",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.wash-act}",
+            "{hh.hygiene-act}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손을 씻는다"
+        },
+        {
+          "id": "wash-method",
+          "label": "씻는 방법(물·비누 손씻기)",
+          "acceptedExpressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        },
+        {
+          "id": "soap-water",
+          "label": "물과 비누",
+          "acceptedExpressions": [
+            "{hh.soap-water}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "rub-instead",
+          "label": "물·비누 손씻기 대신 손소독제 사용",
+          "expressions": [
+            "{hh.rub-agent}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:19",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "record",
+          "label": "기록",
+          "acceptedExpressions": [
+            "{act.record}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "기록한다"
+        },
+        {
+          "id": "chart-emr",
+          "label": "chart 또는 EMR",
+          "acceptedExpressions": [
+            "chart",
+            "차트",
+            "emr",
+            "전자의무기록",
+            "의무기록",
+            "간호기록"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "EMR에"
+        },
+        {
+          "id": "view-card",
+          "label": "투약카드를 보면서",
+          "acceptedExpressions": [
+            "{pid.med-card}*보",
+            "{pid.med-card}*참고",
+            "{pid.med-card}*확인",
+            "{pid.med-card}*대조"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드를 보면서"
+        },
+        {
+          "id": "rec-name",
+          "label": "대상자명",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자명"
+        },
+        {
+          "id": "rec-drug",
+          "label": "약명",
+          "acceptedExpressions": [
+            "{med.drug-name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약명"
+        },
+        {
+          "id": "rec-dose",
+          "label": "용량",
+          "acceptedExpressions": [
+            "{med.dose}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "용량"
+        },
+        {
+          "id": "rec-route",
+          "label": "경로",
+          "acceptedExpressions": [
+            "{med.route}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "경로"
+        },
+        {
+          "id": "rec-time",
+          "label": "시간",
+          "acceptedExpressions": [
+            "{med.time}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "시간"
+        },
+        {
+          "id": "rec-sign",
+          "label": "서명",
+          "acceptedExpressions": [
+            "서명",
+            "사인",
+            "sign"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "서명"
+        },
+        {
+          "id": "rec-prn-purpose",
+          "label": "필요시 투약목적",
+          "acceptedExpressions": [
+            "투약목적",
+            "투약 목적",
+            "투여목적",
+            "목적"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "필요 시 투약목적",
+          "appliesWhen": "prn_medication"
+        },
+        {
+          "id": "rec-response",
+          "label": "대상자의 반응",
+          "acceptedExpressions": [
+            "반응"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자의 반응"
+        },
+        {
+          "id": "rec-not-given",
+          "label": "투약 못한 이유",
+          "acceptedExpressions": [
+            "못한*이유",
+            "못한*사유",
+            "투약*못",
+            "투여*못",
+            "미투약*사유",
+            "미투약*이유",
+            "투약하지*못"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약 못한 이유",
+          "appliesWhen": "medication_not_given"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "given",
+          "label": "약을 준 것",
+          "acceptedExpressions": [
+            "약을*준",
+            "투약한*것",
+            "투약*내용",
+            "투여한*것"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "약을 준 것을"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "prn_medication",
+          "whenUnknown": "required",
+          "sourceExcerpt": "필요 시 투약목적"
+        },
+        {
+          "conditionKey": "medication_not_given",
+          "whenUnknown": "required",
+          "sourceExcerpt": "투약 못한 이유"
+        }
+      ],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "oral:20",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "card-to-slot",
+          "label": "약카드를 약칸에 넣음",
+          "acceptedExpressions": [
+            "약칸*넣",
+            "약칸*꽂",
+            "약칸*끼",
+            "약칸*보관",
+            "약칸*정리",
+            "약칸*돌려",
+            "약 칸*넣",
+            "약 칸*꽂"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약카드의 약칸에 약카드를 넣는다"
+        },
+        {
+          "id": "check-name",
+          "label": "환자이름 확인",
+          "acceptedExpressions": [
+            "{pid.name}*{act.check}",
+            "{pid.name}*{act.compare}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "환자이름을 확인 후"
+        },
+        {
+          "id": "finished-card",
+          "label": "투약 종료한 카드",
+          "acceptedExpressions": [
+            "종료*카드",
+            "투약*종료",
+            "끝난*카드",
+            "투약이*끝",
+            "완료*카드",
+            "투약*완료",
+            "투약*마친",
+            "사용한*카드"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약 종료한 카드는"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "원문 \"투약카드의 약칸에 약카드를 넣는다\"는 투약카드와 약카드를 다른 물건처럼 쓴다(다른 행에서는 같은 카드). 어느 것이 어디에 들어가는지 원문 확인 필요. 핵심 표현은 \"약칸\"에 넣는 행동으로만 잡았다."
+      ]
+    }
+  ]
+}

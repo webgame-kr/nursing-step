@@ -1,0 +1,1663 @@
+{
+  "skillId": "iv",
+  "fixtures": [
+    {
+      "itemId": "iv:1",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:1",
+      "mode": "strict_semantic",
+      "answer": "흐르는 물에 비누를 사용하여 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:1",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손을 소독한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "rub-instead"
+      ],
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제"
+    },
+    {
+      "itemId": "iv:38",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:38",
+      "mode": "strict_semantic",
+      "answer": "흐르는 물에 비누를 사용하여 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:38",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손을 소독한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "rub-instead"
+      ],
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제"
+    },
+    {
+      "itemId": "iv:38",
+      "mode": "near_verbatim",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기 모드 원문"
+    },
+    {
+      "itemId": "iv:11",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:11",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제를 사용해 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:11",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wash-instead"
+      ],
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기"
+    },
+    {
+      "itemId": "iv:18",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:18",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제를 사용해 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:18",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wash-instead"
+      ],
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기"
+    },
+    {
+      "itemId": "iv:36",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:36",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제를 사용해 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:36",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wash-instead"
+      ],
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기"
+    },
+    {
+      "itemId": "iv:18",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ],
+      "case": "missing_detail",
+      "description": "손소독제 방법 누락"
+    },
+    {
+      "itemId": "iv:18",
+      "mode": "concept",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 투약카드와 대조하여 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방과 5 rights(등록번호, 대상자명, 약명, 용량, 투여경로, 시간)를 투약카드와 대조하여 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "5 rights 항목을 모두 씀"
+    },
+    {
+      "itemId": "iv:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방과 투약원칙을 투약카드와 대조하여 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "reg-no",
+        "patient-name",
+        "drug-name",
+        "dose",
+        "route",
+        "time"
+      ],
+      "case": "missing_detail",
+      "description": "5 rights 세부 항목 누락"
+    },
+    {
+      "itemId": "iv:2",
+      "mode": "concept",
+      "answer": "투약처방과 투약원칙을 투약카드와 대조하여 확인한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:2",
+      "mode": "strict_semantic",
+      "answer": "투약카드와 대조하지 않고 처방만 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "투약카드 대조를 부정"
+    },
+    {
+      "itemId": "iv:3",
+      "mode": "strict_semantic",
+      "answer": "투약처방을 보고 수액의 유효일자, 이물질 유무 등을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:3",
+      "mode": "strict_semantic",
+      "answer": "처방을 보고 수액의 유효기간과 이물질이 있는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:3",
+      "mode": "strict_semantic",
+      "answer": "투약처방을 보고 수액의 유효일자를 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "foreign-body"
+      ],
+      "case": "missing_detail",
+      "description": "이물질 확인 누락"
+    },
+    {
+      "itemId": "iv:3",
+      "mode": "strict_semantic",
+      "answer": "수액의 유효일자, 이물질 유무는 확인하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "확인하지 않음"
+    },
+    {
+      "itemId": "iv:4",
+      "mode": "strict_semantic",
+      "answer": "정확한 수액, 수액 주입에 필요한 물품을 준비한다. : 수액백, 수액백 부착용 라벨, 수액세트, 혈관 카테터(Vinca®), 수액걸대(IV pole), 지혈대(Tourniquet), 투명 필름 드레싱(Tegaderm®), 알코올 솜 또는 클로르헥시딘, 곡반(puspan), Infusion pump (혹은 syringe pump), 투약카트 또는 쟁반(Tray)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:4",
+      "mode": "strict_semantic",
+      "answer": "처방된 수액과 필요한 물품을 준비한다: 수액팩, 라벨, 수액 세트, 정맥 카테터, IV pole, 토니켓, 테가덤, 알콜솜, 곡반, 주입펌프, 트레이",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "물품 이름을 다른 표기로"
+    },
+    {
+      "itemId": "iv:4",
+      "mode": "strict_semantic",
+      "answer": "정확한 수액, 수액백, 수액세트, 혈관 카테터, 지혈대를 준비한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "label",
+        "pole",
+        "film-dressing",
+        "antiseptic",
+        "kidney-basin",
+        "pump",
+        "cart-tray"
+      ],
+      "case": "missing_detail",
+      "description": "물품 일부 누락"
+    },
+    {
+      "itemId": "iv:4",
+      "mode": "concept",
+      "answer": "수액 주입에 필요한 물품을 준비한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:5",
+      "mode": "strict_semantic",
+      "answer": "수액백에 날짜, 호실, 병원번호, 대상자 이름, 수액명, 혼합약물, 용량, 주입속도 등이 적혀 있는 라벨을 부착하고 서명한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:5",
+      "mode": "strict_semantic",
+      "answer": "날짜, 호실, 병원번호, 환자 이름, 수액명, 혼합약물, 용량, 주입속도를 적은 라벨을 수액백에 붙이고 사인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:5",
+      "mode": "strict_semantic",
+      "answer": "수액백에 날짜와 대상자 이름이 적힌 라벨을 부착하고 서명한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "room",
+        "hospital-no",
+        "fluid-name",
+        "additive",
+        "volume",
+        "rate"
+      ],
+      "case": "missing_detail",
+      "description": "라벨 기재 항목 일부 누락"
+    },
+    {
+      "itemId": "iv:5",
+      "mode": "strict_semantic",
+      "answer": "필름드레싱 위에 삽입날짜, 시간, 바늘의 크기, 간호사 서명을 쓴다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "필름드레싱 기록(iv:29)을 수액백 라벨로 씀"
+    },
+    {
+      "itemId": "iv:5",
+      "mode": "strict_semantic",
+      "answer": "EMR에 기록한다. (대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명, 투여목적, 주사부위, 대상자의 반응, 투약 못한 이유)",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "EMR 기록(iv:39)을 수액백 라벨로 씀"
+    },
+    {
+      "itemId": "iv:6",
+      "mode": "strict_semantic",
+      "answer": "수액과 수액세트를 연결한다. 1) 수액세트 조절기(clamp)를 잠그고, 수액의 고무마개를 알코올솜으로 닦은 후, 삽입침(spike)을 무균적으로 꽂아 점적통(drip chamber)에 표시된 눈금(1/2~2/3)까지 수액을 채운다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:6",
+      "mode": "near_verbatim",
+      "answer": "수액과 수액세트를 연결한다. 1) 수액세트 조절기(clamp)를 잠그고, 수액의 고무마개를 알코올솜으로 닦은 후, 삽입침(spike)을 무균적으로 꽂아 점적통(drip chamber)에 표시된 눈금(1/2~2/3)까지 수액을 채운다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기 모드 원문"
+    },
+    {
+      "itemId": "iv:6",
+      "mode": "strict_semantic",
+      "answer": "수액세트의 클램프를 잠근 뒤 수액 고무마개를 알코올솜으로 소독하고, 스파이크를 무균적으로 꽂아 수액과 수액세트를 연결한 다음 점적통의 1/2~2/3까지 수액을 채운다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:6",
+      "mode": "strict_semantic",
+      "answer": "수액과 수액세트를 연결한다. 수액세트 조절기를 잠그고, 고무마개를 알코올솜으로 닦은 후, 삽입침을 무균적으로 꽂아 점적통에 2/3까지 수액을 채운다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "chamber-range"
+      ],
+      "case": "numeric_error",
+      "description": "점적통 범위 일부(2/3)만 씀"
+    },
+    {
+      "itemId": "iv:6",
+      "mode": "strict_semantic",
+      "answer": "수액과 수액세트를 연결한다. 수액세트 조절기를 열고, 고무마개를 알코올솜으로 닦은 후 삽입침을 무균적으로 꽂아 점적통 1/2~2/3까지 채운다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "clamp-open"
+      ],
+      "case": "wrong_method",
+      "description": "조절기를 잠가야 하는데 엶"
+    },
+    {
+      "itemId": "iv:7",
+      "mode": "strict_semantic",
+      "answer": "2) 수액걸대(IV pole)에 걸고 수액을 통과시켜 세트 안에 공기를 빼낸 다음 조절기(clamp)를 잠근다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:7",
+      "mode": "strict_semantic",
+      "answer": "수액을 IV pole에 걸고 수액을 흘려보내 수액세트 안의 공기를 제거한 다음 클램프를 잠근다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:7",
+      "mode": "strict_semantic",
+      "answer": "수액걸대에 걸고 수액을 통과시켜 공기를 빼낸 다음 조절기를 연다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "clamp-open-after"
+      ],
+      "case": "wrong_method",
+      "description": "마지막에 조절기를 엶(잠가야 함)"
+    },
+    {
+      "itemId": "iv:7",
+      "mode": "strict_semantic",
+      "answer": "수액걸대에 걸고 조절기를 잠근 다음 수액을 통과시켜 공기를 빼낸다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "조절기를 먼저 잠그고 공기 제거(순서 반대)"
+    },
+    {
+      "itemId": "iv:7",
+      "mode": "strict_semantic",
+      "answer": "공기를 빼낸 다음 조절기를 잠근다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "hang",
+        "prime"
+      ],
+      "case": "missing_detail",
+      "description": "걸대에 걸기·수액 통과 누락"
+    },
+    {
+      "itemId": "iv:8",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump의 전원을 켠 후 ‘ON’을 켜서 작동을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:8",
+      "mode": "strict_semantic",
+      "answer": "주입펌프 전원을 켜고 ON 버튼을 눌러 정상 작동하는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:8",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump의 전원을 켠다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "on",
+        "check-operation"
+      ],
+      "case": "missing_detail",
+      "description": "ON·작동 확인 누락"
+    },
+    {
+      "itemId": "iv:8",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump의 전원을 켜지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "전원을 켜지 않음"
+    },
+    {
+      "itemId": "iv:9",
+      "mode": "strict_semantic",
+      "answer": "IV pole에 Infusion pump가 떨어지지 않게 꽉 조여 고정(또는 고정되어 있음을 확인)한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:9",
+      "mode": "strict_semantic",
+      "answer": "주입펌프를 IV pole에 꽉 조여서 떨어지지 않도록 고정한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:9",
+      "mode": "strict_semantic",
+      "answer": "주입펌프를 고정한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "위치·떨어지지 않게·꽉 누락"
+    },
+    {
+      "itemId": "iv:9",
+      "mode": "strict_semantic",
+      "answer": "IV pole에 Infusion pump를 고정하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "고정하지 않음"
+    },
+    {
+      "itemId": "iv:10",
+      "mode": "strict_semantic",
+      "answer": "준비한 물품을 가지고 대상자에게 가서 간호사 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:10",
+      "mode": "strict_semantic",
+      "answer": "준비한 물품을 챙겨 환자에게 가서 간호사 본인을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:10",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 자신을 소개한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "bring-supplies",
+        "go-to-patient"
+      ],
+      "case": "missing_detail",
+      "description": "물품 가지고 가기 누락"
+    },
+    {
+      "itemId": "iv:10",
+      "mode": "concept",
+      "answer": "대상자에게 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:10",
+      "mode": "strict_semantic",
+      "answer": "준비한 물품을 가지고 대상자에게 가서 자신을 소개하지 않고 바로 처치한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "소개하지 않음"
+    },
+    {
+      "itemId": "iv:12",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 투약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:12",
+      "mode": "strict_semantic",
+      "answer": "환자에게 이름과 등록번호를 직접 말하도록 개방형으로 질문하고, 환자확인팔찌와 투약카드를 대조하여 환자를 확인한다. 무의식 환자는 팔찌와 투약카드로 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:12",
+      "mode": "strict_semantic",
+      "answer": "환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "name",
+        "reg-no",
+        "open-question",
+        "unconscious-clause"
+      ],
+      "case": "missing_detail",
+      "description": "원문 암기 시험: 개방형 질문·무의식 조건 누락"
+    },
+    {
+      "itemId": "iv:12",
+      "mode": "strict_semantic",
+      "answer": "환자확인팔찌와 투약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "case": "condition",
+      "description": "무의식 대상자 상황: 팔찌·투약카드 대조"
+    },
+    {
+      "itemId": "iv:12",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름을 개방형으로 질문하고 환자확인팔찌와 투약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "incorrect",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "expectedContradictions": [
+        "open-question-unconscious"
+      ],
+      "case": "condition",
+      "description": "무의식 대상자에게 개방형 질문"
+    },
+    {
+      "itemId": "iv:13",
+      "mode": "strict_semantic",
+      "answer": "정맥주사 투약 및 주입펌프 사용 목적과 절차를 설명한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:13",
+      "mode": "strict_semantic",
+      "answer": "정맥주사와 주입펌프를 사용하는 목적과 과정을 대상자에게 설명한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:13",
+      "mode": "near_verbatim",
+      "answer": "정맥주사와 주입펌프를 사용하는 목적과 과정을 대상자에게 설명한다.",
+      "expectedStatus": "partial",
+      "case": "paraphrase",
+      "description": "원문 암기 모드: 표현 차이가 큼"
+    },
+    {
+      "itemId": "iv:13",
+      "mode": "strict_semantic",
+      "answer": "정맥주사의 목적을 설명한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "pump-use",
+        "procedure"
+      ],
+      "case": "missing_detail",
+      "description": "주입펌프·절차 누락"
+    },
+    {
+      "itemId": "iv:13",
+      "mode": "strict_semantic",
+      "answer": "정맥주사 투약 및 주입펌프 사용 목적과 절차를 설명하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "설명하지 않음"
+    },
+    {
+      "itemId": "iv:14",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump 전원을 연결하고 ‘ON’을 켜 둔다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:14",
+      "mode": "strict_semantic",
+      "answer": "인퓨전 펌프의 전원 코드를 콘센트에 꽂고 ON을 눌러 켜 놓는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:14",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump 전원을 연결한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "on"
+      ],
+      "case": "missing_detail",
+      "description": "ON 켜 두기 누락"
+    },
+    {
+      "itemId": "iv:14",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump 전원을 연결하지 않고 ON을 켠다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "전원 연결하지 않음"
+    },
+    {
+      "itemId": "iv:15",
+      "mode": "strict_semantic",
+      "answer": "수액세트의 끝을 대상자에게 주사할 부위 가까이 둔다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:15",
+      "mode": "strict_semantic",
+      "answer": "수액세트 끝부분을 환자의 주사 부위 근처에 놓는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:15",
+      "mode": "strict_semantic",
+      "answer": "수액세트의 끝을 가까이 둔다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "site"
+      ],
+      "case": "missing_detail",
+      "description": "주사할 부위 누락"
+    },
+    {
+      "itemId": "iv:15",
+      "mode": "concept",
+      "answer": "수액세트의 끝을 가까이 둔다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:16",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 편안한 자세를 취하도록 하고 팔을 심장보다 낮게 위치하도록 한 다음 정맥의 상태를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:16",
+      "mode": "strict_semantic",
+      "answer": "환자를 편안한 자세로 눕히고 팔을 심장보다 아래로 내린 다음 정맥 상태를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:16",
+      "mode": "strict_semantic",
+      "answer": "편안한 자세를 취하게 하고 팔을 심장보다 높게 올린 다음 정맥의 상태를 확인한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "arm-above-heart"
+      ],
+      "case": "wrong_method",
+      "description": "팔을 심장보다 높게"
+    },
+    {
+      "itemId": "iv:16",
+      "mode": "strict_semantic",
+      "answer": "팔을 심장보다 낮게 하고 정맥의 상태를 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "comfort-position"
+      ],
+      "case": "missing_detail",
+      "description": "편안한 자세 누락"
+    },
+    {
+      "itemId": "iv:17",
+      "mode": "strict_semantic",
+      "answer": "주사할 부위보다 12-15cm 위를 지혈대로 묶고, 삽입할 카테터의 길이보다 정맥이 곧고 길게 두드러진 부위를 주사부위로 선정한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:17",
+      "mode": "strict_semantic",
+      "answer": "주사 부위보다 12~15cm 위쪽에 토니켓을 묶고, 카테터 길이보다 곧고 길게 두드러진 정맥 부위를 주사부위로 선택한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:17",
+      "mode": "strict_semantic",
+      "answer": "주사할 부위보다 5-8cm 위를 지혈대로 묶고, 삽입할 카테터의 길이보다 정맥이 곧고 길게 두드러진 부위를 주사부위로 선정한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "tourniquet-distance"
+      ],
+      "case": "numeric_error",
+      "description": "지혈대 거리 값 오류(비핵심 수치)"
+    },
+    {
+      "itemId": "iv:17",
+      "mode": "strict_semantic",
+      "answer": "주사할 부위보다 12cm 위를 지혈대로 묶고, 삽입할 카테터의 길이보다 정맥이 곧고 길게 두드러진 부위를 주사부위로 선정한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "tourniquet-distance"
+      ],
+      "case": "numeric_error",
+      "description": "범위 중 하나만 씀"
+    },
+    {
+      "itemId": "iv:17",
+      "mode": "strict_semantic",
+      "answer": "주사할 부위보다 12-15cm 아래를 지혈대로 묶고, 삽입할 카테터의 길이보다 정맥이 곧고 길게 두드러진 부위를 주사부위로 선정한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "tourniquet-below"
+      ],
+      "case": "wrong_method",
+      "description": "지혈대를 주사 부위 아래에"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 중심에서 가장자리로 직경 5-8cm의 원을 그리며 적어도 30초간 닦는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정한 후 알코올 솜으로 주사 부위를 중심에서 바깥쪽으로 지름 5~8cm 원을 그리며 30초 이상 닦는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 중심에서 가장자리로 직경 2-3cm의 원을 그리며 적어도 30초간 닦는다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "disinfect-diameter"
+      ],
+      "case": "numeric_error",
+      "description": "소독 범위 값 오류(핵심 수치)"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 중심에서 가장자리로 직경 5-8cm의 원을 그리며 10초간 닦는다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "disinfect-time"
+      ],
+      "case": "numeric_error",
+      "description": "소독 시간 값 오류(핵심 수치)"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 중심에서 가장자리로 직경 5-8cm의 원을 그리며 적어도 30분간 닦는다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "disinfect-time"
+      ],
+      "case": "numeric_error",
+      "description": "소독 시간 단위 오류(초→분)"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 중심에서 가장자리로 직경 5cm의 원을 그리며 적어도 30초간 닦는다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "disinfect-diameter"
+      ],
+      "case": "numeric_error",
+      "description": "소독 범위 일부만"
+    },
+    {
+      "itemId": "iv:19",
+      "mode": "strict_semantic",
+      "answer": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 가장자리에서 중심으로 직경 5-8cm의 원을 그리며 적어도 30초간 닦는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "periphery-in"
+      ],
+      "case": "wrong_method",
+      "description": "가장자리에서 중심으로(방향 반대)"
+    },
+    {
+      "itemId": "iv:20",
+      "mode": "strict_semantic",
+      "answer": "소독제로 소독한 후 완전히 건조한 후 접근하며 멸균 장갑을 착용하지 않으면 삽입 부위를 만져서는 안 된다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:20",
+      "mode": "strict_semantic",
+      "answer": "소독한 뒤 소독제가 완전히 마른 후 천자하고, 멸균 장갑을 끼지 않은 경우 삽입 부위를 만지지 않는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:20",
+      "mode": "strict_semantic",
+      "answer": "소독제로 소독한 후 마르기 전에 바로 접근한다. 멸균 장갑을 착용하지 않으면 삽입 부위를 만져서는 안 된다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "before-dry"
+      ],
+      "case": "wrong_method",
+      "description": "건조 전에 접근"
+    },
+    {
+      "itemId": "iv:20",
+      "mode": "strict_semantic",
+      "answer": "소독제로 소독한 후 완전히 건조한 후 접근하며, 멸균 장갑을 착용하지 않아도 삽입 부위를 만져도 된다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "touch-site"
+      ],
+      "case": "negation",
+      "description": "삽입 부위를 만져도 된다(금지 행동을 허용)"
+    },
+    {
+      "itemId": "iv:21",
+      "mode": "strict_semantic",
+      "answer": "정맥천자 할 부위의 위쪽이나 아래쪽으로 2-3cm 떨어진 부분의 피부를 한손 엄지손가락으로 팽팽히 잡아당긴 다음 다른 손으로 카테터의 사면이 위로 오도록 하여 15-30° 각도로 혈류방향을 따라 정맥내로 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:21",
+      "mode": "strict_semantic",
+      "answer": "천자 부위 위쪽이나 아래쪽 2~3cm 떨어진 피부를 한 손 엄지로 팽팽하게 당기고, 다른 손으로 카테터 사면이 위를 향하게 하여 15~30도 각도로 혈류 방향을 따라 정맥에 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:21",
+      "mode": "strict_semantic",
+      "answer": "정맥천자 할 부위의 위쪽이나 아래쪽으로 2-3cm 떨어진 부분의 피부를 한손 엄지손가락으로 팽팽히 잡아당긴 다음 다른 손으로 카테터의 사면이 위로 오도록 하여 45° 각도로 혈류방향을 따라 정맥내로 삽입한다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "angle"
+      ],
+      "case": "numeric_error",
+      "description": "삽입 각도 값 오류(핵심 수치)"
+    },
+    {
+      "itemId": "iv:21",
+      "mode": "strict_semantic",
+      "answer": "정맥천자 할 부위의 위쪽이나 아래쪽으로 2-3cm 떨어진 부분의 피부를 한손 엄지손가락으로 팽팽히 잡아당긴 다음 다른 손으로 카테터의 사면이 위로 오도록 하여 15° 각도로 혈류방향을 따라 정맥내로 삽입한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "angle"
+      ],
+      "case": "numeric_error",
+      "description": "각도 범위 중 하나만"
+    },
+    {
+      "itemId": "iv:21",
+      "mode": "strict_semantic",
+      "answer": "정맥천자 할 부위의 위쪽이나 아래쪽으로 2-3cm 떨어진 부분의 피부를 한손 엄지손가락으로 팽팽히 잡아당긴 다음 다른 손으로 카테터의 사면이 아래로 오도록 하여 15-30° 각도로 혈류방향을 따라 정맥내로 삽입한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "bevel-down"
+      ],
+      "case": "wrong_method",
+      "description": "사면을 아래로"
+    },
+    {
+      "itemId": "iv:22",
+      "mode": "strict_semantic",
+      "answer": "카테터 내로 혈액이 역류되면 카테터의 중심부를 잡고 카테터의 삽입 각도를 약간 낮추면서 카테터를 혈관으로 진입시키면서 카테터 길이만큼 탐침을 조금씩 빼낸다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:22",
+      "mode": "strict_semantic",
+      "answer": "카테터에 혈액 역류가 보이면 카테터 허브를 잡고 각도를 약간 낮춰 카테터를 혈관 안으로 밀어 넣으면서 카테터 길이만큼 탐침을 천천히 빼낸다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:22",
+      "mode": "strict_semantic",
+      "answer": "카테터 내로 혈액이 역류되면 카테터의 중심부를 잡고 삽입 각도를 약간 낮추면서 탐침을 혈관으로 진입시키면서 카테터를 조금씩 빼낸다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "catheter-withdrawn",
+        "stylet-advanced"
+      ],
+      "case": "wrong_method",
+      "description": "카테터와 탐침 행동을 바꿈"
+    },
+    {
+      "itemId": "iv:22",
+      "mode": "strict_semantic",
+      "answer": "카테터를 혈관으로 진입시키면서 탐침을 조금씩 빼낸다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "backflow",
+        "hold-hub",
+        "lower-angle",
+        "length"
+      ],
+      "case": "missing_detail",
+      "description": "역류 확인·중심부·각도·길이 누락"
+    },
+    {
+      "itemId": "iv:22",
+      "mode": "concept",
+      "answer": "카테터를 혈관으로 진입시키면서 탐침을 조금씩 빼낸다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:23",
+      "mode": "strict_semantic",
+      "answer": "카테터가 완전히 삽입된 후 바늘 아래에 알코올 솜을 받치고, 카테터를 잡지 않은 손으로 지혈대를 풀어준다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:23",
+      "mode": "strict_semantic",
+      "answer": "카테터를 완전히 삽입한 후 바늘 밑에 알코올솜을 받쳐 두고, 다른 손으로 토니켓을 푼다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:23",
+      "mode": "strict_semantic",
+      "answer": "지혈대를 먼저 풀고 카테터를 완전히 삽입한 후 바늘 아래에 알코올 솜을 받친다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "release-before-insertion"
+      ],
+      "case": "wrong_method",
+      "description": "지혈대를 삽입 전에 풂(시점 오류)"
+    },
+    {
+      "itemId": "iv:23",
+      "mode": "strict_semantic",
+      "answer": "카테터를 삽입하기 전에 지혈대를 풀어준다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "release-before-insertion"
+      ],
+      "case": "wrong_method",
+      "description": "삽입 전 지혈대 제거"
+    },
+    {
+      "itemId": "iv:23",
+      "mode": "strict_semantic",
+      "answer": "카테터가 완전히 삽입된 후 지혈대를 풀어준다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "알코올 솜·손 누락"
+    },
+    {
+      "itemId": "iv:24",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 삽입된 카테터 삽입 부위 위쪽(카테터 삽입 길이만큼)을 눌러주어 혈액이 카테터를 통해 흘러내리지 않도록 하면서 다른 손으로 탐침을 재빨리 제거한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:24",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 카테터 삽입 부위 위쪽을 카테터 길이만큼 눌러 혈액이 새지 않게 하면서 다른 손으로 탐침을 빠르게 제거한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:24",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 삽입 부위 위쪽을 눌러주면서 다른 손으로 카테터를 재빨리 제거한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "catheter-removed"
+      ],
+      "case": "wrong_method",
+      "description": "탐침 대신 카테터 제거"
+    },
+    {
+      "itemId": "iv:24",
+      "mode": "strict_semantic",
+      "answer": "탐침을 재빨리 제거한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "압박·혈액 유출 방지 누락"
+    },
+    {
+      "itemId": "iv:24",
+      "mode": "concept",
+      "answer": "탐침을 재빨리 제거한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:25",
+      "mode": "strict_semantic",
+      "answer": "한 손은 카테터 삽입 부위 위쪽(카테터 삽입 길이만큼)을 눌러주며 다른 한 손은 수액세트의 튜브를 잡아서 카테터의 중심부와 연결하여 혈액이 카테터를 통해 흘러내리지 않도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:25",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 삽입 부위 위쪽을 카테터 삽입 길이만큼 누르며, 다른 손으로 수액세트 튜브를 잡아 카테터 허브에 연결해 혈액이 흘러나오지 않게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:25",
+      "mode": "strict_semantic",
+      "answer": "삽입 부위 위쪽을 누르지 않고 수액세트 튜브를 카테터 중심부에 연결한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "위쪽을 누르지 않음"
+    },
+    {
+      "itemId": "iv:25",
+      "mode": "strict_semantic",
+      "answer": "수액세트의 튜브를 카테터의 중심부와 연결한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "press-above",
+        "insert-length",
+        "no-blood-leak"
+      ],
+      "case": "missing_detail",
+      "description": "압박·혈액 유출 방지 누락"
+    },
+    {
+      "itemId": "iv:26",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 카테터를 고정하듯 잡으면서 다른 손으로는 수액세트의 조절기를 풀어 수액의 주입을 확인한 후 수액세트를 잠근다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:26",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 카테터를 잡아 고정하고 다른 손으로 조절기를 열어 수액이 잘 들어가는지 확인한 후 다시 잠근다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:26",
+      "mode": "strict_semantic",
+      "answer": "한 손으로 카테터를 잡고 다른 손으로 조절기를 잠근 후 수액의 주입을 확인하고 조절기를 연다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "잠근 다음 엶(순서 반대)"
+    },
+    {
+      "itemId": "iv:26",
+      "mode": "strict_semantic",
+      "answer": "조절기를 풀어 수액의 주입을 확인한 후 수액세트를 잠근다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "hold-catheter"
+      ],
+      "case": "missing_detail",
+      "description": "카테터 고정 누락"
+    },
+    {
+      "itemId": "iv:27",
+      "mode": "strict_semantic",
+      "answer": "부종, 통증 등 침윤 증상이 있는지 카테터 삽입 부위의 조직을 관찰한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:27",
+      "mode": "strict_semantic",
+      "answer": "카테터 삽입 부위를 관찰하여 붓기나 통증 같은 침윤 증상이 있는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:27",
+      "mode": "strict_semantic",
+      "answer": "삽입 부위를 관찰한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "infiltration",
+        "swelling",
+        "pain"
+      ],
+      "case": "missing_detail",
+      "description": "침윤·부종·통증 누락"
+    },
+    {
+      "itemId": "iv:27",
+      "mode": "strict_semantic",
+      "answer": "침윤 증상은 관찰하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "관찰하지 않음"
+    },
+    {
+      "itemId": "iv:28",
+      "mode": "strict_semantic",
+      "answer": "카테터에서 손을 떼어도 카테터 삽입 부분이 꺾이지 않도록 수액 주입관을 안정적 위치에 놓은 후 카테터 삽입 부위가 보이도록 필름 드레싱으로 고정하고 개방성을 한 번 더 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:28",
+      "mode": "strict_semantic",
+      "answer": "카테터가 꺾이지 않도록 수액 줄을 안정적으로 둔 후, 삽입 부위가 보이게 투명 필름 드레싱으로 고정하고 개방성을 다시 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:28",
+      "mode": "strict_semantic",
+      "answer": "필름 드레싱으로 고정한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "no-kink",
+        "stabilize-tube",
+        "site-visible",
+        "patency"
+      ],
+      "case": "missing_detail",
+      "description": "세부사항 누락"
+    },
+    {
+      "itemId": "iv:28",
+      "mode": "concept",
+      "answer": "삽입 부위가 보이도록 필름드레싱으로 고정한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:29",
+      "mode": "strict_semantic",
+      "answer": "필름드레싱 위에 삽입날짜, 시간, 바늘의 크기, 간호사 서명을 쓴다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:29",
+      "mode": "strict_semantic",
+      "answer": "투명 드레싱 위에 삽입 날짜와 시간, 카테터 게이지, 간호사 사인을 적는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:29",
+      "mode": "strict_semantic",
+      "answer": "필름드레싱 위에 삽입날짜와 서명을 쓴다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "time",
+        "needle-size"
+      ],
+      "case": "missing_detail",
+      "description": "시간·바늘 크기 누락"
+    },
+    {
+      "itemId": "iv:29",
+      "mode": "strict_semantic",
+      "answer": "EMR에 대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명을 기록한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wrong-record"
+      ],
+      "case": "wrong_method",
+      "description": "EMR 기록(iv:39)을 필름드레싱 기록으로 씀"
+    },
+    {
+      "itemId": "iv:29",
+      "mode": "strict_semantic",
+      "answer": "수액백에 날짜, 호실, 병원번호, 대상자 이름, 수액명, 혼합약물, 용량, 주입속도 등이 적혀 있는 라벨을 부착하고 서명한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "수액백 라벨(iv:5)을 필름드레싱 기록으로 씀"
+    },
+    {
+      "itemId": "iv:30",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump에 수액 세트를 꺾이지 않도록 장착한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:30",
+      "mode": "strict_semantic",
+      "answer": "수액 세트가 꺾이지 않게 주입펌프에 끼워 장착한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:30",
+      "mode": "strict_semantic",
+      "answer": "Infusion pump에 수액 세트를 장착한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "no-kink"
+      ],
+      "case": "missing_detail",
+      "description": "꺾이지 않도록 누락"
+    },
+    {
+      "itemId": "iv:30",
+      "mode": "strict_semantic",
+      "answer": "수액 세트를 Infusion pump에 장착하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "장착하지 않음"
+    },
+    {
+      "itemId": "iv:31",
+      "mode": "strict_semantic",
+      "answer": "처방을 정확하게 확인하여 시간당 주입량을 설정한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:31",
+      "mode": "strict_semantic",
+      "answer": "처방을 확인하고 정확하게 시간당 주입량(ml/hr)을 입력한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:31",
+      "mode": "strict_semantic",
+      "answer": "처방을 정확하게 확인하여 시간당 100cc로 설정한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "시간당 주입량을 수치로(ml/hr)"
+    },
+    {
+      "itemId": "iv:31",
+      "mode": "strict_semantic",
+      "answer": "처방을 정확하게 확인하여 분당 방울 수를 설정한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "drop-rate-instead"
+      ],
+      "case": "wrong_method",
+      "description": "ml/hr 대신 분당 방울 수"
+    },
+    {
+      "itemId": "iv:31",
+      "mode": "strict_semantic",
+      "answer": "처방을 정확하게 확인하여 시간당 주입량을 20gtt/min으로 설정한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "drop-rate-instead"
+      ],
+      "case": "numeric_error",
+      "description": "gtt/min 단위와 혼동"
+    },
+    {
+      "itemId": "iv:31",
+      "mode": "strict_semantic",
+      "answer": "시간당 주입량을 설정한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "check-order",
+        "accurately"
+      ],
+      "case": "missing_detail",
+      "description": "처방 확인 누락"
+    },
+    {
+      "itemId": "iv:32",
+      "mode": "strict_semantic",
+      "answer": "수액 세트의 clamp를 연다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:32",
+      "mode": "strict_semantic",
+      "answer": "수액세트의 클램프를 열어 준다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:32",
+      "mode": "strict_semantic",
+      "answer": "수액 세트의 clamp를 잠근다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "clamp-close"
+      ],
+      "case": "wrong_method",
+      "description": "열어야 하는데 잠금"
+    },
+    {
+      "itemId": "iv:32",
+      "mode": "strict_semantic",
+      "answer": "수액 세트의 clamp를 열지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "열지 않음"
+    },
+    {
+      "itemId": "iv:32",
+      "mode": "concept",
+      "answer": "clamp를 연다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:33",
+      "mode": "strict_semantic",
+      "answer": "‘시작’ 버튼을 눌러 수액 속도 설정 다시 확인(특히 소수점 확인)한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:33",
+      "mode": "strict_semantic",
+      "answer": "시작 버튼을 누르고 주입 속도 설정값을 소수점까지 다시 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:33",
+      "mode": "strict_semantic",
+      "answer": "'시작' 버튼을 눌러 수액 속도 설정을 다시 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "decimal"
+      ],
+      "case": "missing_detail",
+      "description": "소수점 확인 누락"
+    },
+    {
+      "itemId": "iv:33",
+      "mode": "strict_semantic",
+      "answer": "시작 버튼을 누르고 속도는 다시 확인하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "재확인하지 않음"
+    },
+    {
+      "itemId": "iv:34",
+      "mode": "strict_semantic",
+      "answer": "대상자의 안위(주사 부위의 통증, 부종, 발적 등)를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:34",
+      "mode": "strict_semantic",
+      "answer": "주사 부위에 통증, 부종, 발적이 있는지 대상자의 안위를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:34",
+      "mode": "strict_semantic",
+      "answer": "대상자의 안위를 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "site",
+        "pain",
+        "swelling",
+        "redness"
+      ],
+      "case": "missing_detail",
+      "description": "주사 부위 증상 누락"
+    },
+    {
+      "itemId": "iv:34",
+      "mode": "concept",
+      "answer": "대상자의 안위를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:35",
+      "mode": "strict_semantic",
+      "answer": "주사부위 통증, 부종 등 문제가 있거나 알람이 울리면 즉각 알리도록 대상자 또는 보호자에게 교육한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:35",
+      "mode": "strict_semantic",
+      "answer": "주사 부위가 아프거나 붓는 등 문제가 생기거나 알람이 울리면 바로 알려 달라고 환자나 보호자에게 교육한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:35",
+      "mode": "strict_semantic",
+      "answer": "문제가 있으면 알리도록 대상자에게 교육한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "immediately",
+        "alarm",
+        "pain",
+        "swelling"
+      ],
+      "case": "missing_detail",
+      "description": "즉각·알람·증상 누락"
+    },
+    {
+      "itemId": "iv:35",
+      "mode": "concept",
+      "answer": "문제가 있으면 알리도록 대상자에게 교육한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:37",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. (주사 바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용 용기에 버리고 사용했던 알코올 솜과 주사기는 일반 의료 폐기물 전용 용기에 버린다)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:37",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 바늘은 리캡하지 않고 손상성 폐기물 용기에 버리고, 알코올 솜과 주사기는 일반 의료폐기물 용기에 버린다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:37",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 주사 바늘은 뚜껑을 다시 씌워 일반 의료 폐기물 용기에 버린다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "needle-general"
+      ],
+      "case": "wrong_method",
+      "description": "뚜껑을 씌우고 일반 폐기물에"
+    },
+    {
+      "itemId": "iv:37",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "no-recap",
+        "sharps",
+        "general-waste"
+      ],
+      "case": "missing_detail",
+      "description": "폐기 방법 누락"
+    },
+    {
+      "itemId": "iv:37",
+      "mode": "concept",
+      "answer": "사용한 물품을 정리한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 핵심만"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "strict_semantic",
+      "answer": "EMR에 기록한다. (대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명, 투여목적, 주사부위, 대상자의 반응, 투약 못한 이유)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "near_verbatim",
+      "answer": "EMR에 기록한다. (대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명, 투여목적, 주사부위, 대상자의 반응, 투약 못한 이유)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기 모드 원문"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "strict_semantic",
+      "answer": "EMR에 대상자명, 약물명, 용량, 투여경로, 바늘 크기, 주입속도, 투여시간, 서명, 투여목적, 주사부위, 대상자 반응, 투약 못한 이유를 기록한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "strict_semantic",
+      "answer": "EMR에 대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명, 투여목적, 주사부위, 대상자의 반응을 기록한다.",
+      "expectedStatus": "correct",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "medication_not_given": false
+          }
+        }
+      },
+      "case": "condition",
+      "description": "투약한 상황: 투약 못한 이유는 해당 없음"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "strict_semantic",
+      "answer": "EMR에 대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명, 투여목적, 주사부위, 대상자의 반응을 기록한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "not-given-reason"
+      ],
+      "case": "missing_detail",
+      "description": "원문 암기 시험: 투약 못한 이유 누락"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "strict_semantic",
+      "answer": "필름드레싱 위에 삽입날짜, 시간, 바늘의 크기, 간호사 서명을 쓴다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wrong-record"
+      ],
+      "case": "wrong_method",
+      "description": "필름드레싱 기록(iv:29)을 EMR로 씀"
+    },
+    {
+      "itemId": "iv:39",
+      "mode": "strict_semantic",
+      "answer": "수액백에 날짜, 호실, 병원번호, 대상자 이름, 수액명, 혼합약물, 용량, 주입속도 등이 적혀 있는 라벨을 부착하고 서명한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "수액백 라벨(iv:5)을 EMR로 씀"
+    }
+  ]
+}

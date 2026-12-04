@@ -1,0 +1,139 @@
+{
+  "skillId": "iv",
+  "version": "2.0.0-draft",
+  "status": "review_required",
+  "orderMatters": false,
+  "fields": [
+    {
+      "fieldId": "patient-name",
+      "sourceLabel": "대상자명",
+      "extraExpressions": [
+        "{pid.name}"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "drug",
+      "sourceLabel": "약명",
+      "extraExpressions": [
+        "약물*이름",
+        "약 이름",
+        "약품명",
+        "투여*약물"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "dose",
+      "sourceLabel": "용량",
+      "extraExpressions": [
+        "투약*용량",
+        "투여*용량",
+        "dose"
+      ],
+      "valueKind": "quantity"
+    },
+    {
+      "fieldId": "route",
+      "sourceLabel": "경로",
+      "extraExpressions": [
+        "투여*경로",
+        "투약*경로",
+        "route"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "needle-size",
+      "sourceLabel": "바늘 크기",
+      "extraExpressions": [
+        "바늘*크기",
+        "바늘*규격",
+        "카테터*크기",
+        "게이지",
+        "gauge"
+      ],
+      "valueKind": "quantity"
+    },
+    {
+      "fieldId": "infusion-rate",
+      "sourceLabel": "주입속도",
+      "extraExpressions": [
+        "주입*속도",
+        "투여*속도",
+        "속도"
+      ],
+      "valueKind": "quantity"
+    },
+    {
+      "fieldId": "time",
+      "sourceLabel": "시간",
+      "extraExpressions": [
+        "투약*시각",
+        "투여*시각",
+        "시각",
+        "투약*시간"
+      ],
+      "valueKind": "time"
+    },
+    {
+      "fieldId": "signature",
+      "sourceLabel": "서명",
+      "extraExpressions": [
+        "사인",
+        "sign",
+        "서명란"
+      ],
+      "valueKind": "signature"
+    },
+    {
+      "fieldId": "purpose",
+      "sourceLabel": "투여목적",
+      "extraExpressions": [
+        "투여*목적",
+        "투약*목적",
+        "주입*목적",
+        "목적"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "injection-site",
+      "sourceLabel": "주사부위",
+      "extraExpressions": [
+        "주사*부위",
+        "투여*부위",
+        "주사한*부위"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "patient-response",
+      "sourceLabel": "대상자의 반응",
+      "extraExpressions": [
+        "{pt.patient}*반응",
+        "반응*관찰",
+        "투약*후*반응"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "not-given-reason",
+      "sourceLabel": "투약 못한 이유",
+      "extraExpressions": [
+        "투약*못",
+        "투여*못",
+        "미투약",
+        "투약*안*한*이유",
+        "투약하지*못"
+      ],
+      "valueKind": "text",
+      "conditionKey": "medication_not_given"
+    }
+  ],
+  "reviewNotes": [
+    "항목 이름과 별칭 원본은 src/data/emr/iv.json(fieldRules)에 있다. 이 파일은 채점용 표현과 값 종류만 덧붙인다.",
+    "별칭은 모두 교수 검토 전 초안이다(원본 status: draft_aliases_review_required).",
+    "원문이 기록 순서를 요구하지 않아 순서는 채점하지 않는다."
+  ]
+}

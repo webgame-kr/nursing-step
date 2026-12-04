@@ -1,0 +1,1420 @@
+{
+  "skillId": "id",
+  "fixtures": [
+    {
+      "itemId": "id:1",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:1",
+      "mode": "strict_semantic",
+      "answer": "흐르는 물에 비누로 손을 깨끗이 씻는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:1",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손을 소독한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "rub-instead"
+      ],
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제"
+    },
+    {
+      "itemId": "id:1",
+      "mode": "concept",
+      "answer": "손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:27",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:27",
+      "mode": "strict_semantic",
+      "answer": "흐르는 물에 비누로 손을 깨끗이 씻는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:27",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손을 소독한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "rub-instead"
+      ],
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제"
+    },
+    {
+      "itemId": "id:27",
+      "mode": "concept",
+      "answer": "손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:27",
+      "mode": "strict_semantic",
+      "answer": "손을 씻는다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "soap-water"
+      ],
+      "case": "missing_detail",
+      "description": "물과 비누 누락(실전 대비)"
+    },
+    {
+      "itemId": "id:12",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:12",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:12",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wash-instead"
+      ],
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누"
+    },
+    {
+      "itemId": "id:16",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:16",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:16",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wash-instead"
+      ],
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누"
+    },
+    {
+      "itemId": "id:25",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 시행한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:25",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:25",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "wash-instead"
+      ],
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누"
+    },
+    {
+      "itemId": "id:25",
+      "mode": "near_verbatim",
+      "answer": "손소독제로 손위생을 시행한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(원문 암기)"
+    },
+    {
+      "itemId": "id:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:2",
+      "mode": "strict_semantic",
+      "answer": "투약카드 등 투약처방과 5 rights(등록번호, 대상자명, 약명, 용량, 투여경로, 시간)를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "괄호 순서를 바꾼 표현"
+    },
+    {
+      "itemId": "id:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방과 투약원칙을 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "reg-no",
+        "patient-name",
+        "drug-name",
+        "dose",
+        "route",
+        "time"
+      ],
+      "case": "missing_detail",
+      "description": "5 rights 세부 항목 누락"
+    },
+    {
+      "itemId": "id:2",
+      "mode": "concept",
+      "answer": "투약처방과 투약원칙을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:3",
+      "mode": "strict_semantic",
+      "answer": "주사기로 주사용 증류수(또는 생리식염수) 5ml를 앰플에서 빼낸다. (바이알에 1g의 약물이 들어있는 경우를 기준으로 한다)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:3",
+      "mode": "strict_semantic",
+      "answer": "주사기로 앰플에서 주사용 생리식염수 5mL를 뽑는다. 바이알에는 약물 1g이 들어 있는 것을 기준으로 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "어순을 바꾼 표현"
+    },
+    {
+      "itemId": "id:3",
+      "mode": "strict_semantic",
+      "answer": "주사기로 주사용 증류수 0.5mL를 앰플에서 빼낸다. (바이알에 1g의 약물이 들어있는 경우를 기준으로 한다)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "diluent-volume"
+      ],
+      "case": "numeric_error",
+      "description": "희석 용액 5mL를 0.5mL로"
+    },
+    {
+      "itemId": "id:3",
+      "mode": "concept",
+      "answer": "증류수 5mL를 앰플에서 빼낸다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:3",
+      "mode": "strict_semantic",
+      "answer": "증류수 5mL를 앰플에서 빼낸다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "syringe"
+      ],
+      "expectedNumericErrors": [
+        "vial-drug-amount"
+      ],
+      "case": "missing_detail",
+      "description": "주사기·바이알 1g 기준 누락(실전 대비)"
+    },
+    {
+      "itemId": "id:3",
+      "mode": "strict_semantic",
+      "answer": "주사기로 주사용 증류수 5ml를 앰플에서 빼낸다. (바이알에 10g의 약물이 들어있는 경우를 기준으로 한다)",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "vial-drug-amount"
+      ],
+      "case": "numeric_error",
+      "description": "바이알 약물량 1g을 10g으로(비핵심 수치)"
+    },
+    {
+      "itemId": "id:4",
+      "mode": "strict_semantic",
+      "answer": "약물이 든 바이알의 고무마개를 알코올 솜으로 닦는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:4",
+      "mode": "strict_semantic",
+      "answer": "약이 든 바이알 고무마개를 알코올솜으로 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "닦는다 → 소독한다"
+    },
+    {
+      "itemId": "id:4",
+      "mode": "strict_semantic",
+      "answer": "바이알 고무마개는 닦지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "닦지 않는다"
+    },
+    {
+      "itemId": "id:4",
+      "mode": "strict_semantic",
+      "answer": "고무마개를 닦는다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "vial",
+        "alcohol-swab"
+      ],
+      "case": "missing_detail",
+      "description": "바이알·알코올 솜 누락"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "strict_semantic",
+      "answer": "바이알에 증류수(또는 생리식염수) 5mL를 멸균적으로 주입한다.(1000mg/5mL) (200mg/mL, ※참고 0.5g/V-2.5mL, 1g/V-5mL, 2g/V-10mL mix)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "near_verbatim",
+      "answer": "바이알에 증류수(또는 생리식염수) 5mL를 멸균적으로 주입한다.(1000mg/5mL) (200mg/mL, ※참고 0.5g/V-2.5mL, 1g/V-5mL, 2g/V-10mL mix)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "strict_semantic",
+      "answer": "바이알에 멸균적으로 증류수 5mL를 주입한다. 1000mg/5mL이 되어 200mg/mL이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "어순을 바꾼 표현"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "strict_semantic",
+      "answer": "바이알에 증류수 2.5mL를 멸균적으로 주입한다. (1000mg/2.5mL) (400mg/mL)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "inject-volume",
+        "initial-concentration"
+      ],
+      "case": "numeric_error",
+      "description": "주입량 5mL를 참고 표의 2.5mL로 혼동"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "strict_semantic",
+      "answer": "바이알에 증류수 5mL를 멸균적으로 주입한다. (1000mg/5mL) (20mg/mL)",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "initial-concentration"
+      ],
+      "case": "numeric_error",
+      "description": "초기 농도 200mg/mL를 20mg/mL로"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "concept",
+      "answer": "바이알에 증류수 5mL를 멸균적으로 주입한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "괄호 수치 없이(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:5",
+      "mode": "strict_semantic",
+      "answer": "바이알에 증류수 5mL를 멸균적으로 주입한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "vial-drug-amount",
+        "initial-concentration"
+      ],
+      "case": "missing_detail",
+      "description": "괄호 수치 누락(실전 대비)"
+    },
+    {
+      "itemId": "id:6",
+      "mode": "strict_semantic",
+      "answer": "바이알에 들어있는 분말이 완전히 녹을 때까지 기포가 생기지 않게 조심스럽게 바이알을 흔든다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:6",
+      "mode": "strict_semantic",
+      "answer": "분말이 다 녹을 때까지 기포 없이 바이알을 조심스럽게 흔든다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "기포가 생기지 않게 → 기포 없이"
+    },
+    {
+      "itemId": "id:6",
+      "mode": "strict_semantic",
+      "answer": "분말이 완전히 녹을 때까지 바이알을 세게 흔든다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "vigorous-shake"
+      ],
+      "case": "wrong_method",
+      "description": "조심스럽게 대신 세게"
+    },
+    {
+      "itemId": "id:6",
+      "mode": "strict_semantic",
+      "answer": "분말이 완전히 녹을 때까지 기포가 생기도록 바이알을 흔든다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "make-bubble"
+      ],
+      "case": "negation",
+      "description": "기포가 생기지 않게의 반대"
+    },
+    {
+      "itemId": "id:7",
+      "mode": "strict_semantic",
+      "answer": "바이알의 고무마개를 알코올솜으로 다시 닦는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:7",
+      "mode": "strict_semantic",
+      "answer": "알코올 솜으로 바이알 고무마개를 한 번 더 닦는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "다시 → 한 번 더"
+    },
+    {
+      "itemId": "id:7",
+      "mode": "strict_semantic",
+      "answer": "바이알의 고무마개를 알코올솜으로 닦는다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "again"
+      ],
+      "case": "missing_detail",
+      "description": "다시(두 번째 소독) 누락"
+    },
+    {
+      "itemId": "id:7",
+      "mode": "strict_semantic",
+      "answer": "고무마개는 다시 닦지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "닦지 않는다"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "1mL 주사기로 바이알에서 0.1mL의 약물을 빼내 총량 1mL로 희석한다. (20mg/mL)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "near_verbatim",
+      "answer": "1mL 주사기로 바이알에서 0.1mL의 약물을 빼내 총량 1mL로 희석한다. (20mg/mL)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "1mL 주사기로 바이알의 약물 0.1mL를 뽑아서 총량이 1mL가 되도록 희석한다. 농도는 20mg/mL이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 수치를 다른 표현으로"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "1mL 주사기로 바이알에서 1mL의 약물을 빼내 총량 1mL로 희석한다. (20mg/mL)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "draw-volume"
+      ],
+      "case": "numeric_error",
+      "description": "빼내는 양 0.1mL를 1mL로(0.1 vs 1 혼동)"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "1mL 주사기로 바이알에서 약물 1mL를 빼낸 후 총량 0.1mL로 희석한다. (20mg/mL)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "draw-volume",
+        "total-volume"
+      ],
+      "case": "numeric_error",
+      "description": "숫자는 맞지만 빼내는 양과 총량을 맞바꿈(절이 나뉨)"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "바이알에서 0.1mL의 약물을 빼내 총량 20mL로 희석한다. (농도 1mg/mL)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "total-volume",
+        "concentration",
+        "syringe-size"
+      ],
+      "case": "numeric_error",
+      "description": "총량과 농도 혼동(주사기 크기도 안 씀)"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "1mL 주사기로 바이알에서 0.1mL의 약물을 빼내 총량 1mL로 희석한다. (2mg/mL)",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "concentration"
+      ],
+      "case": "numeric_error",
+      "description": "농도 20mg/mL를 다음 단계의 2mg/mL로"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "concept",
+      "answer": "바이알에서 0.1mL를 빼서 총량 1mL로 희석한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심 수치만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:8",
+      "mode": "strict_semantic",
+      "answer": "바이알에서 0.1mL를 빼서 총량 1mL로 희석한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "concentration"
+      ],
+      "case": "missing_detail",
+      "description": "주사기 크기·농도 누락(실전 대비)"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "strict_semantic",
+      "answer": "주사기 약물 중 0.9mL는 버리고 나머지 0.1mL를 다시 총량 1mL로 희석한다. (2mg/mL)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "near_verbatim",
+      "answer": "주사기 약물 중 0.9mL는 버리고 나머지 0.1mL를 다시 총량 1mL로 희석한다. (2mg/mL)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "strict_semantic",
+      "answer": "주사기 안의 약물 0.9mL를 버린 후 남은 0.1mL를 다시 총량 1mL가 되도록 희석한다. 농도는 2mg/mL이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 수치를 다른 표현으로"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "strict_semantic",
+      "answer": "주사기 약물 중 0.1mL는 버리고 나머지 0.9mL를 다시 총량 1mL로 희석한다. (2mg/mL)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "discard-volume",
+        "keep-volume"
+      ],
+      "case": "numeric_error",
+      "description": "버리는 양과 남기는 양을 맞바꿈"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "strict_semantic",
+      "answer": "주사기 약물 중 0.9mL는 버리고 나머지 0.1mL를 다시 총량 1mL로 희석한다. (20mg/mL)",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "concentration"
+      ],
+      "case": "numeric_error",
+      "description": "농도 2mg/mL를 앞 단계의 20mg/mL로"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "strict_semantic",
+      "answer": "주사기 약물 중 0.9mL는 버리고 나머지 0.1mL를 다시 총량 0.9mL로 희석한다. (2mg/mL)",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "total-volume"
+      ],
+      "case": "numeric_error",
+      "description": "총량 1mL를 0.9mL로"
+    },
+    {
+      "itemId": "id:9",
+      "mode": "strict_semantic",
+      "answer": "0.9mL는 버리고 0.1mL를 다시 희석한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "remainder"
+      ],
+      "expectedNumericErrors": [
+        "total-volume",
+        "concentration"
+      ],
+      "case": "missing_detail",
+      "description": "총량·농도·나머지 누락"
+    },
+    {
+      "itemId": "id:10",
+      "mode": "strict_semantic",
+      "answer": "트레이에 투약카드 라벨을 붙인 약물이 든 주사기, 알코올 솜을 준비한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:10",
+      "mode": "strict_semantic",
+      "answer": "투약카드 라벨을 붙인 약물 주사기와 알코올솜을 트레이에 준비한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "어순을 바꾼 표현"
+    },
+    {
+      "itemId": "id:10",
+      "mode": "strict_semantic",
+      "answer": "주사기와 알코올 솜을 준비한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "tray",
+        "label"
+      ],
+      "case": "missing_detail",
+      "description": "트레이·라벨 누락"
+    },
+    {
+      "itemId": "id:10",
+      "mode": "concept",
+      "answer": "주사기와 알코올 솜을 준비한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:11",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 간호사 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:11",
+      "mode": "strict_semantic",
+      "answer": "환자에게 간호사 본인을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "대상자 → 환자, 자신 → 본인"
+    },
+    {
+      "itemId": "id:11",
+      "mode": "strict_semantic",
+      "answer": "자기소개를 한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만"
+    },
+    {
+      "itemId": "id:11",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 자신을 소개하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "소개하지 않는다"
+    },
+    {
+      "itemId": "id:13",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:13",
+      "mode": "strict_semantic",
+      "answer": "이름과 등록번호를 개방형으로 질문하고 팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "unconscious-clause"
+      ],
+      "case": "missing_detail",
+      "description": "무의식 대상자 문구 누락(원문 암기 대상)"
+    },
+    {
+      "itemId": "id:13",
+      "mode": "strict_semantic",
+      "answer": "환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "case": "condition",
+      "description": "무의식 상황: 팔찌·약카드로 확인"
+    },
+    {
+      "itemId": "id:13",
+      "mode": "strict_semantic",
+      "answer": "이름을 개방형으로 질문하여 대상자를 확인하고 팔찌와 약카드를 대조한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "open-question-unconscious"
+      ],
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "case": "condition",
+      "description": "무의식 상황인데 개방형 질문"
+    },
+    {
+      "itemId": "id:13",
+      "mode": "strict_semantic",
+      "answer": "대상자 이름과 등록번호를 개방형으로 질문하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": false
+          }
+        }
+      },
+      "case": "condition",
+      "description": "의식 있는 상황: 무의식 문구 불필요"
+    },
+    {
+      "itemId": "id:14",
+      "mode": "strict_semantic",
+      "answer": "피내주사 투약하는 목적과 절차를 설명한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:14",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 피내주사의 목적과 과정을 안내한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "절차 → 과정, 설명 → 안내"
+    },
+    {
+      "itemId": "id:14",
+      "mode": "strict_semantic",
+      "answer": "절차를 설명한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "purpose"
+      ],
+      "case": "missing_detail",
+      "description": "목적 누락"
+    },
+    {
+      "itemId": "id:14",
+      "mode": "strict_semantic",
+      "answer": "피내주사 목적과 절차는 설명하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "설명하지 않는다"
+    },
+    {
+      "itemId": "id:15",
+      "mode": "strict_semantic",
+      "answer": "적절한 피내주사 부위를 선택하고(전완의 내측면), 대상자의 팔을 침대 바닥면이나 침상 밑 탁자(over-bed table)의 바닥면 위에 바로 펴서 얹은 다음 편안한 자세로 있게 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:15",
+      "mode": "strict_semantic",
+      "answer": "전완 안쪽을 적절한 주사 부위로 정하고, 대상자의 팔을 오버베드 테이블 위에 곧게 펴서 올려놓은 다음 편안한 자세를 취하게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:15",
+      "mode": "strict_semantic",
+      "answer": "삼각근을 피내주사 부위로 선택하고, 팔을 침대 위에 펴서 얹고 편안하게 한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "other-site"
+      ],
+      "case": "wrong_method",
+      "description": "전완 내측면이 아닌 삼각근"
+    },
+    {
+      "itemId": "id:15",
+      "mode": "strict_semantic",
+      "answer": "전완의 내측면을 주사 부위로 선택한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "arm-extended",
+        "comfortable",
+        "bed-surface",
+        "overbed-table"
+      ],
+      "case": "missing_detail",
+      "description": "팔 자세·받침면·편안한 자세 누락"
+    },
+    {
+      "itemId": "id:17",
+      "mode": "strict_semantic",
+      "answer": "주사 놓을 부위를 알코올 솜으로 안에서 바깥쪽으로 직경 5-8cm 정도 둥글게 닦은 다음 알코올이 마를 때까지 잠시 기다린다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:17",
+      "mode": "strict_semantic",
+      "answer": "주사 부위를 알코올솜으로 중심에서 바깥쪽으로 지름 5~8cm 정도 원을 그리며 닦고, 알코올이 마르기를 기다린다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:17",
+      "mode": "strict_semantic",
+      "answer": "주사 놓을 부위를 알코올 솜으로 바깥쪽에서 안쪽으로 직경 5-8cm 둥글게 닦은 다음 알코올이 마를 때까지 기다린다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "outside-in"
+      ],
+      "case": "wrong_method",
+      "description": "바깥에서 안쪽으로(방향 반대)"
+    },
+    {
+      "itemId": "id:17",
+      "mode": "strict_semantic",
+      "answer": "주사 놓을 부위를 알코올 솜으로 안에서 바깥쪽으로 직경 5-8mm 둥글게 닦은 다음 알코올이 마를 때까지 기다린다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "wipe-diameter"
+      ],
+      "case": "numeric_error",
+      "description": "5-8cm를 5-8mm로(단위 오류, 비핵심 수치)"
+    },
+    {
+      "itemId": "id:17",
+      "mode": "strict_semantic",
+      "answer": "주사 부위를 알코올솜으로 닦는다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "inside-out",
+        "circular",
+        "dry"
+      ],
+      "expectedNumericErrors": [
+        "wipe-diameter"
+      ],
+      "case": "missing_detail",
+      "description": "방향·모양·건조 누락"
+    },
+    {
+      "itemId": "id:18",
+      "mode": "strict_semantic",
+      "answer": "한 손에 알코올 솜을 준비하고 주사부위 위쪽 또는 아래쪽 2-3cm 떨어진 부위의 피부를 팽팽하게 잡아당긴다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:18",
+      "mode": "strict_semantic",
+      "answer": "알코올솜을 한 손에 들고 주사 부위 위나 아래로 2~3cm 떨어진 곳의 피부를 당겨 팽팽하게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:18",
+      "mode": "strict_semantic",
+      "answer": "한 손에 알코올 솜을 준비하고 주사부위 위쪽 5cm 떨어진 부위의 피부를 팽팽하게 잡아당긴다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "pull-distance"
+      ],
+      "case": "numeric_error",
+      "description": "2-3cm를 5cm로(비핵심 수치)"
+    },
+    {
+      "itemId": "id:18",
+      "mode": "strict_semantic",
+      "answer": "주사부위 피부는 잡아당기지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "잡아당기지 않는다"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "strict_semantic",
+      "answer": "주사바늘의 사면이 위로 오도록 하여 주사기가 피부와 10~15°각도를 유지하도록 잡은 다음 표피 아래 진피층에 주사바늘의 사면이 들어갈 때까지 피내에 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "near_verbatim",
+      "answer": "주사바늘의 사면이 위로 오도록 하여 주사기가 피부와 10~15°각도를 유지하도록 잡은 다음 표피 아래 진피층에 주사바늘의 사면이 들어갈 때까지 피내에 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "strict_semantic",
+      "answer": "바늘 사면을 위로 향하게 하고 피부와 10~15도 각도로 주사기를 잡은 다음, 사면이 진피층에 들어갈 때까지 피내로 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "strict_semantic",
+      "answer": "주사바늘의 사면이 위로 오도록 하여 피부와 45도 각도로 잡은 다음 진피층에 사면이 들어갈 때까지 삽입한다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "insert-angle"
+      ],
+      "case": "numeric_error",
+      "description": "각도 오류(45도)"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "strict_semantic",
+      "answer": "주사바늘의 사면이 위로 오도록 하여 피부와 10~15분 각도로 잡은 다음 진피층에 사면이 들어갈 때까지 삽입한다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "insert-angle"
+      ],
+      "case": "numeric_error",
+      "description": "각도 단위 오류(도 → 분)"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "strict_semantic",
+      "answer": "주사바늘의 사면이 아래로 오도록 하여 10~15° 각도로 진피에 사면이 들어갈 때까지 삽입한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "bevel-down"
+      ],
+      "case": "wrong_method",
+      "description": "사면이 아래로"
+    },
+    {
+      "itemId": "id:19",
+      "mode": "strict_semantic",
+      "answer": "주사바늘의 사면이 위로 오도록 하여 피부와 15° 각도로 잡은 다음 진피층에 사면이 들어갈 때까지 삽입한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "insert-angle"
+      ],
+      "case": "numeric_error",
+      "description": "각도 범위 일부만(15°)"
+    },
+    {
+      "itemId": "id:20",
+      "mode": "strict_semantic",
+      "answer": "바늘이 삽입되면 피부를 잡아당겼던 손으로 주사기의 내관을 밀어 약물을 주입하여 약 5-6mm(0.05ml) 정도의 낭포가 생길 때까지 약물을 서서히 주입한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:20",
+      "mode": "strict_semantic",
+      "answer": "바늘이 들어가면 피부를 당기던 손으로 내관을 밀어 약 5~6mm(0.05mL) 크기의 낭포가 생길 때까지 천천히 약물을 주입한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:20",
+      "mode": "strict_semantic",
+      "answer": "바늘이 삽입되면 피부를 잡아당겼던 손으로 주사기의 내관을 밀어 약 5-6mm(0.5ml) 정도의 낭포가 생길 때까지 약물을 서서히 주입한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "inject-volume"
+      ],
+      "case": "numeric_error",
+      "description": "주입량 0.05mL를 0.5mL로(비핵심 수치)"
+    },
+    {
+      "itemId": "id:20",
+      "mode": "strict_semantic",
+      "answer": "바늘이 삽입되면 피부를 잡아당겼던 손으로 내관을 밀어 약 5-6mm(0.05ml) 정도의 낭포가 생길 때까지 약물을 빠르게 주입한다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "fast-inject"
+      ],
+      "case": "wrong_method",
+      "description": "서서히 대신 빠르게"
+    },
+    {
+      "itemId": "id:20",
+      "mode": "concept",
+      "answer": "내관을 밀어 약물을 주입하여 낭포를 만든다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:21",
+      "mode": "strict_semantic",
+      "answer": "주사바늘을 빼낸 후 주사바늘이 빠져나온 부위로 약물이 나와 물기가 생긴 경우는 마른 멸균 거즈 또는 알코올 솜으로 살짝 닦아낸다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:21",
+      "mode": "strict_semantic",
+      "answer": "바늘을 뺀 뒤 바늘 자리로 약물이 새어 나오면 마른 멸균 거즈로 가볍게 닦는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:21",
+      "mode": "strict_semantic",
+      "answer": "주사바늘을 빼낸 후 약물이 나와 물기가 생긴 경우 알코올 솜으로 주사 부위를 문질러 닦는다.",
+      "expectedStatus": "partial",
+      "expectedContradictions": [
+        "rub-site"
+      ],
+      "case": "wrong_method",
+      "description": "살짝 닦기 대신 문지름(minor)"
+    },
+    {
+      "itemId": "id:21",
+      "mode": "strict_semantic",
+      "answer": "주사바늘을 빼낸다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "wipe",
+        "leak",
+        "lightly",
+        "gauze",
+        "alcohol-swab"
+      ],
+      "case": "missing_detail",
+      "description": "닦기 관련 세부 누락"
+    },
+    {
+      "itemId": "id:22",
+      "mode": "strict_semantic",
+      "answer": "작은 낭포의 둘레를 볼펜으로 동그랗게 표시한 다음, 주사약명, 투여시간을 적는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:22",
+      "mode": "strict_semantic",
+      "answer": "작은 낭포 둘레에 볼펜으로 동그랗게 원을 그려 표시하고, 주사약명과 투여시간을 기록한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:22",
+      "mode": "strict_semantic",
+      "answer": "낭포 둘레를 볼펜으로 동그랗게 표시한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "record",
+        "drug-name",
+        "time"
+      ],
+      "case": "missing_detail",
+      "description": "약명·투여시간 기록 누락"
+    },
+    {
+      "itemId": "id:22",
+      "mode": "strict_semantic",
+      "answer": "낭포 둘레는 표시하지 않고 약명과 시간만 적는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "표시하지 않는다"
+    },
+    {
+      "itemId": "id:23",
+      "mode": "strict_semantic",
+      "answer": "주사부위는 마사지 하지 않는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:23",
+      "mode": "strict_semantic",
+      "answer": "주사한 부위를 문지르지 않는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "마사지 → 문지르기"
+    },
+    {
+      "itemId": "id:23",
+      "mode": "strict_semantic",
+      "answer": "주사부위를 가볍게 마사지한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "마사지한다(원문과 반대)"
+    },
+    {
+      "itemId": "id:23",
+      "mode": "concept",
+      "answer": "마사지 금지",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:24",
+      "mode": "strict_semantic",
+      "answer": "대상자를 편안하게 해준다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:24",
+      "mode": "strict_semantic",
+      "answer": "환자가 편안한 자세를 취하도록 돕는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:24",
+      "mode": "strict_semantic",
+      "answer": "대상자를 편안하게 해주고 침상 난간을 올린다.",
+      "expectedStatus": "correct",
+      "case": "extra_content",
+      "description": "원문에 없는 내용 추가(감점 없음)"
+    },
+    {
+      "itemId": "id:24",
+      "mode": "strict_semantic",
+      "answer": "대상자를 그대로 두고 나간다.",
+      "expectedStatus": "incorrect",
+      "case": "missing_detail",
+      "description": "편안하게 해주기 누락"
+    },
+    {
+      "itemId": "id:26",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. (주사바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:26",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 주사바늘은 리캡하지 않고 손상성폐기물 용기에 버리고, 알코올솜과 주사기는 일반의료폐기물 용기에 버린다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "itemId": "id:26",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 주사바늘은 뚜껑을 다시 씌워 손상성폐기물 용기에 버린다. 알코올솜과 주사기는 일반 의료 폐기물 용기에 버린다.",
+      "expectedStatus": "incorrect",
+      "expectedIncorrectConcepts": [
+        "no-recap"
+      ],
+      "case": "negation",
+      "description": "뚜껑을 되씌움(원문과 반대)"
+    },
+    {
+      "itemId": "id:26",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 주사바늘은 뚜껑을 씌우지 않은 채 일반 의료폐기물 용기에 버리고 알코올솜과 주사기는 손상성폐기물 용기에 버린다.",
+      "expectedStatus": "incorrect",
+      "expectedContradictions": [
+        "needle-general-waste",
+        "swab-sharps"
+      ],
+      "case": "wrong_method",
+      "description": "폐기 용기를 맞바꿈"
+    },
+    {
+      "itemId": "id:26",
+      "mode": "concept",
+      "answer": "사용한 물품을 정리한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드)"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15분 후 발적, 팽진 생성, 소양증, 수포의 크기증가 등을 확인한다. ※ 참고: 결과 판독시 의양성으로 나온 경우 1mL 주사기에 생리식염수를 준비하여 위의 주사 부위의 3~4cm 떨어진 옆 또는 반대쪽 팔의 대칭 부위에 같은 양을 대조액으로(0.02~0.05mL) 피내주사 하여 음성 대조군을 만들어 비교한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15분 후 발적, 팽진, 소양증, 수포 크기 증가 등을 판독한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "fp-clause",
+        "fp-saline",
+        "fp-site",
+        "fp-same-amount",
+        "fp-control",
+        "fp-id-inject",
+        "fp-compare"
+      ],
+      "case": "missing_detail",
+      "description": "상황 없음: 의양성 참고 절차 누락(원문 암기 대상)"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15분 후 발적, 팽진, 소양증, 수포 크기 증가 등을 판독한다.",
+      "expectedStatus": "correct",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "id_false_positive": false
+          }
+        }
+      },
+      "case": "condition",
+      "description": "의양성이 아닌 상황: 참고 절차 해당 없음"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15초 후 발적, 팽진 생성, 소양증, 수포의 크기증가 등을 확인한다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "reading-time"
+      ],
+      "context": {
+        "scenario": {
+          "conditions": {
+            "id_false_positive": false
+          }
+        }
+      },
+      "case": "numeric_error",
+      "description": "판독 시점 15분을 15초로"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "30분 후 발적, 팽진 생성, 소양증, 수포의 크기증가 등을 확인한다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "reading-time"
+      ],
+      "context": {
+        "scenario": {
+          "conditions": {
+            "id_false_positive": false
+          }
+        }
+      },
+      "case": "numeric_error",
+      "description": "판독 시점 30분"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15분 후 발적, 팽진, 소양증, 수포 크기 증가를 확인하고, 1mL 주사기에 생리식염수를 준비하여 반대쪽 팔의 대칭 부위에 같은 양(0.02~0.05mL)을 대조액으로 피내주사하여 음성 대조군과 비교한다.",
+      "expectedStatus": "correct",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "id_false_positive": true
+          }
+        }
+      },
+      "case": "condition",
+      "description": "의양성 상황: 음성 대조군 절차 포함"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15분 후 발적, 팽진, 소양증, 수포 크기 증가를 확인한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "fp-saline",
+        "fp-site",
+        "fp-same-amount",
+        "fp-control",
+        "fp-id-inject",
+        "fp-compare"
+      ],
+      "context": {
+        "scenario": {
+          "conditions": {
+            "id_false_positive": true
+          }
+        }
+      },
+      "case": "condition",
+      "description": "의양성 상황인데 대조군 절차 누락"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "strict_semantic",
+      "answer": "15분 후 발적, 팽진, 소양증, 수포 크기 증가를 확인하고, 1mL 주사기에 생리식염수를 준비하여 반대쪽 팔의 대칭 부위에 같은 양(0.2~0.5mL)을 대조액으로 피내주사하여 음성 대조군과 비교한다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "fp-control-volume"
+      ],
+      "context": {
+        "scenario": {
+          "conditions": {
+            "id_false_positive": true
+          }
+        }
+      },
+      "case": "numeric_error",
+      "description": "의양성 상황: 대조액 0.02~0.05mL를 0.2~0.5mL로(비핵심)"
+    },
+    {
+      "itemId": "id:28",
+      "mode": "concept",
+      "answer": "15분 후 발적, 팽진, 소양증, 수포 크기 증가를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습 모드, 상황 없음)"
+    },
+    {
+      "itemId": "id:29",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 Chart 또는 EMR에 기록한다. (대상자명, 약명, 경로, 시간, 서명, 피부반응결과: 양성 혹은 음성, 필요시 투약목적, 주사부위, 대상자의 반응, 투약못한 이유, 결과)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "id:29",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 확인하며 EMR에 대상자명, 약명, 경로, 시간, 서명, 피부반응 결과(양성/음성), 주사부위, 대상자의 반응을 기록한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "조건부 항목 없이(상황 없음)"
+    },
+    {
+      "itemId": "id:29",
+      "mode": "strict_semantic",
+      "answer": "EMR에 기록한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "med-card",
+        "patient-name",
+        "drug-name",
+        "route",
+        "time",
+        "signature",
+        "skin-result",
+        "pos-neg",
+        "site",
+        "patient-response"
+      ],
+      "case": "missing_detail",
+      "description": "기록 항목 누락"
+    },
+    {
+      "itemId": "id:29",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 EMR에 대상자명, 약명, 경로, 시간, 서명, 피부반응결과(양성 혹은 음성), 주사부위, 대상자의 반응을 기록한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "not-given-reason"
+      ],
+      "context": {
+        "scenario": {
+          "conditions": {
+            "medication_not_given": true
+          }
+        }
+      },
+      "case": "condition",
+      "description": "투약하지 못한 상황인데 이유 누락"
+    },
+    {
+      "itemId": "id:29",
+      "mode": "strict_semantic",
+      "answer": "Chart에 기록하지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "기록하지 않는다"
+    }
+  ]
+}

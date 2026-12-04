@@ -1,0 +1,36 @@
+{
+  "domain": "수혈",
+  "groups": [
+    { "id": "tf.order", "label": "수혈 처방", "terms": ["처방", "오더", "order"] },
+    { "id": "tf.consent", "label": "수혈동의서", "terms": ["수혈동의서", "동의서", "수혈동의", "동의*받"] },
+    { "id": "tf.blood-release", "label": "혈액 불출", "terms": ["불출", "출고"], "note": "혈액은행에서 혈액을 내주는 시점. '수혈 전'과 다른 시점이다." },
+    { "id": "tf.vs", "label": "활력징후", "terms": ["활력징후", "활력 징후", "바이탈", "vital*sign", "v/s", "vs"] },
+    { "id": "tf.request-form", "label": "혈액수령요청서", "terms": ["혈액수령요청서", "수령요청서", "혈액*요청서", "수령*요청서"] },
+    { "id": "tf.barcode", "label": "수혈바코드", "terms": ["수혈바코드", "바코드", "barcode"] },
+    { "id": "tf.attach", "label": "부착한다", "terms": ["부착", "붙이", "붙인", "붙여", "붙임"] },
+    {
+      "id": "tf.two-person",
+      "label": "의료인 2인",
+      "terms": ["2인", "2명", "두명", "두사람", "2사람", "의료인*둘", "둘이", "간호사*의사", "의사*간호사", "더블*체크", "double*check"],
+      "note": "인원수는 단위가 없어 수치 규칙으로 표현할 수 없으므로 개념 표현으로 둔다."
+    },
+    { "id": "tf.blood-bag", "label": "혈액백", "terms": ["혈액백", "혈액 백", "혈액팩", "혈액*봉지", "blood*bag", "혈액*bag"] },
+    { "id": "tf.blood-type", "label": "혈액형", "terms": ["혈액형", "abo", "rh형"] },
+    {
+      "id": "tf.blood-product",
+      "label": "혈액제제(수혈제제)",
+      "terms": ["혈액제제", "혈액제재", "수혈제제", "혈액성분", "혈액"],
+      "note": "transfusion:24 원문 표기 '혈액제재'도 포함(REVIEW_ISSUES 참고)."
+    },
+    { "id": "tf.set", "label": "수혈세트", "terms": ["수혈세트", "수혈 세트", "수혈용*세트", "수혈*세트", "수혈*set", "blood*set", "수혈*라인", "수혈*line"] },
+    { "id": "tf.clamp", "label": "조절기(clamp)", "terms": ["조절기", "clamp", "클램프", "롤러"] },
+    { "id": "tf.spike", "label": "삽입침", "terms": ["삽입침", "스파이크", "spike", "삽입*침", "바늘"] },
+    { "id": "tf.chamber", "label": "점적통(drip chamber)", "terms": ["drip*chamber", "dripchamber", "드립*챔버", "점적통", "점적*챔버", "챔버", "chamber"] },
+    { "id": "tf.stopcock", "label": "3-way stopcock", "terms": ["3way", "3-way", "three*way", "stopcock", "스탑콕", "스톱콕", "삼방*활전", "3방향"] },
+    { "id": "tf.connect", "label": "연결한다", "terms": ["연결", "결합", "접속", "꽂", "끼우", "끼운", "끼워"] },
+    { "id": "tf.rate", "label": "주입속도", "terms": ["주입속도", "주입 속도", "속도", "drip*rate", "적하*속도", "방울*수"] },
+    { "id": "tf.adverse", "label": "부작용", "terms": ["부작용", "이상반응", "수혈반응", "부반응"] },
+    { "id": "tf.glove-off", "label": "장갑을 벗는다", "terms": ["장갑*벗", "장갑*제거", "장갑*탈의", "장갑*빼", "글러브*벗"], "distinctFrom": ["tf.glove-on"] },
+    { "id": "tf.glove-on", "label": "장갑을 착용한다", "terms": ["장갑*착용", "장갑*끼", "장갑*낀", "장갑*껴", "장갑*착의", "글러브*착용", "글러브*끼"], "distinctFrom": ["tf.glove-off"] }
+  ]
+}

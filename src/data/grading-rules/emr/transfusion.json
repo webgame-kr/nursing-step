@@ -1,0 +1,100 @@
+{
+  "skillId": "transfusion",
+  "version": "2.0.0-draft",
+  "status": "review_required",
+  "orderMatters": false,
+  "fields": [
+    {
+      "fieldId": "blood-product",
+      "sourceLabel": "혈액제제의 종류",
+      "extraExpressions": [
+        "혈액제제",
+        "혈액*종류",
+        "혈액*제제*종류",
+        "제제*종류"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "blood-type",
+      "sourceLabel": "혈액형",
+      "extraExpressions": [
+        "abo",
+        "rh"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "irradiation",
+      "sourceLabel": "irradiation 유무",
+      "extraExpressions": [
+        "irradiation",
+        "방사선*조사",
+        "조사*여부",
+        "이라디에이션"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "volume",
+      "sourceLabel": "수혈 양",
+      "extraExpressions": [
+        "수혈량",
+        "수혈*양",
+        "혈액*양",
+        "주입량"
+      ],
+      "valueKind": "quantity"
+    },
+    {
+      "fieldId": "start-time",
+      "sourceLabel": "주입 시작시간",
+      "extraExpressions": [
+        "시작*시간",
+        "시작*시각",
+        "수혈*시작"
+      ],
+      "valueKind": "time"
+    },
+    {
+      "fieldId": "infusion-rate",
+      "sourceLabel": "주입속도",
+      "extraExpressions": [
+        "주입*속도",
+        "투여*속도",
+        "속도"
+      ],
+      "valueKind": "quantity"
+    },
+    {
+      "fieldId": "vital-signs",
+      "sourceLabel": "수혈 전·중·후 활력징후",
+      "extraExpressions": [
+        "활력징후",
+        "활력*징후",
+        "v/s",
+        "vs",
+        "vital"
+      ],
+      "valueKind": "text"
+    },
+    {
+      "fieldId": "adverse-reaction",
+      "sourceLabel": "수혈 부작용 발생 유무",
+      "extraExpressions": [
+        "부작용*유무",
+        "부작용*여부",
+        "부작용*발생",
+        "이상반응",
+        "수혈*반응"
+      ],
+      "valueKind": "text"
+    }
+  ],
+  "reviewNotes": [
+    "항목 이름과 별칭 원본은 src/data/emr/transfusion.json(fieldRules)에 있다. 이 파일은 채점용 표현과 값 종류만 덧붙인다.",
+    "별칭은 모두 교수 검토 전 초안이다(원본 status: draft_aliases_review_required).",
+    "원문이 기록 순서를 요구하지 않아 순서는 채점하지 않는다.",
+    "수혈 EMR은 투약 EMR과 항목이 다르다(대상자명·서명이 원본 항목에 없음). 공통 목록으로 합치지 않는다."
+  ]
+}

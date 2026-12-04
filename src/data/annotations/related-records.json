@@ -1,0 +1,15 @@
+[
+  { "skillId": "oral", "itemId": "oral:19", "kind": "emr", "label": "Chart 또는 EMR", "linkedEmrItemId": "oral:19" },
+  { "skillId": "im", "itemId": "im:25", "kind": "emr", "label": "Chart 또는 EMR", "linkedEmrItemId": "im:25" },
+  { "skillId": "sc-bst", "itemId": "sc-bst:15", "kind": "glucose_record_sheet", "label": "혈당 기록지", "linkedEmrItemId": "sc-bst:36" },
+  { "skillId": "sc-bst", "itemId": "sc-bst:32", "kind": "insulin_site_record_sheet", "label": "인슐린 주사부위 기록지(그림표)", "linkedEmrItemId": "sc-bst:36" },
+  { "skillId": "sc-bst", "itemId": "sc-bst:36", "kind": "emr", "label": "Chart 또는 EMR", "linkedEmrItemId": "sc-bst:36" },
+  { "skillId": "sc", "itemId": "sc:16", "kind": "insulin_site_record_sheet", "label": "인슐린 주사부위 기록지(그림표)", "linkedEmrItemId": "sc:20" },
+  { "skillId": "sc", "itemId": "sc:20", "kind": "emr", "label": "Chart 또는 EMR", "linkedEmrItemId": "sc:20" },
+  { "skillId": "id", "itemId": "id:22", "kind": "skin_marking", "label": "낭포 둘레 표시와 주사약명·투여시간", "linkedEmrItemId": "id:29" },
+  { "skillId": "id", "itemId": "id:29", "kind": "emr", "label": "Chart 또는 EMR", "linkedEmrItemId": "id:29" },
+  { "skillId": "iv", "itemId": "iv:5", "kind": "infusion_bag_label", "label": "수액백 라벨", "linkedEmrItemId": "iv:39" },
+  { "skillId": "iv", "itemId": "iv:29", "kind": "film_dressing_record", "label": "필름드레싱 기록", "linkedEmrItemId": "iv:39" },
+  { "skillId": "iv", "itemId": "iv:39", "kind": "emr", "label": "EMR", "linkedEmrItemId": "iv:39" },
+  { "skillId": "transfusion", "itemId": "transfusion:27", "kind": "emr", "label": "Chart 또는 EMR", "linkedEmrItemId": "transfusion:27" }
+]

@@ -1,0 +1,45 @@
+{
+  "name": "nursing-step",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "check:dist": "vite-node scripts/check-dist.ts",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc -b",
+    "test": "vitest run",
+    "import:data": "vite-node scripts/import-database.ts",
+    "validate:data": "vite-node scripts/validate-database.ts",
+    "validate:grading": "vite-node scripts/validate-grading.ts",
+    "test:grading": "vitest run tests/grading",
+    "report:grading": "vite-node scripts/report-grading.ts",
+    "test:learning": "vitest run tests/learning",
+    "test:emr": "vitest run tests/emr",
+    "test:written": "vitest run tests/written",
+    "test:exam": "vitest run tests/exam",
+    "test:review": "vitest run tests/review tests/storage",
+    "test:final": "vitest run tests/final"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/node": "^22.20.7",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.17",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vite-node": "^2.1.8",
+    "vitest": "^2.1.8"
+  }
+}

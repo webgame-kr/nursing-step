@@ -1,0 +1,513 @@
+{
+  "sourceType": "자료집 학습 참고 내용 (실제 시험지 아님)",
+  "sourcePages": [
+    74,
+    75,
+    76,
+    77
+  ],
+  "questionPolicy": "practicePrompt는 학습용 생성 문항이며 공식 기출이 아님. 원문 자료를 바탕으로 이후 세부 채점 규칙 작성.",
+  "topics": [
+    {
+      "id": "rights6",
+      "title": "투약의 6원칙",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "oral",
+        "im",
+        "sc-bst",
+        "sc",
+        "id",
+        "iv"
+      ],
+      "originalText": "정확한 대상자, 약물, 용량, 경로, 시간, 기록",
+      "practicePrompt": "투약의 6원칙을 모두 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "oral-education",
+      "title": "경구투약 시 교육 내용 및 주의사항",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "oral"
+      ],
+      "originalText": "- 만약 아침 약을 잊어버렸을 경우 이를 점심약과 같이 복용하면 용량초과로 부작용이 일어날 수 있으므로 한꺼번에 복용하지 않도록 한다.\n- 맛이 쓰거나 불쾌감을 줄 수 있는 약물은 투약 전 얼음조각이나 박하사탕으로 미각을 둔하게 한 후에 투여한다. 투약 전, 후 차가운 탄산음료를 마시게 해도 도움이 된다.\n- 위액에 의해 비활성화 되는 약물의 경우는 갈거나 캡슐을 제거하여 가루로 복용하지 않도록 한다.\n- 자극적인 약물은 물로 희석하여 복용할 수 있고 공복보다 식간 또는 식후에 복용하게 한다.\n- 염산제제나 철분제제는 치아를 부식, 착색시키므로 잘 희석하여 빨대를 이용하여 복용하게 하고 복용 후 물이나 구강 세척제로 헹구어 내게 한다.",
+      "practicePrompt": "경구투약 시 교육 내용 및 주의사항에 대해 서술하시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "oral-contra",
+      "title": "경구투약 금기",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "oral"
+      ],
+      "originalText": "연하곤란, 무의식, 금식, 소화기 장애, 오심 및 구토, 구강수술 및 외상, 구강투여 거절",
+      "practicePrompt": "경구투약의 금기를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "sc-equipment",
+      "title": "피하주사 방법별 용량, 주사바늘 크기",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "sc",
+        "sc-bst"
+      ],
+      "originalText": "피하주사: 주사기(1~3㎖), 바늘(23G~27G 1/2~5/8인치), 각도 45도~90도 (피하조직 두께 및 피부주름에 따라 확인)",
+      "practicePrompt": "피하주사 주사기 용량, 바늘 크기와 길이 및 각도를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "주사기 용량과 실제 약물 투여량은 다름."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "im-equipment",
+      "title": "근육주사 방법별 용량, 주사바늘 크기",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "im"
+      ],
+      "originalText": "근육주사: 성인의 경우 3~10㎖ 주사기, 바늘(21G~23G)\n소아나 유아의 경우 1~5㎖ 주사기, 바늘(23G~26G)",
+      "practicePrompt": "성인과 소아·유아의 근육주사 주사기 용량과 바늘 규격을 각각 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "주사기 용량과 실제 약물 투여량은 다름."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "id-equipment",
+      "title": "피내주사 주사기 및 바늘 크기",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "id"
+      ],
+      "originalText": "피내주사: 주사기(1㎖), 바늘(26~27G)",
+      "practicePrompt": "피내주사의 주사기 용량과 바늘 규격을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "im-sites",
+      "title": "근육 주사 부위",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "im"
+      ],
+      "originalText": "- 배둔부위: 둔부의 두꺼운 층이 포함되나, 좌골신경과 혈관이 인접해 있으므로 정확하게 선택해야 한다. 위로는 장골능을 촉진하여 경계로 하고, 둔부의 가운데 주름이 있는 부위를 경계로 한 영역을 4등분한 부위의 상외측을 선택한다. 또한 후상장골극을 촉지하여 대퇴의 대전자까지 상상의 평행선을 그어 상외측을 선택한다. 이 부위는 보행으로 근육이 발달되므로 성인과 3세 이후의 아동에서 사용한다.\n- 측둔부위: 중둔근에 주사하는 것으로 혈관과 지방의 분포가 적고 항문에서 멀리 떨어져 있어 오염의 기회가 적어 성인과 신생아 모두 사용 될 수 있다. 주사 부위 선정을 간호사의 손바닥 끝을 대전자에 놓고 검지를 전상장골극에, 중지는 장골능을 촉지하여 놓아 검지와 중지 사이에 생긴 삼각형이 주사 부위가 된다. 주사 시 체위는 대상자를 엎드리게 하거나 측위를 취하게 한다.\n- 외측광근: 대퇴근육의 외측에 위치하여 가운데 부분 1/3이 주사부위이다. 주사 시 체위는 엎드리거나 앉는다. 성인과 아동 모두 선택 될 수 있다.\n- 이 밖에 대퇴직근, 삼각근과 삼두근도 근육주사 부위가 될 수 있다.",
+      "practicePrompt": "근육주사가 가능한 부위 및 해부학적 기준, 자세를 서술하시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "im-contra",
+      "title": "근육주사 금기",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_18.webp",
+        "page": 74
+      },
+      "relatedSkillIds": [
+        "im"
+      ],
+      "originalText": "접촉 시 통증을 느끼거나 경결부위가 있는 근육, 피부의 찰과상, 신경이나 골 조직의 손상부위, 화농 괴사부위, 조직 괴사를 일으킬 수 있는 약물, 혈액응고 장애가 있는 대상자",
+      "practicePrompt": "근육주사의 금기를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "sc-sites",
+      "title": "피하주사 부위",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [
+        "sc",
+        "sc-bst"
+      ],
+      "originalText": "- 피하주사 부위: 상지의 외측, 대퇴의 안쪽, 복부, 견갑골 부위, 둔부이다. 덩어리나 딱딱한 곳이 있는지 만져본다. 반복 사용된 주사 부위는 지방비대에 의해 딱딱해질 수 있다. 이러한 곳은 피한다. 매일 인슐린을 맞는 경우에는 주사 부위를 회전하면서 놓는다.\n- 확실한 주사 바늘의 길이는 엄지와 검지로 피부를 집었을 때 높이의 1/2 이 주사 바늘의 삽입 길이이다.",
+      "practicePrompt": "피하주사가 가능한 부위, 부위 교대 및 바늘 삽입 길이 선정 기준을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "자료의 대퇴 안쪽 등 부위 및 삽입 길이는 실제 임상 적용 전에 기구/기관 지침 확인."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "fasting-glucose",
+      "title": "공복 시 혈당 수치의 정상 범위",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [
+        "sc-bst",
+        "sc"
+      ],
+      "originalText": "70~110 mg/dL",
+      "practicePrompt": "자료집에 제시된 공복 혈당 정상 범위를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "학교 자료 기준. 임상 진단 기준과 혼용 금지."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "id-sites",
+      "title": "피내주사 부위",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [
+        "id"
+      ],
+      "originalText": "전박의 내측, 흉곽 상부, 견갑골 아래쪽",
+      "practicePrompt": "피내주사가 가능한 부위를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "id-contra",
+      "title": "피내주사 금기",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [
+        "id"
+      ],
+      "originalText": "찰과상, 국소적 염증, 부종, 반흔, 소양감 있는 부위",
+      "practicePrompt": "피내주사 금기 부위를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "id-reading",
+      "title": "피내주사 판독",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [
+        "id"
+      ],
+      "originalText": "- 양성: 구진, 발적, 경결의 크기가 1cm 이상\n- 의양성: 양성과 음성의 중간, 경결의 크기가 약 0.5-0.9cm\n- 음성: 반응 없음, 경결의 크기가 0.5cm 미만",
+      "practicePrompt": "자료집 기준 피내주사 양성·의양성·음성의 판독 기준을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "특정 학교 시험 기준. 검사 종류/약물별 임상 판독에 일반화하지 말 것."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "id-reading-time",
+      "title": "결과 판독시간",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [
+        "id"
+      ],
+      "originalText": "- 알러지 반응검사(skin test): 15-20분 후 판독\n- 결핵 반응검사: 48-72시간 후 판독",
+      "practicePrompt": "알러지 반응검사와 결핵 반응검사의 판독시간을 각각 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "eye",
+      "title": "안약",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [],
+      "originalText": "- 위를 쳐다보도록 하는 이유: 위를 바라보고 있을 때 대상자는 눈을 덜 깜빡거리고, 특히 각막이 상안검에 의해 보호될 수 있다.\n- 투약 후 내안각 쪽을 누르는 이유: 약물이 코나 인두로 흘러들어가는 것을 예방한다. 체순환계로 흡수되는 것을 막는다.",
+      "practicePrompt": "안약 투여 시 위를 쳐다보게 하는 이유와 투약 후 내안각을 누르는 이유를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "nasal",
+      "title": "코약 투여 후 주의사항",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [],
+      "originalText": "- 대상자에게 5~10분 동안 그 자세를 유지하도록 하는 것은 비공을 통해 너무 일찍 약물이 누출되는 것을 막기 위함이다.\n- 코약 투여 후 몇 분간은 대상자가 코를 풀지 않도록 주의시키는데 이것은 약물이 최대한 흡수되도록 하기 위함이다.",
+      "practicePrompt": "코약 투여 후 주의사항과 이유를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "사진 우측 일부 글자 잘림: 문맥상 연결한 부분이 있어 원문 재확인 필요."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "ear",
+      "title": "귀약 투여 시 이개를 잡는 방향",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [],
+      "originalText": "성인은 이개를 후상방으로 영아는 후하방으로 잡아당긴다.",
+      "practicePrompt": "성인과 영아의 귀약 투여 시 이개를 잡아당기는 방향을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "nebulizer",
+      "title": "분무기 사용할 때 교육내용",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_19.webp",
+        "page": 75
+      },
+      "relatedSkillIds": [],
+      "originalText": "- 대상자에 게 과정을 설명하고 폐의 팽창을 증가시키기 위해 천천히 깊게 호흡하도록 격려함.\n- 폐 확장을 돕고 분비물의 배출을 촉진하기 위해 대상자를 앉히거나 반좌위를 취함.\n- 대상자에게 심호흡과 기침을 하도록 격려하고 필요하면 분비물 배출을 도모하기 위해 흡인기를 사용할 수 있[사진 우측 잘림]\n- 체위배액이나 타진법등을 동시에 사용할 수 있음을 교육함.",
+      "practicePrompt": "분무기 사용 시 대상자 교육내용을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "사진 우측 잘린 부분은 미확인."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "vaginal",
+      "title": "질 좌약 삽입 후 교육할 내용",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [],
+      "originalText": "좌약 삽입 후 5~10분 동안 앙와위로 누워 있도록 대상자에게 설명한다. 둔부 밑에 베개를 대주어 둔부를 상승시킨다. 이는 용해된 약물이 후원개(posterior fornix) 속으로 흘러 들어가려면 계속 누운 자세를 취해야 하기 때문이다.",
+      "practicePrompt": "질 좌약 삽입 후 교육할 내용에 대해 서술하시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "rectal",
+      "title": "직장좌약 투여 시 체위와 그 이유",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [],
+      "originalText": "우측 다리를 굴곡 시키고 좌측위를 취하도록 하는데 이는 S상 결장이 직장보다 낮아지므로 좌약이 잘 들어가기 때문이다.",
+      "practicePrompt": "직장좌약 투여 시 체위와 그 이유에 대해 서술하시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "powder",
+      "title": "피부 분말 약제 투약 시 기억할 사항",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [],
+      "originalText": "- 살짝 두드리듯이 바른다.\n- 분말의 단점은 건조한 피부에는 잘 도포되지 않으며, 수분이 많은 곳에서는 뭉쳐져서 덩어리가 되므로 수분을 완전히 건조 시킨 후 바른다.",
+      "practicePrompt": "피부 분말 약제 투약 시 기억할 사항에 대해 서술하시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "iv-sites",
+      "title": "정맥주사가 가능한 부위",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [
+        "iv"
+      ],
+      "originalText": "- 성인\n· 검사물 채취 시: 척측피정맥과 중척골정맥을 이용한다.\n· 수액을 계속 주입하는 경우: 손등이나 전박이 정맥을 선택하는데 중수정맥, 척측피정맥 및 요측피정맥을 흔히 사용한다.\n- 영아\n· 검사물 채취 시: 외경정맥이나 대퇴정맥에서 채취한다.\n· 장시간 수액을 주입하는 경우: 측두골의 두피정맥이나 손, 발의 정맥을 선택한다.",
+      "practicePrompt": "성인과 영아에서 검사물 채취 시와 수액 주입 시 사용하는 정맥 부위를 각각 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "원문으로 보이는 용어 및 문구 그대로 보존; 해부학 용어/오탈자 재확인 권장."
+      ],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "iv-rate",
+      "title": "주입속도 계산: 분당 방울 수(drops)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [
+        "iv"
+      ],
+      "originalText": "- 전체 주입량을 주입되는 시간으로 나누어 1cc당 방울 수 (20gtt/cc)를 곱한다.\n분당 방울수 = (전체주입량 × 방울수/cc) / 전체 주입되는 시간(분)\n예를 들어, 800cc를 8시간 동안 주입할 때 분당 방울 수(20gtt일 때):\n800cc×20방울/cc ÷ 480 = 약 33.3방울/분",
+      "practicePrompt": "분당 방울 수 계산 공식을 쓰고, 800cc를 8시간 동안 20gtt/cc 세트로 주입할 때 분당 방울 수를 계산하시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText",
+      "calculationExample": {
+        "volumeMl": 800,
+        "durationMinutes": 480,
+        "dropFactorGttPerMl": 20,
+        "exactResultGttPerMin": 33.333333333333336,
+        "printedResultGttPerMin": 33.3,
+        "roundingRule": "source example only; whole-drop rounding depends on question"
+      }
+    },
+    {
+      "id": "iv-complications",
+      "title": "정맥주사 부작용",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [
+        "iv"
+      ],
+      "originalText": "국소감염, 침윤, 정맥염, 순환과잉, 색전증",
+      "practicePrompt": "정맥주사의 부작용을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "stopcock",
+      "title": "3-way stopcock 사용 목적",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_20.webp",
+        "page": 76
+      },
+      "relatedSkillIds": [
+        "iv",
+        "transfusion"
+      ],
+      "originalText": "정맥을 통해 2가지 이상의 약물투여를 지속적 또는 간헐적으로 하기 위함이다.",
+      "practicePrompt": "3-way stopcock의 사용 목적을 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [],
+      "gradingStatus": "requires_concept_rule_authoring",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "transfusion-hemolytic",
+      "title": "수혈 부작용과 간호중재 — 용혈반응",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_21.webp",
+        "page": 77
+      },
+      "relatedSkillIds": [
+        "transfusion"
+      ],
+      "originalText": "임상증상: 오한, 열, 두통, 요통, 핍뇨, 황달, 호흡곤란, 청색증, 흉통, 빈맥, 저혈압\n간호중재:\n1. 급속히 나타나므로 수혈 후 첫 15분 동안 대상자를 자세히 관찰한다.\n2. 반응이 나타나면 즉시 수혈을 중단한다.\n3. 대상자의 증상과 활력징후를 의사에게 알린다.\n4. 공혈자의 혈액을 검사실로 보내 수혈자의 혈액을 다시 검사한다.\n5. 포도당 용액이나 식염수로 정맥 주입을 유지한다.\n6. 15분마다 활력징후를 측정한다.\n7. 수분섭취량 및 배설량을 측정하여 신기능을 확인한다.\n8. 첫 소변 검사물을 채취해 검사한다.\n9. 의사의 처방에 따라 처치를 수행한다.",
+      "practicePrompt": "자료집에 기재된 용혈반응의 임상증상 및 간호중재를 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "임상 안전 검토 필수: 원문에 포도당 용액이 포함되어 있으나 실제 수혈 라인에서 포도당 용액을 혈액과 혼합하면 안 됨. 의심 반응 시 기관 수혈 지침 적용. 원문 문항 자동채점 보류."
+      ],
+      "gradingStatus": "hold_for_clinical_review",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "transfusion-febrile",
+      "title": "수혈 부작용과 간호중재 — 발열반응",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_21.webp",
+        "page": 77
+      },
+      "relatedSkillIds": [
+        "transfusion"
+      ],
+      "originalText": "임상증상: 열, 떨림, 오한, 피부홍조, 두통, 요통, 오심, 토혈, 설사, shock, 착란 또는 섬망\n간호중재:\n□ 경한 반응 시\n1. 수혈 첫 30분 동안 자세히 관찰한다.\n□ 심한 반응 시\n1. 수혈을 중지한다.\n2. 식염수 또는 포도당 용액으로 정맥 주입을 유지한다.\n3. 30분마다 대상자의 활력증상을 측정한다.\n4. 대상자의 상태를 의사에게 보고한다.\n5. 대상자와 공혈자의 혈액 배양검사가 요구된다.\n6. 의사 처방에 따라 처치를 수행한다.\n7. 미온수 또는 냉찜질 또는 알코올 마사지 등을 제공한다.",
+      "practicePrompt": "자료집에 기재된 발열반응의 임상증상 및 경증·중증 간호중재를 구분하여 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "임상 안전 검토 필수: 의심 수혈반응을 단순 관찰하거나 포도당 용액으로 유지한다는 원문을 실제 임상 지시로 사용하지 말 것. 원문 문항 자동채점 보류."
+      ],
+      "gradingStatus": "hold_for_clinical_review",
+      "answerSource": "originalText"
+    },
+    {
+      "id": "transfusion-allergic",
+      "title": "수혈 부작용과 간호중재 — 알러지반응",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_21.webp",
+        "page": 77
+      },
+      "relatedSkillIds": [
+        "transfusion"
+      ],
+      "originalText": "임상증상: 두드러기, 때때로 천식음, 관절통, 충혈, 전신 가려움증, 기관지 경련, 심한 호흡곤란, 순환허탈\n간호중재:\n□ 경한 반응 시\n1. 천천히 수혈한다.\n2. 의사 처방에 따라 처치를 수행한다.\n□ 심한 반응 시\n1. 수혈을 중지한다.\n2. 즉시 의사에게 알린다.\n3. 식염수나 포도당 용액으로 주입을 유지한다.\n4. 활력증상을 측정한다.",
+      "practicePrompt": "자료집에 기재된 알러지반응의 임상증상 및 경증·중증 간호중재를 구분하여 쓰시오.",
+      "practicePromptStatus": "generated_from_source_not_official_question",
+      "flags": [
+        "임상 안전 검토 필수: 의심 수혈반응을 즉시 평가하지 않고 임의로 계속하거나 재개하지 말 것. 포도당 용액 관련 원문도 기관 수혈 지침 확인. 원문 문항 자동채점 보류."
+      ],
+      "gradingStatus": "hold_for_clinical_review",
+      "answerSource": "originalText"
+    }
+  ]
+}

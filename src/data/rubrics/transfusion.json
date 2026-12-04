@@ -1,0 +1,102 @@
+{
+  "skillId": "transfusion",
+  "scoreOptions": [
+    0,
+    1,
+    2
+  ],
+  "scoreMeaningStatus": "not_specified_in_source",
+  "PO2": {
+    "checklistItemIds": [
+      "transfusion:1",
+      "transfusion:2",
+      "transfusion:2-1",
+      "transfusion:3",
+      "transfusion:4",
+      "transfusion:5",
+      "transfusion:6",
+      "transfusion:7",
+      "transfusion:8",
+      "transfusion:9",
+      "transfusion:10",
+      "transfusion:11",
+      "transfusion:12",
+      "transfusion:13",
+      "transfusion:14",
+      "transfusion:15",
+      "transfusion:16",
+      "transfusion:17",
+      "transfusion:18",
+      "transfusion:19",
+      "transfusion:20",
+      "transfusion:21",
+      "transfusion:22",
+      "transfusion:23",
+      "transfusion:24",
+      "transfusion:25",
+      "transfusion:26",
+      "transfusion:27"
+    ]
+  },
+  "PO1": [
+    {
+      "id": "transfusion:PO1:1",
+      "number": 1,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행한다. (지식과 기술 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_17.webp",
+        "page": 63
+      },
+      "knowledgeTopics": [
+        "수혈 부작용 및 대처방법"
+      ]
+    },
+    {
+      "id": "transfusion:PO1:2",
+      "number": 2,
+      "originalText": "기본 간호수기를 수행하려는 적극성을 보인다. (기술과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_17.webp",
+        "page": 63
+      }
+    },
+    {
+      "id": "transfusion:PO1:3",
+      "number": 3,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행하려는 의지를 보인다. (지식과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_17.webp",
+        "page": 63
+      }
+    }
+  ],
+  "PO5": [
+    {
+      "id": "transfusion:PO5:1",
+      "number": 1,
+      "originalText": "환자 안전·질 향상 원칙에 따라 술기를 수행한다. (예를 들어 무균술, 환자확인, 낙상예방 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_17.webp",
+        "page": 63
+      }
+    },
+    {
+      "id": "transfusion:PO5:2",
+      "number": 2,
+      "originalText": "환자(또는 보호자)에게 환자 안전·질 향상 원칙을 교육한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_17.webp",
+        "page": 63
+      }
+    },
+    {
+      "id": "transfusion:PO5:3",
+      "number": 3,
+      "originalText": "안전한 환경을 조성한다. (예를 들어 찔림 사고 예방, 분리수거, 정리 정돈, 의료인 간 소통 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_17.webp",
+        "page": 63
+      }
+    }
+  ]
+}

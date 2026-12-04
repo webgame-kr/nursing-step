@@ -1,0 +1,100 @@
+{
+  "skillId": "im",
+  "scoreOptions": [
+    0,
+    1,
+    2
+  ],
+  "scoreMeaningStatus": "not_specified_in_source",
+  "PO2": {
+    "checklistItemIds": [
+      "im:1",
+      "im:2",
+      "im:3",
+      "im:4",
+      "im:5",
+      "im:6",
+      "im:7",
+      "im:8",
+      "im:9",
+      "im:10",
+      "im:11",
+      "im:12",
+      "im:13",
+      "im:14",
+      "im:15",
+      "im:16",
+      "im:17",
+      "im:18",
+      "im:19",
+      "im:20",
+      "im:21",
+      "im:22",
+      "im:23",
+      "im:24",
+      "im:25"
+    ]
+  },
+  "PO1": [
+    {
+      "id": "im:PO1:1",
+      "number": 1,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행한다. (지식과 기술 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_04.webp",
+        "page": 46
+      },
+      "knowledgeTopics": [
+        "근육주사가 가능한 부위 및 자세",
+        "근육주사 금기"
+      ]
+    },
+    {
+      "id": "im:PO1:2",
+      "number": 2,
+      "originalText": "기본 간호수기를 수행하려는 적극성을 보인다. (기술과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_04.webp",
+        "page": 46
+      }
+    },
+    {
+      "id": "im:PO1:3",
+      "number": 3,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행하려는 의지를 보인다. (지식과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_04.webp",
+        "page": 46
+      }
+    }
+  ],
+  "PO5": [
+    {
+      "id": "im:PO5:1",
+      "number": 1,
+      "originalText": "환자 안전·질 향상 원칙에 따라 술기를 수행한다. (예를 들어 무균술, 환자확인, 낙상예방 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_04.webp",
+        "page": 46
+      }
+    },
+    {
+      "id": "im:PO5:2",
+      "number": 2,
+      "originalText": "환자(또는 보호자)에게 환자 안전·질 향상 원칙을 교육한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_04.webp",
+        "page": 46
+      }
+    },
+    {
+      "id": "im:PO5:3",
+      "number": 3,
+      "originalText": "안전한 환경을 조성한다. (예를 들어 찔림 사고 예방, 분리수거, 정리 정돈, 의료인 간 소통 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_04.webp",
+        "page": 46
+      }
+    }
+  ]
+}

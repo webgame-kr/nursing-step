@@ -1,0 +1,114 @@
+{
+  "skillId": "iv",
+  "scoreOptions": [
+    0,
+    1,
+    2
+  ],
+  "scoreMeaningStatus": "not_specified_in_source",
+  "PO2": {
+    "checklistItemIds": [
+      "iv:1",
+      "iv:2",
+      "iv:3",
+      "iv:4",
+      "iv:5",
+      "iv:6",
+      "iv:7",
+      "iv:8",
+      "iv:9",
+      "iv:10",
+      "iv:11",
+      "iv:12",
+      "iv:13",
+      "iv:14",
+      "iv:15",
+      "iv:16",
+      "iv:17",
+      "iv:18",
+      "iv:19",
+      "iv:20",
+      "iv:21",
+      "iv:22",
+      "iv:23",
+      "iv:24",
+      "iv:25",
+      "iv:26",
+      "iv:27",
+      "iv:28",
+      "iv:29",
+      "iv:30",
+      "iv:31",
+      "iv:32",
+      "iv:33",
+      "iv:34",
+      "iv:35",
+      "iv:36",
+      "iv:37",
+      "iv:38",
+      "iv:39"
+    ]
+  },
+  "PO1": [
+    {
+      "id": "iv:PO1:1",
+      "number": 1,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행한다. (지식과 기술 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      },
+      "knowledgeTopics": [
+        "분당 방울 수 계산 공식",
+        "정맥주사 부작용"
+      ]
+    },
+    {
+      "id": "iv:PO1:2",
+      "number": 2,
+      "originalText": "기본 간호수기를 수행하려는 적극성을 보인다. (기술과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      }
+    },
+    {
+      "id": "iv:PO1:3",
+      "number": 3,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행하려는 의지를 보인다. (지식과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      }
+    }
+  ],
+  "PO5": [
+    {
+      "id": "iv:PO5:1",
+      "number": 1,
+      "originalText": "환자 안전·질 향상 원칙에 따라 술기를 수행한다. (예를 들어 무균술, 환자확인, 낙상예방 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      }
+    },
+    {
+      "id": "iv:PO5:2",
+      "number": 2,
+      "originalText": "환자(또는 보호자)에게 환자 안전·질 향상 원칙을 교육한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      }
+    },
+    {
+      "id": "iv:PO5:3",
+      "number": 3,
+      "originalText": "안전한 환경을 조성한다. (예를 들어 찔림 사고 예방, 분리수거, 정리 정돈, 의료인 간 소통 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      }
+    }
+  ]
+}

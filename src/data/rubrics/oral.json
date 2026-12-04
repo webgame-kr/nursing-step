@@ -1,0 +1,104 @@
+{
+  "skillId": "oral",
+  "scoreOptions": [
+    0,
+    1,
+    2
+  ],
+  "scoreMeaningStatus": "not_specified_in_source",
+  "PO2": {
+    "checklistItemIds": [
+      "oral:1",
+      "oral:2",
+      "oral:3-1",
+      "oral:3-2",
+      "oral:3-3",
+      "oral:3-4",
+      "oral:4-1",
+      "oral:4-2",
+      "oral:4-3",
+      "oral:4-4",
+      "oral:4-5",
+      "oral:4-6",
+      "oral:4-7",
+      "oral:5",
+      "oral:6",
+      "oral:7",
+      "oral:8",
+      "oral:9",
+      "oral:10",
+      "oral:11",
+      "oral:12",
+      "oral:13",
+      "oral:14",
+      "oral:15",
+      "oral:16",
+      "oral:17",
+      "oral:18",
+      "oral:19",
+      "oral:20"
+    ]
+  },
+  "PO1": [
+    {
+      "id": "oral:PO1:1",
+      "number": 1,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행한다. (지식과 기술 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "knowledgeTopics": [
+        "경구투약 시 교육 내용 및 주의사항",
+        "경구투약 금기"
+      ]
+    },
+    {
+      "id": "oral:PO1:2",
+      "number": 2,
+      "originalText": "기본 간호수기를 수행하려는 적극성을 보인다. (기술과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      }
+    },
+    {
+      "id": "oral:PO1:3",
+      "number": 3,
+      "originalText": "지식에 근거하여 기본 간호수기를 수행하려는 의지를 보인다. (지식과 태도 통합)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      }
+    }
+  ],
+  "PO5": [
+    {
+      "id": "oral:PO5:1",
+      "number": 1,
+      "originalText": "환자 안전·질 향상 원칙에 따라 술기를 수행한다. (예를 들어 무균술, 환자확인, 낙상예방 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      }
+    },
+    {
+      "id": "oral:PO5:2",
+      "number": 2,
+      "originalText": "환자(또는 보호자)에게 환자 안전·질 향상 원칙을 교육한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      }
+    },
+    {
+      "id": "oral:PO5:3",
+      "number": 3,
+      "originalText": "안전한 환경을 조성한다. (예를 들어 찔림 사고 예방, 분리수거, 정리 정돈, 의료인 간 소통 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      }
+    }
+  ]
+}

@@ -1,0 +1,1164 @@
+{
+  "fixtures": [
+    {
+      "topicId": "rights6",
+      "mode": "strict_semantic",
+      "answer": "정확한 대상자, 약물, 용량, 경로, 시간, 기록",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "rights6",
+      "mode": "concept",
+      "answer": "기록, 시간, 경로, 용량, 약물, 대상자",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "순서를 바꿔도 정답"
+    },
+    {
+      "topicId": "rights6",
+      "mode": "strict_semantic",
+      "answer": "환자, 약품, 투여량, 투여 경로, 투여 시간, 기록",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "rights6",
+      "mode": "strict_semantic",
+      "answer": "대상자, 약물, 용량, 경로, 시간",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "record"
+      ],
+      "case": "missing_detail",
+      "description": "기록 누락"
+    },
+    {
+      "topicId": "rights6",
+      "mode": "strict_semantic",
+      "answer": "대상자, 대상자, 약물, 약물",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "dose",
+        "route",
+        "time",
+        "record"
+      ],
+      "case": "other",
+      "description": "같은 항목 반복은 한 번만 센다"
+    },
+    {
+      "topicId": "rights6",
+      "mode": "strict_semantic",
+      "answer": "정확한 온도, 습도, 조명",
+      "expectedStatus": "incorrect",
+      "case": "other",
+      "description": "관련 없는 항목"
+    },
+    {
+      "topicId": "oral-education",
+      "mode": "strict_semantic",
+      "answer": "- 만약 아침 약을 잊어버렸을 경우 이를 점심약과 같이 복용하면 용량초과로 부작용이 일어날 수 있으므로 한꺼번에 복용하지 않도록 한다.\n- 맛이 쓰거나 불쾌감을 줄 수 있는 약물은 투약 전 얼음조각이나 박하사탕으로 미각을 둔하게 한 후에 투여한다. 투약 전, 후 차가운 탄산음료를 마시게 해도 도움이 된다.\n- 위액에 의해 비활성화 되는 약물의 경우는 갈거나 캡슐을 제거하여 가루로 복용하지 않도록 한다.\n- 자극적인 약물은 물로 희석하여 복용할 수 있고 공복보다 식간 또는 식후에 복용하게 한다.\n- 염산제제나 철분제제는 치아를 부식, 착색시키므로 잘 희석하여 빨대를 이용하여 복용하게 하고 복용 후 물이나 구강 세척제로 헹구어 내게 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "oral-education",
+      "mode": "strict_semantic",
+      "answer": "아침 약을 잊었다면 점심약과 한꺼번에 먹지 않는다. 용량 초과로 부작용이 생길 수 있기 때문이다. 쓴 약은 먹기 전에 얼음조각이나 박하사탕으로 미각을 둔하게 한다. 위액에 비활성화되는 약은 갈거나 캡슐을 벗겨 가루로 먹지 않는다. 자극적인 약은 물로 희석하고 공복보다는 식후에 먹게 한다. 철분제나 염산제제는 치아를 부식·착색시키므로 빨대로 먹고 먹은 후 물로 헹군다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "요점과 이유를 모두 다른 표현으로"
+    },
+    {
+      "topicId": "oral-education",
+      "mode": "strict_semantic",
+      "answer": "잊은 약은 다음 약과 한꺼번에 복용하지 않는다. 쓴 약은 얼음조각이나 박하사탕을 먹인 후 투여한다. 약을 갈거나 캡슐을 제거하여 가루로 복용하지 않는다. 자극적인 약물은 물로 희석하여 식후에 복용한다. 철분제제는 빨대로 복용하고 복용 후 물로 헹군다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "dull-taste",
+        "stain-reason"
+      ],
+      "case": "missing_detail",
+      "description": "행동만 쓰고 이유를 뺌"
+    },
+    {
+      "topicId": "oral-education",
+      "mode": "strict_semantic",
+      "answer": "잊어버린 아침 약은 점심약과 같이 복용한다. 쓴 약은 얼음조각으로 미각을 둔하게 한 후 투여한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "한꺼번에 복용하지 않는다를 반대로 씀"
+    },
+    {
+      "topicId": "oral-education",
+      "mode": "strict_semantic",
+      "answer": "위액에 비활성화되는 약은 갈아서 가루로 복용하게 한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "갈아서 가루로 복용(원문과 반대)"
+    },
+    {
+      "topicId": "oral-contra",
+      "mode": "strict_semantic",
+      "answer": "연하곤란, 무의식, 금식, 소화기 장애, 오심 및 구토, 구강수술 및 외상, 구강투여 거절",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "oral-contra",
+      "mode": "strict_semantic",
+      "answer": "삼킴곤란, 의식이 없는 경우, NPO, 소화기계 장애, 구토, 구강 외상이나 수술, 투약 거부",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "oral-contra",
+      "mode": "strict_semantic",
+      "answer": "연하곤란, 무의식, 금식",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "gi-disorder",
+        "nausea-vomiting",
+        "oral-surgery-trauma",
+        "refusal"
+      ],
+      "case": "missing_detail",
+      "description": "일부만 나열"
+    },
+    {
+      "topicId": "oral-contra",
+      "mode": "concept",
+      "answer": "연하곤란, 무의식, 금식, 소화기 장애, 오심 및 구토, 구강수술 및 외상, 구강투여 거절, 고혈압",
+      "expectedStatus": "correct",
+      "case": "extra_content",
+      "description": "원문 전부 + 관련 없는 항목 추가(감점 없음)"
+    },
+    {
+      "topicId": "sc-equipment",
+      "mode": "strict_semantic",
+      "answer": "피하주사: 주사기(1~3㎖), 바늘(23G~27G 1/2~5/8인치), 각도 45도~90도 (피하조직 두께 및 피부주름에 따라 확인)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "sc-equipment",
+      "mode": "strict_semantic",
+      "answer": "주사기는 1~3cc, 바늘은 23~27게이지에 길이 1/2~5/8인치, 각도는 45~90도로 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "단위 표기만 다름"
+    },
+    {
+      "topicId": "sc-equipment",
+      "mode": "strict_semantic",
+      "answer": "주사기 1~3ml, 바늘 21~23G, 1/2~5/8인치, 45~90도",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "needle-gauge"
+      ],
+      "case": "numeric_error",
+      "description": "바늘 굵기 범위 오류"
+    },
+    {
+      "topicId": "sc-equipment",
+      "mode": "strict_semantic",
+      "answer": "주사기 1~3ml, 바늘 25G, 길이 5/8인치, 각도 45도",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "needle-gauge",
+        "needle-length",
+        "angle"
+      ],
+      "case": "missing_detail",
+      "description": "범위 대신 값 하나만 씀"
+    },
+    {
+      "topicId": "sc-equipment",
+      "mode": "strict_semantic",
+      "answer": "주사기 1~3ml, 바늘 23~27G 1/2~5/8cm, 각도 45~90도",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "needle-length"
+      ],
+      "case": "numeric_error",
+      "description": "바늘 길이 단위 오류(인치→cm)"
+    },
+    {
+      "topicId": "im-equipment",
+      "mode": "strict_semantic",
+      "answer": "근육주사: 성인의 경우 3~10㎖ 주사기, 바늘(21G~23G)\n소아나 유아의 경우 1~5㎖ 주사기, 바늘(23G~26G)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "im-equipment",
+      "mode": "near_verbatim",
+      "answer": "근육주사: 성인의 경우 3~10㎖ 주사기, 바늘(21G~23G)\n소아나 유아의 경우 1~5㎖ 주사기, 바늘(23G~26G)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기 모드 원문"
+    },
+    {
+      "topicId": "im-equipment",
+      "mode": "strict_semantic",
+      "answer": "성인은 3~10cc 주사기와 21~23G 바늘을 쓰고, 소아·유아는 1~5cc 주사기와 23~26G 바늘을 쓴다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 내용 다른 표현"
+    },
+    {
+      "topicId": "im-equipment",
+      "mode": "strict_semantic",
+      "answer": "성인은 1~5ml 주사기, 바늘 23~26G. 소아나 유아는 3~10ml 주사기, 바늘 21~23G.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "adult-syringe",
+        "child-syringe"
+      ],
+      "case": "wrong_method",
+      "description": "성인과 소아의 주사기 용량을 바꿔 씀"
+    },
+    {
+      "topicId": "im-equipment",
+      "mode": "strict_semantic",
+      "answer": "성인은 3~10ml 주사기, 소아·유아는 1~5ml 주사기를 쓴다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "adult-gauge",
+        "child-gauge"
+      ],
+      "case": "missing_detail",
+      "description": "바늘 규격 누락"
+    },
+    {
+      "topicId": "id-equipment",
+      "mode": "strict_semantic",
+      "answer": "피내주사: 주사기(1㎖), 바늘(26~27G)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "id-equipment",
+      "mode": "strict_semantic",
+      "answer": "1cc 주사기에 26-27게이지 바늘을 쓴다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "단위 표기만 다름"
+    },
+    {
+      "topicId": "id-equipment",
+      "mode": "strict_semantic",
+      "answer": "3ml 주사기, 26~27G 바늘",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "syringe"
+      ],
+      "case": "numeric_error",
+      "description": "주사기 용량 오류"
+    },
+    {
+      "topicId": "id-equipment",
+      "mode": "strict_semantic",
+      "answer": "주사기 1, 바늘 26~27G",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "syringe"
+      ],
+      "case": "missing_detail",
+      "description": "주사기 용량 단위 누락"
+    },
+    {
+      "topicId": "im-sites",
+      "mode": "strict_semantic",
+      "answer": "- 배둔부위: 둔부의 두꺼운 층이 포함되나, 좌골신경과 혈관이 인접해 있으므로 정확하게 선택해야 한다. 위로는 장골능을 촉진하여 경계로 하고, 둔부의 가운데 주름이 있는 부위를 경계로 한 영역을 4등분한 부위의 상외측을 선택한다. 또한 후상장골극을 촉지하여 대퇴의 대전자까지 상상의 평행선을 그어 상외측을 선택한다. 이 부위는 보행으로 근육이 발달되므로 성인과 3세 이후의 아동에서 사용한다.\n- 측둔부위: 중둔근에 주사하는 것으로 혈관과 지방의 분포가 적고 항문에서 멀리 떨어져 있어 오염의 기회가 적어 성인과 신생아 모두 사용 될 수 있다. 주사 부위 선정을 간호사의 손바닥 끝을 대전자에 놓고 검지를 전상장골극에, 중지는 장골능을 촉지하여 놓아 검지와 중지 사이에 생긴 삼각형이 주사 부위가 된다. 주사 시 체위는 대상자를 엎드리게 하거나 측위를 취하게 한다.\n- 외측광근: 대퇴근육의 외측에 위치하여 가운데 부분 1/3이 주사부위이다. 주사 시 체위는 엎드리거나 앉는다. 성인과 아동 모두 선택 될 수 있다.\n- 이 밖에 대퇴직근, 삼각근과 삼두근도 근육주사 부위가 될 수 있다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "im-sites",
+      "mode": "strict_semantic",
+      "answer": "배둔부위는 둔부를 4등분하여 상외측에 주사한다. 측둔부위(중둔근)는 손바닥을 대전자에 대고 검지를 전상장골극, 중지를 장골능에 놓아 생긴 삼각형 부위에 주사하며 엎드리거나 측위를 취한다. 외측광근은 대퇴 외측의 가운데 부분 1/3에 주사하며 엎드리거나 앉은 자세로 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "부위·기준·자세를 다른 표현으로"
+    },
+    {
+      "topicId": "im-sites",
+      "mode": "strict_semantic",
+      "answer": "배둔부위, 측둔부위, 외측광근, 삼각근",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "dg-landmark",
+        "vg-asis",
+        "vg-landmark",
+        "vg-position",
+        "vl-landmark",
+        "vl-position"
+      ],
+      "case": "core_only",
+      "description": "부위 이름만 씀"
+    },
+    {
+      "topicId": "im-sites",
+      "mode": "strict_semantic",
+      "answer": "삼각근과 대퇴직근",
+      "expectedStatus": "incorrect",
+      "case": "other",
+      "description": "\"이 밖에\" 부위만 씀"
+    },
+    {
+      "topicId": "im-contra",
+      "mode": "strict_semantic",
+      "answer": "접촉 시 통증을 느끼거나 경결부위가 있는 근육, 피부의 찰과상, 신경이나 골 조직의 손상부위, 화농 괴사부위, 조직 괴사를 일으킬 수 있는 약물, 혈액응고 장애가 있는 대상자",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "im-contra",
+      "mode": "strict_semantic",
+      "answer": "압통이나 경결이 있는 근육, 찰과상, 신경·뼈 손상 부위, 화농이나 괴사된 부위, 조직괴사를 일으키는 약물, 혈액응고장애 대상자",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "im-contra",
+      "mode": "strict_semantic",
+      "answer": "찰과상, 화농 부위",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "tender-indurated",
+        "nerve-bone",
+        "necrotizing-drug",
+        "coagulation"
+      ],
+      "case": "missing_detail",
+      "description": "일부만 나열"
+    },
+    {
+      "topicId": "sc-sites",
+      "mode": "strict_semantic",
+      "answer": "- 피하주사 부위: 상지의 외측, 대퇴의 안쪽, 복부, 견갑골 부위, 둔부이다. 덩어리나 딱딱한 곳이 있는지 만져본다. 반복 사용된 주사 부위는 지방비대에 의해 딱딱해질 수 있다. 이러한 곳은 피한다. 매일 인슐린을 맞는 경우에는 주사 부위를 회전하면서 놓는다.\n- 확실한 주사 바늘의 길이는 엄지와 검지로 피부를 집었을 때 높이의 1/2 이 주사 바늘의 삽입 길이이다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "sc-sites",
+      "mode": "strict_semantic",
+      "answer": "팔 바깥쪽, 허벅지 안쪽, 복부, 어깨뼈 부위, 엉덩이에 놓는다. 매일 맞는 경우 부위를 교대하며, 피부를 엄지와 검지로 집었을 때 높이의 절반을 삽입 길이로 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "sc-sites",
+      "mode": "strict_semantic",
+      "answer": "상지 외측, 복부, 둔부",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "thigh",
+        "scapula",
+        "rotation",
+        "needle-length"
+      ],
+      "case": "missing_detail",
+      "description": "부위 일부만, 교대·삽입 길이 누락"
+    },
+    {
+      "topicId": "fasting-glucose",
+      "mode": "strict_semantic",
+      "answer": "70~110 mg/dL",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "fasting-glucose",
+      "mode": "strict_semantic",
+      "answer": "공복 혈당 정상은 70에서 110mg/dl",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "\"에서\" 범위 표기"
+    },
+    {
+      "topicId": "fasting-glucose",
+      "mode": "strict_semantic",
+      "answer": "70~100 mg/dL",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "fbs-range"
+      ],
+      "case": "numeric_error",
+      "description": "상한 오류"
+    },
+    {
+      "topicId": "fasting-glucose",
+      "mode": "strict_semantic",
+      "answer": "70~110",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "fbs-range"
+      ],
+      "case": "missing_detail",
+      "description": "단위 누락(실전 대비)"
+    },
+    {
+      "topicId": "fasting-glucose",
+      "mode": "concept",
+      "answer": "70~110",
+      "expectedStatus": "correct",
+      "case": "missing_detail",
+      "description": "단위 누락은 일반 학습 모드에서 피드백만"
+    },
+    {
+      "topicId": "fasting-glucose",
+      "mode": "strict_semantic",
+      "answer": "공복 혈당 100mg/dL",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "fbs-range"
+      ],
+      "case": "missing_detail",
+      "description": "범위 대신 값 하나"
+    },
+    {
+      "topicId": "id-sites",
+      "mode": "strict_semantic",
+      "answer": "전박의 내측, 흉곽 상부, 견갑골 아래쪽",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "id-sites",
+      "mode": "strict_semantic",
+      "answer": "팔 안쪽(전완 내측), 윗가슴, 견갑골 아래",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "id-sites",
+      "mode": "strict_semantic",
+      "answer": "전박 내측",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "upper-chest",
+        "below-scapula"
+      ],
+      "case": "missing_detail",
+      "description": "한 부위만"
+    },
+    {
+      "topicId": "id-sites",
+      "mode": "strict_semantic",
+      "answer": "삼각근, 둔부",
+      "expectedStatus": "incorrect",
+      "case": "other",
+      "description": "다른 주사 부위"
+    },
+    {
+      "topicId": "id-contra",
+      "mode": "strict_semantic",
+      "answer": "찰과상, 국소적 염증, 부종, 반흔, 소양감 있는 부위",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "id-contra",
+      "mode": "strict_semantic",
+      "answer": "찰과상, 염증 부위, 부종, 흉터, 가려운 부위",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "id-contra",
+      "mode": "strict_semantic",
+      "answer": "부종, 반흔",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "abrasion",
+        "inflammation",
+        "pruritus"
+      ],
+      "case": "missing_detail",
+      "description": "일부만 나열"
+    },
+    {
+      "topicId": "id-reading",
+      "mode": "strict_semantic",
+      "answer": "- 양성: 구진, 발적, 경결의 크기가 1cm 이상\n- 의양성: 양성과 음성의 중간, 경결의 크기가 약 0.5-0.9cm\n- 음성: 반응 없음, 경결의 크기가 0.5cm 미만",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "id-reading",
+      "mode": "strict_semantic",
+      "answer": "양성은 구진, 발적이 있고 경결이 1cm 이상이다. 의양성은 양성과 음성의 중간으로 경결 0.5~0.9cm이다. 음성은 반응이 없고 경결이 0.5cm 미만이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "문장으로 풀어 씀"
+    },
+    {
+      "topicId": "id-reading",
+      "mode": "strict_semantic",
+      "answer": "양성: 반응 없음, 경결 0.5cm 미만. 음성: 구진, 발적, 경결 1cm 이상. 의양성: 중간, 0.5~0.9cm.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "양성과 음성의 반응 설명을 바꿔 씀"
+    },
+    {
+      "topicId": "id-reading",
+      "mode": "strict_semantic",
+      "answer": "양성은 구진, 발적, 경결 2cm 이상. 의양성은 중간, 0.5~0.9cm. 음성은 반응 없음, 0.5cm 미만.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "pos-size"
+      ],
+      "case": "numeric_error",
+      "description": "양성 기준 크기 오류"
+    },
+    {
+      "topicId": "id-reading",
+      "mode": "strict_semantic",
+      "answer": "양성 1cm 이상, 의양성 0.5~0.9cm, 음성 0.5cm 미만",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "pos-desc",
+        "eq-desc",
+        "neg-desc"
+      ],
+      "case": "missing_detail",
+      "description": "크기만 쓰고 반응 설명 누락"
+    },
+    {
+      "topicId": "id-reading-time",
+      "mode": "strict_semantic",
+      "answer": "- 알러지 반응검사(skin test): 15-20분 후 판독\n- 결핵 반응검사: 48-72시간 후 판독",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "id-reading-time",
+      "mode": "strict_semantic",
+      "answer": "알레르기 피부반응검사는 15~20분 후, 결핵(투베르쿨린) 검사는 48~72시간 후에 판독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "id-reading-time",
+      "mode": "strict_semantic",
+      "answer": "알러지 반응검사는 48~72시간 후, 결핵 반응검사는 15~20분 후 판독",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "allergy-time",
+        "tb-time"
+      ],
+      "case": "wrong_method",
+      "description": "두 검사의 판독시간을 바꿔 씀"
+    },
+    {
+      "topicId": "id-reading-time",
+      "mode": "strict_semantic",
+      "answer": "알러지 반응검사 15~20분 후, 결핵 반응검사 48~72분 후",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "tb-time"
+      ],
+      "case": "numeric_error",
+      "description": "결핵 판독시간 단위 오류(시간→분)"
+    },
+    {
+      "topicId": "id-reading-time",
+      "mode": "strict_semantic",
+      "answer": "알러지 반응검사는 15~20분 후 판독",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "tb-time"
+      ],
+      "case": "missing_detail",
+      "description": "결핵 반응검사 누락"
+    },
+    {
+      "topicId": "eye",
+      "mode": "strict_semantic",
+      "answer": "- 위를 쳐다보도록 하는 이유: 위를 바라보고 있을 때 대상자는 눈을 덜 깜빡거리고, 특히 각막이 상안검에 의해 보호될 수 있다.\n- 투약 후 내안각 쪽을 누르는 이유: 약물이 코나 인두로 흘러들어가는 것을 예방한다. 체순환계로 흡수되는 것을 막는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "eye",
+      "mode": "strict_semantic",
+      "answer": "위를 보면 눈을 덜 깜빡이고 각막이 윗눈꺼풀로 보호된다. 내안각을 누르면 약이 코나 인두로 흘러가는 것을 막고 체순환으로 흡수되는 것을 막는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "이유 네 가지를 다른 표현으로"
+    },
+    {
+      "topicId": "eye",
+      "mode": "strict_semantic",
+      "answer": "위를 쳐다보게 하고 투약 후 내안각을 누른다.",
+      "expectedStatus": "incorrect",
+      "case": "core_only",
+      "description": "행동만 쓰고 이유는 하나도 없음"
+    },
+    {
+      "topicId": "eye",
+      "mode": "strict_semantic",
+      "answer": "눈을 덜 깜빡거리게 하기 위해서, 약물이 코로 흘러가는 것을 막기 위해서",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "cornea-protect",
+        "prevent-systemic"
+      ],
+      "case": "missing_detail",
+      "description": "이유 일부 누락"
+    },
+    {
+      "topicId": "nasal",
+      "mode": "strict_semantic",
+      "answer": "- 대상자에게 5~10분 동안 그 자세를 유지하도록 하는 것은 비공을 통해 너무 일찍 약물이 누출되는 것을 막기 위함이다.\n- 코약 투여 후 몇 분간은 대상자가 코를 풀지 않도록 주의시키는데 이것은 약물이 최대한 흡수되도록 하기 위함이다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "nasal",
+      "mode": "strict_semantic",
+      "answer": "5~10분 동안 그 자세를 유지하게 하는데, 약물이 비공으로 너무 일찍 누출되는 것을 막기 위해서이다. 몇 분간 코를 풀지 않게 하는데, 약물이 최대한 흡수되도록 하기 위해서이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "행동 뒤에 이유를 붙인 다른 표현"
+    },
+    {
+      "topicId": "nasal",
+      "mode": "strict_semantic",
+      "answer": "투여 후 바로 코를 풀게 하여 남은 약물을 제거한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "코를 풀지 않는다를 반대로 씀"
+    },
+    {
+      "topicId": "nasal",
+      "mode": "strict_semantic",
+      "answer": "30분 동안 자세를 유지하여 누출을 막고, 코를 풀지 않도록 하여 흡수를 돕는다.",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "hold-time"
+      ],
+      "case": "numeric_error",
+      "description": "자세 유지 시간 오류"
+    },
+    {
+      "topicId": "nasal",
+      "mode": "strict_semantic",
+      "answer": "코를 풀지 않도록 한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "keep-position",
+        "leak-reason",
+        "absorb-reason"
+      ],
+      "case": "missing_detail",
+      "description": "한 가지만, 이유 없음"
+    },
+    {
+      "topicId": "ear",
+      "mode": "strict_semantic",
+      "answer": "성인은 이개를 후상방으로 영아는 후하방으로 잡아당긴다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "ear",
+      "mode": "concept",
+      "answer": "성인은 이개를 후상방으로 영아는 후하방으로 잡아당긴다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "일반 학습 모드 원문"
+    },
+    {
+      "topicId": "ear",
+      "mode": "strict_semantic",
+      "answer": "성인은 귓바퀴를 뒤쪽 위로, 영아는 귓바퀴를 뒤쪽 아래로 당긴다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "방향을 풀어 씀"
+    },
+    {
+      "topicId": "ear",
+      "mode": "strict_semantic",
+      "answer": "성인은 이개를 후하방으로 영아는 후상방으로 잡아당긴다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "성인과 영아의 방향을 바꿔 씀(한 문장)"
+    },
+    {
+      "topicId": "ear",
+      "mode": "strict_semantic",
+      "answer": "성인: 후하방, 영아: 후상방",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "성인과 영아의 방향을 바꿔 씀(쉼표로 나눔)"
+    },
+    {
+      "topicId": "ear",
+      "mode": "strict_semantic",
+      "answer": "성인은 이개를 후상방으로 잡아당긴다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "infant-dir"
+      ],
+      "case": "missing_detail",
+      "description": "영아 방향 누락"
+    },
+    {
+      "topicId": "ear",
+      "mode": "concept",
+      "answer": "성인은 이개를 후상방으로 잡아당긴다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "영아 방향 누락(일반 학습 모드도 부분 정답)"
+    },
+    {
+      "topicId": "nebulizer",
+      "mode": "strict_semantic",
+      "answer": "- 대상자에 게 과정을 설명하고 폐의 팽창을 증가시키기 위해 천천히 깊게 호흡하도록 격려함.\n- 폐 확장을 돕고 분비물의 배출을 촉진하기 위해 대상자를 앉히거나 반좌위를 취함.\n- 대상자에게 심호흡과 기침을 하도록 격려하고 필요하면 분비물 배출을 도모하기 위해 흡인기를 사용할 수 있[사진 우측 잘림]\n- 체위배액이나 타진법등을 동시에 사용할 수 있음을 교육함.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(잘린 부분 포함)"
+    },
+    {
+      "topicId": "nebulizer",
+      "mode": "strict_semantic",
+      "answer": "과정을 설명하고 폐 팽창을 위해 천천히 깊게 숨쉬게 한다. 폐 확장과 분비물 배출을 위해 반좌위나 앉은 자세를 취하게 한다. 심호흡과 기침을 격려한다. 체위배액과 타진법을 함께 할 수 있음을 교육한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "nebulizer",
+      "mode": "strict_semantic",
+      "answer": "천천히 깊게 호흡하게 하고 기침을 하게 한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "explain",
+        "lung-expansion-reason",
+        "position",
+        "lung-ext-reason",
+        "secretion-reason",
+        "pd-percussion"
+      ],
+      "case": "missing_detail",
+      "description": "일부 요점만"
+    },
+    {
+      "topicId": "nebulizer",
+      "mode": "strict_semantic",
+      "answer": "분무기를 깨끗이 세척한다.",
+      "expectedStatus": "incorrect",
+      "case": "other",
+      "description": "관련 없는 내용"
+    },
+    {
+      "topicId": "vaginal",
+      "mode": "strict_semantic",
+      "answer": "좌약 삽입 후 5~10분 동안 앙와위로 누워 있도록 대상자에게 설명한다. 둔부 밑에 베개를 대주어 둔부를 상승시킨다. 이는 용해된 약물이 후원개(posterior fornix) 속으로 흘러 들어가려면 계속 누운 자세를 취해야 하기 때문이다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "vaginal",
+      "mode": "strict_semantic",
+      "answer": "삽입 후 5~10분간 똑바로 누워 있게 하고 엉덩이 밑에 베개를 받쳐 둔부를 올린다. 녹은 약이 후원개로 흘러 들어가게 하기 위해서이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "vaginal",
+      "mode": "strict_semantic",
+      "answer": "좌약 삽입 후 5~10분 동안 앙와위로 누워 있게 한다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "elevate-buttock",
+        "fornix-reason"
+      ],
+      "case": "core_only",
+      "description": "자세만 쓰고 베개·이유 누락"
+    },
+    {
+      "topicId": "vaginal",
+      "mode": "strict_semantic",
+      "answer": "30분 동안 앙와위로 누워 있게 하고 베개로 둔부를 올린다. 약이 후원개로 흘러가도록 하기 위함이다.",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "lie-time"
+      ],
+      "case": "numeric_error",
+      "description": "누워 있는 시간 오류(비핵심 수치)"
+    },
+    {
+      "topicId": "vaginal",
+      "mode": "strict_semantic",
+      "answer": "삽입 후 바로 걸어 다니게 한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "누운 자세 없음"
+    },
+    {
+      "topicId": "rectal",
+      "mode": "strict_semantic",
+      "answer": "우측 다리를 굴곡 시키고 좌측위를 취하도록 하는데 이는 S상 결장이 직장보다 낮아지므로 좌약이 잘 들어가기 때문이다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "rectal",
+      "mode": "near_verbatim",
+      "answer": "우측 다리를 굴곡 시키고 좌측위를 취하도록 하는데 이는 S상 결장이 직장보다 낮아지므로 좌약이 잘 들어가기 때문이다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기 모드 원문"
+    },
+    {
+      "topicId": "rectal",
+      "mode": "strict_semantic",
+      "answer": "왼쪽으로 눕게 하고 오른쪽 다리를 구부리게 한다. S상 결장이 직장보다 아래에 놓여 좌약이 잘 들어가기 때문이다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "rectal",
+      "mode": "strict_semantic",
+      "answer": "좌측위를 취하고 우측 다리를 굴곡시킨다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "sigmoid-reason"
+      ],
+      "case": "core_only",
+      "description": "체위만 쓰고 이유 누락"
+    },
+    {
+      "topicId": "rectal",
+      "mode": "strict_semantic",
+      "answer": "우측위를 취하고 왼쪽 다리를 구부린다. S상 결장이 직장보다 낮아지기 때문이다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "좌우를 바꿔 씀"
+    },
+    {
+      "topicId": "powder",
+      "mode": "strict_semantic",
+      "answer": "- 살짝 두드리듯이 바른다.\n- 분말의 단점은 건조한 피부에는 잘 도포되지 않으며, 수분이 많은 곳에서는 뭉쳐져서 덩어리가 되므로 수분을 완전히 건조 시킨 후 바른다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "powder",
+      "mode": "strict_semantic",
+      "answer": "톡톡 두드리듯이 바른다. 분말은 건조한 피부에는 잘 붙지 않고 물기가 많으면 뭉쳐 덩어리지므로 물기를 완전히 말린 후 바른다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "powder",
+      "mode": "strict_semantic",
+      "answer": "살짝 두드리듯이 바른다.",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "dry-first",
+        "dry-skin-reason",
+        "clump-reason"
+      ],
+      "case": "missing_detail",
+      "description": "건조 후 도포와 이유 누락"
+    },
+    {
+      "topicId": "powder",
+      "mode": "strict_semantic",
+      "answer": "분말을 물에 개어서 문질러 바른다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "원문과 다른 방법"
+    },
+    {
+      "topicId": "iv-sites",
+      "mode": "strict_semantic",
+      "answer": "- 성인\n· 검사물 채취 시: 척측피정맥과 중척골정맥을 이용한다.\n· 수액을 계속 주입하는 경우: 손등이나 전박이 정맥을 선택하는데 중수정맥, 척측피정맥 및 요측피정맥을 흔히 사용한다.\n- 영아\n· 검사물 채취 시: 외경정맥이나 대퇴정맥에서 채취한다.\n· 장시간 수액을 주입하는 경우: 측두골의 두피정맥이나 손, 발의 정맥을 선택한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "iv-sites",
+      "mode": "strict_semantic",
+      "answer": "성인 검사물 채취: 척측피정맥과 중척골정맥.\n성인 수액 주입: 손등이나 전박의 중수정맥, 척측피정맥, 요측피정맥.\n영아 검사물 채취: 외경정맥이나 대퇴정맥.\n영아 장시간 수액: 측두골 두피정맥이나 손·발의 정맥.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "줄마다 대상·목적을 붙이고 마침표로 끝냄"
+    },
+    {
+      "topicId": "iv-sites",
+      "mode": "strict_semantic",
+      "answer": "성인 검사물 채취: 외경정맥이나 대퇴정맥\n영아 검사물 채취: 척측피정맥과 중척골정맥\n성인 수액: 중수정맥, 요측피정맥\n영아 수액: 두피정맥",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "성인과 영아의 검사물 채취 정맥을 바꿔 씀"
+    },
+    {
+      "topicId": "iv-sites",
+      "mode": "strict_semantic",
+      "answer": "성인 수액 주입: 외경정맥\n성인 검사물 채취: 중수정맥",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "검사물 채취와 수액 주입 정맥을 바꿔 씀"
+    },
+    {
+      "topicId": "iv-sites",
+      "mode": "strict_semantic",
+      "answer": "성인은 척측피정맥, 영아는 두피정맥",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "median-ulnar",
+        "hand-forearm",
+        "metacarpal",
+        "cephalic",
+        "ext-jugular",
+        "femoral",
+        "hand-foot"
+      ],
+      "case": "missing_detail",
+      "description": "일부만"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "- 전체 주입량을 주입되는 시간으로 나누어 1cc당 방울 수 (20gtt/cc)를 곱한다.\n분당 방울수 = (전체주입량 × 방울수/cc) / 전체 주입되는 시간(분)\n예를 들어, 800cc를 8시간 동안 주입할 때 분당 방울 수(20gtt일 때):\n800cc×20방울/cc ÷ 480 = 약 33.3방울/분",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(약 33.3방울/분)"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "분당 방울 수 = 전체 주입량 × 방울계수 ÷ 주입 시간(분) = 800 × 20 ÷ 480 = 33gtt/min",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "정수 방울로 반올림"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "전체 주입량 × 방울계수 ÷ 주입 시간(분) = 1000 × 15 ÷ 600 = 25gtt/min",
+      "expectedStatus": "correct",
+      "calculation": {
+        "volumeMl": 1000,
+        "durationMinutes": 600,
+        "dropFactor": 15
+      },
+      "case": "other",
+      "description": "다른 문제 조건(1000mL, 10시간, 15gtt/mL)"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "전체 주입량 × 방울계수 ÷ 주입 시간(분) = 800 × 20 ÷ 480 = 33.3gtt/min",
+      "expectedStatus": "incorrect",
+      "calculation": {
+        "volumeMl": 1000,
+        "durationMinutes": 600,
+        "dropFactor": 15
+      },
+      "expectedNumericErrors": [
+        "final-result"
+      ],
+      "case": "numeric_error",
+      "description": "문제 조건(1000mL, 10시간, 15gtt/mL)을 무시하고 예시 값으로 계산"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "전체 주입량 × 방울계수 ÷ 시간(분) = 800ml × 15gtt/ml ÷ 480 = 25gtt/min",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "drop-factor",
+        "final-result"
+      ],
+      "case": "wrong_method",
+      "description": "방울계수를 15로 잘못 씀(문제는 20gtt/cc)"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "800ml ÷ 8시간 = 시간당 100ml",
+      "expectedStatus": "incorrect",
+      "expectedNumericErrors": [
+        "final-result"
+      ],
+      "case": "wrong_method",
+      "description": "분당 방울 수 대신 시간당 주입량(mL/hr)으로 답함"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "전체 주입량 × 방울계수 ÷ 주입 시간(분) = 800×20÷480 = 33.3",
+      "expectedStatus": "partial",
+      "expectedNumericErrors": [
+        "final-result"
+      ],
+      "case": "missing_detail",
+      "description": "최종값 단위 누락"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "strict_semantic",
+      "answer": "800 × 20 ÷ 480 = 33.3gtt/min",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "total-volume",
+        "drop-factor",
+        "time-minutes"
+      ],
+      "case": "core_only",
+      "description": "공식 없이 숫자만"
+    },
+    {
+      "topicId": "iv-rate",
+      "mode": "concept",
+      "answer": "800 × 20 ÷ 480 = 33.3gtt/min",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드는 최종값만 맞으면 정답"
+    },
+    {
+      "topicId": "iv-complications",
+      "mode": "strict_semantic",
+      "answer": "국소감염, 침윤, 정맥염, 순환과잉, 색전증",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "iv-complications",
+      "mode": "strict_semantic",
+      "answer": "감염, 침윤(infiltration), 정맥염, 순환 과부하, 공기 색전",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "iv-complications",
+      "mode": "strict_semantic",
+      "answer": "정맥염, 침윤",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "local-infection",
+        "circulatory-overload",
+        "embolism"
+      ],
+      "case": "missing_detail",
+      "description": "일부만"
+    },
+    {
+      "topicId": "iv-complications",
+      "mode": "strict_semantic",
+      "answer": "정맥염, 정맥염, 정맥염",
+      "expectedStatus": "partial",
+      "case": "other",
+      "description": "같은 항목 반복은 한 번만 센다"
+    },
+    {
+      "topicId": "stopcock",
+      "mode": "strict_semantic",
+      "answer": "정맥을 통해 2가지 이상의 약물투여를 지속적 또는 간헐적으로 하기 위함이다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "topicId": "stopcock",
+      "mode": "strict_semantic",
+      "answer": "정맥으로 두 가지 이상의 약물을 지속적 또는 간헐적으로 투여하기 위해 사용한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻의 다른 표현"
+    },
+    {
+      "topicId": "stopcock",
+      "mode": "strict_semantic",
+      "answer": "여러 약물을 투여하기 위해",
+      "expectedStatus": "partial",
+      "expectedMissingConcepts": [
+        "continuous-intermittent",
+        "iv-route"
+      ],
+      "case": "core_only",
+      "description": "핵심만, 지속/간헐·정맥 누락"
+    },
+    {
+      "topicId": "stopcock",
+      "mode": "strict_semantic",
+      "answer": "수액 속도를 조절하기 위해",
+      "expectedStatus": "incorrect",
+      "case": "other",
+      "description": "다른 목적"
+    },
+    {
+      "topicId": "transfusion-hemolytic",
+      "mode": "strict_semantic",
+      "answer": "오한, 열, 두통, 요통",
+      "expectedStatus": "ungraded",
+      "case": "other",
+      "description": "임상 안전 검토 보류 주제는 채점하지 않음"
+    },
+    {
+      "topicId": "transfusion-hemolytic",
+      "mode": "strict_semantic",
+      "answer": "임상증상: 오한, 열, 두통, 요통, 핍뇨, 황달, 호흡곤란, 청색증, 흉통, 빈맥, 저혈압\n간호중재:\n1. 급속히 나타나므로 수혈 후 첫 15분 동안 대상자를 자세히 관찰한다.\n2. 반응이 나타나면 즉시 수혈을 중단한다.\n3. 대상자의 증상과 활력징후를 의사에게 알린다.\n4. 공혈자의 혈액을 검사실로 보내 수혈자의 혈액을 다시 검사한다.\n5. 포도당 용액이나 식염수로 정맥 주입을 유지한다.\n6. 15분마다 활력징후를 측정한다.\n7. 수분섭취량 및 배설량을 측정하여 신기능을 확인한다.\n8. 첫 소변 검사물을 채취해 검사한다.\n9. 의사의 처방에 따라 처치를 수행한다.",
+      "expectedStatus": "ungraded",
+      "case": "verbatim",
+      "description": "원문도 채점하지 않음"
+    },
+    {
+      "topicId": "transfusion-febrile",
+      "mode": "strict_semantic",
+      "answer": "열, 떨림, 오한",
+      "expectedStatus": "ungraded",
+      "case": "other",
+      "description": "임상 안전 검토 보류 주제는 채점하지 않음"
+    },
+    {
+      "topicId": "transfusion-allergic",
+      "mode": "strict_semantic",
+      "answer": "두드러기, 전신 가려움증",
+      "expectedStatus": "ungraded",
+      "case": "other",
+      "description": "임상 안전 검토 보류 주제는 채점하지 않음"
+    }
+  ]
+}

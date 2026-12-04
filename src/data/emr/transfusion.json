@@ -1,0 +1,85 @@
+{
+  "skillId": "transfusion",
+  "checklistItemId": "transfusion:27",
+  "fields": [
+    "혈액제제의 종류",
+    "혈액형",
+    "irradiation 유무",
+    "수혈 양",
+    "주입 시작시간",
+    "주입속도",
+    "수혈 전·중·후 활력징후",
+    "수혈 부작용 발생 유무"
+  ],
+  "inputMode": "single_free_text",
+  "hideFieldHints": true,
+  "fieldRules": [
+    {
+      "label": "혈액제제의 종류",
+      "aliases": [
+        "혈액제제 종류",
+        "혈액 성분"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "혈액형",
+      "aliases": [],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "irradiation 유무",
+      "aliases": [
+        "방사선 조사 여부",
+        "방사선 조사 유무"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "수혈 양",
+      "aliases": [
+        "수혈량"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "주입 시작시간",
+      "aliases": [
+        "수혈 시작시간",
+        "주입 시작 시각"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "주입속도",
+      "aliases": [
+        "주입 속도",
+        "수액 속도"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "수혈 전·중·후 활력징후",
+      "aliases": [
+        "수혈 전 중 후 활력징후"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "수혈 부작용 발생 유무",
+      "aliases": [
+        "수혈 부작용 여부",
+        "수혈 이상반응 유무"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    }
+  ]
+}

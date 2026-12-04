@@ -1,0 +1,2620 @@
+{
+  "skillId": "transfusion",
+  "version": "2.0.0-draft",
+  "authoredFrom": "checklist_original_text",
+  "rules": [
+    {
+      "itemId": "transfusion:1",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "order-check",
+          "label": "수혈 처방 확인",
+          "acceptedExpressions": [
+            "{tf.order}*{act.check}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수혈 처방을 확인한 후"
+        },
+        {
+          "id": "consent-check",
+          "label": "수혈동의서 확인",
+          "acceptedExpressions": [
+            "{tf.consent}*{act.check}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수혈동의서를 확인한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [
+        {
+          "id": "order-then-consent",
+          "label": "처방 확인 후 동의서 확인(순서)",
+          "kind": "ordered",
+          "subjectExpressions": [
+            "{tf.order}"
+          ],
+          "objectExpressions": [
+            "{tf.consent}"
+          ],
+          "critical": false,
+          "sourceExcerpt": "수혈 처방을 확인한 후 수혈동의서를 확인한다"
+        }
+      ]
+    },
+    {
+      "itemId": "transfusion:2",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "vs-check",
+          "label": "활력징후 체크",
+          "acceptedExpressions": [
+            "{tf.vs}*{act.check}",
+            "{tf.vs}*{act.measure}",
+            "체온*맥박*호흡*혈압*{act.check}",
+            "체온*맥박*호흡*혈압*{act.measure}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "활력징후(체온, 맥박, 호흡, 혈압)를 체크한다"
+        },
+        {
+          "id": "before-release",
+          "label": "시점: 혈액 불출 전",
+          "acceptedExpressions": [
+            "{tf.blood-release}*전"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액 불출 전"
+        },
+        {
+          "id": "temp",
+          "label": "체온",
+          "acceptedExpressions": [
+            "체온"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "체온"
+        },
+        {
+          "id": "pulse",
+          "label": "맥박",
+          "acceptedExpressions": [
+            "맥박"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "맥박"
+        },
+        {
+          "id": "resp",
+          "label": "호흡",
+          "acceptedExpressions": [
+            "호흡"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "호흡"
+        },
+        {
+          "id": "bp",
+          "label": "혈압",
+          "acceptedExpressions": [
+            "혈압"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈압"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "괄호 안 체온·맥박·호흡·혈압은 \"등\" 없이 나열된 원문이라 각각 필수 세부사항으로 두었다(빠지면 실전 대비 부분 정답). 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "transfusion:2-1",
+      "itemCondition": "transfusion_request_form_by_policy",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "attach-barcode",
+          "label": "수혈바코드 부착",
+          "acceptedExpressions": [
+            "{tf.barcode}*{tf.attach}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수혈바코드를 부착한다"
+        },
+        {
+          "id": "request-form",
+          "label": "혈액수령요청서에",
+          "acceptedExpressions": [
+            "{tf.request-form}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액수령요청서에"
+        },
+        {
+          "id": "policy-clause",
+          "label": "조건: 기관 지침에 따라 필요시",
+          "acceptedExpressions": [
+            "기관*지침",
+            "필요시",
+            "필요한*경우",
+            "필요할*때"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "(기관 지침에 따라 필요시)",
+          "recallOnly": true
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "transfusion_request_form_by_policy",
+          "whenUnknown": "required",
+          "sourceExcerpt": "(기관 지침에 따라 필요시)"
+        }
+      ],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "항목 조건 transfusion_request_form_by_policy: 상황에서 거짓이면 항목 전체가 해당 없음, 상황이 없으면(원문 암기) 채점한다.",
+        "조건 문구 \"(기관 지침에 따라 필요시)\"는 원문 암기 시험에서만 필수(recallOnly). 상황이 주어지면 부착 행동만 본다."
+      ]
+    },
+    {
+      "itemId": "transfusion:3",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "two-person",
+          "label": "의료인 2인이 직접 확인",
+          "acceptedExpressions": [
+            "{tf.two-person}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "의료인 2인이 직접"
+        },
+        {
+          "id": "check",
+          "label": "혈액 정보를 확인",
+          "acceptedExpressions": [
+            "{act.check}",
+            "{act.compare}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "확인하고"
+        },
+        {
+          "id": "redcross-sticker",
+          "label": "적십자 혈액원 스티커",
+          "acceptedExpressions": [
+            "적십자",
+            "혈액원"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "적십자 혈액원 스티커"
+        },
+        {
+          "id": "hospital-sticker",
+          "label": "병원의 혈액부착 스티커",
+          "acceptedExpressions": [
+            "병원*스티커",
+            "혈액부착*스티커",
+            "부착*스티커",
+            "병원*라벨",
+            "혈액부착"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "병원의 혈액부착 스티커"
+        },
+        {
+          "id": "name",
+          "label": "대상자 이름",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자 이름"
+        },
+        {
+          "id": "sex",
+          "label": "성별",
+          "acceptedExpressions": [
+            "성별",
+            "남녀"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "성별"
+        },
+        {
+          "id": "age",
+          "label": "나이",
+          "acceptedExpressions": [
+            "나이",
+            "연령"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "나이"
+        },
+        {
+          "id": "reg-no",
+          "label": "등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "등록번호"
+        },
+        {
+          "id": "product",
+          "label": "혈액제제",
+          "acceptedExpressions": [
+            "혈액제제",
+            "혈액제재",
+            "수혈제제",
+            "제제*종류",
+            "혈액*종류",
+            "혈액*성분",
+            "제제명"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액제제"
+        },
+        {
+          "id": "unit-no",
+          "label": "혈액고유번호",
+          "acceptedExpressions": [
+            "혈액고유번호",
+            "고유번호",
+            "혈액번호",
+            "혈액백*번호",
+            "일련번호"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액고유번호"
+        },
+        {
+          "id": "blood-type",
+          "label": "혈액형",
+          "acceptedExpressions": [
+            "{tf.blood-type}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액형"
+        },
+        {
+          "id": "release-time",
+          "label": "불출시간",
+          "acceptedExpressions": [
+            "불출*시간",
+            "불출*시각",
+            "출고*시간"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "불출시간"
+        },
+        {
+          "id": "irradiation",
+          "label": "irradiation 유무",
+          "acceptedExpressions": [
+            "irradiation",
+            "방사선",
+            "조사*유무",
+            "이라디에이션"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "irradiation유무"
+        },
+        {
+          "id": "crossmatch",
+          "label": "교차검사 결과",
+          "acceptedExpressions": [
+            "교차*검사",
+            "교차*시험",
+            "교차*반응",
+            "교차적합",
+            "crossmatch",
+            "cross*match"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "교차검사 결과"
+        },
+        {
+          "id": "expiry",
+          "label": "유통기한",
+          "acceptedExpressions": [
+            "유통기한",
+            "유효기간",
+            "유효기한",
+            "사용기한",
+            "만료",
+            "유효*일"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "유통기한"
+        },
+        {
+          "id": "blood-condition",
+          "label": "혈액의 상태",
+          "acceptedExpressions": [
+            "혈액*상태",
+            "상태*이상",
+            "공기방울",
+            "혼탁",
+            "색깔*이상",
+            "색*이상",
+            "색깔"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)"
+        },
+        {
+          "id": "sign",
+          "label": "확인란에 서명",
+          "acceptedExpressions": [
+            "서명",
+            "사인",
+            "sign"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "확인란에 서명한다"
+        },
+        {
+          "id": "sign-place",
+          "label": "Chart 또는 EMR의 확인란",
+          "acceptedExpressions": [
+            "chart",
+            "차트",
+            "emr",
+            "전자의무기록",
+            "확인란"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "Chart 또는 EMR의 확인란"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "direct",
+          "label": "직접",
+          "acceptedExpressions": [
+            "직접"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "직접"
+        },
+        {
+          "id": "from-bank",
+          "label": "혈액은행에서 수령해 온 혈액",
+          "acceptedExpressions": [
+            "혈액은행",
+            "수령"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "혈액은행에서 수령해 온 혈액"
+        },
+        {
+          "id": "bubbles",
+          "label": "공기방울",
+          "acceptedExpressions": [
+            "공기방울",
+            "기포"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "공기방울"
+        },
+        {
+          "id": "turbidity",
+          "label": "혼탁도",
+          "acceptedExpressions": [
+            "혼탁"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "혼탁도"
+        },
+        {
+          "id": "color",
+          "label": "색깔 이상",
+          "acceptedExpressions": [
+            "색깔",
+            "색*이상",
+            "변색"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "색깔 이상"
+        }
+      ],
+      "numericRules": [
+        {
+          "id": "within-30min",
+          "label": "불출 후 30분 이내 수혈",
+          "kind": "maximum",
+          "value": 30,
+          "unit": "분",
+          "contextExpressions": [
+            "이내",
+            "수혈",
+            "{tf.blood-release}"
+          ],
+          "bindingRequired": true,
+          "critical": false,
+          "sourceExcerpt": "혈액 불출 후 30분 이내 수혈"
+        }
+      ],
+      "contradictions": [
+        {
+          "id": "single-person",
+          "label": "의료인 1인이 단독으로 확인",
+          "expressions": [
+            "혼자",
+            "1인",
+            "한명이",
+            "단독"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "의료인 2인이 직접"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "대조 항목(이름·성별·나이·등록번호·혈액제제·혈액고유번호·혈액형·불출시간·irradiation·교차검사 결과·유통기한·혈액 상태)을 각각 필수 세부사항으로 두었다. 하나라도 빠지면 실전 대비 부분 정답.",
+        "\"의료인 2인\"은 핵심으로 두었다. \"혈액을 확인한다\"만 쓰면 2인 확인이 빠져 오답.",
+        "\"혈액의 상태\"의 괄호 속 공기방울·혼탁도·색깔 이상은 \"등\"으로 든 예시라 선택 개념.",
+        "\"불출 후 30분 이내\"는 maximum 30분으로 두었으나 엔진은 maximum도 값 30분 일치로만 인정한다(20분 이내 등 더 짧은 값은 값 오류로 처리됨)."
+      ]
+    },
+    {
+      "itemId": "transfusion:4",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.wash-act}",
+            "{hh.hygiene-act}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손을 씻는다"
+        },
+        {
+          "id": "wash-method",
+          "label": "씻는 방법(물·비누 손씻기)",
+          "acceptedExpressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        },
+        {
+          "id": "soap-water",
+          "label": "물과 비누",
+          "acceptedExpressions": [
+            "{hh.soap-water}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "rub-instead",
+          "label": "물·비누 손씻기 대신 손소독제 사용",
+          "expressions": [
+            "{hh.rub-agent}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:5",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "prepare",
+          "label": "물품 준비",
+          "acceptedExpressions": [
+            "{act.prepare}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "준비한다"
+        },
+        {
+          "id": "blood",
+          "label": "혈액",
+          "acceptedExpressions": [
+            "혈액"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액과"
+        },
+        {
+          "id": "set",
+          "label": "수혈세트",
+          "acceptedExpressions": [
+            "{tf.set}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈세트"
+        },
+        {
+          "id": "swab",
+          "label": "알코올솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올솜"
+        },
+        {
+          "id": "tray",
+          "label": "트레이",
+          "acceptedExpressions": [
+            "트레이",
+            "tray",
+            "쟁반"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "트레이"
+        },
+        {
+          "id": "basin",
+          "label": "곡반",
+          "acceptedExpressions": [
+            "곡반",
+            "곡형*그릇",
+            "kidney*basin"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "곡반"
+        },
+        {
+          "id": "gloves",
+          "label": "일회용 장갑",
+          "acceptedExpressions": [
+            "장갑",
+            "글러브",
+            "glove"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "일회용 장갑"
+        },
+        {
+          "id": "stethoscope",
+          "label": "청진기",
+          "acceptedExpressions": [
+            "청진기",
+            "stethoscope"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "청진기"
+        },
+        {
+          "id": "thermometer",
+          "label": "체온계",
+          "acceptedExpressions": [
+            "체온계",
+            "thermometer"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "체온계"
+        },
+        {
+          "id": "bp-cuff",
+          "label": "혈압기",
+          "acceptedExpressions": [
+            "혈압기",
+            "혈압계",
+            "혈압*측정기",
+            "bp*cuff"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈압기"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "물품 목록에 \"등\"이 없어 원문 암기 대상으로 보고 각 물품을 필수 세부사항으로 두었다."
+      ]
+    },
+    {
+      "itemId": "transfusion:6",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "introduce",
+          "label": "간호사 자신을 소개",
+          "acceptedExpressions": [
+            "{act.introduce}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "간호사 자신을 소개한다"
+        },
+        {
+          "id": "two-person",
+          "label": "담당 간호사와 담당의사(의료인 2인)가 함께",
+          "acceptedExpressions": [
+            "{tf.two-person}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "담당 간호사와 담당의사(의료인 2인)가 함께"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "together",
+          "label": "함께",
+          "acceptedExpressions": [
+            "함께",
+            "같이"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "함께"
+        },
+        {
+          "id": "go-to-patient",
+          "label": "대상자에게 가서",
+          "acceptedExpressions": [
+            "{pt.patient}*가서",
+            "{pt.patient}*방문",
+            "병실*가"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "대상자에게 가서"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:7",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손 소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손 소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:8",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "confirm",
+          "label": "대상자 확인",
+          "acceptedExpressions": [
+            "{pid.confirm}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "대상자를 확인한다"
+        },
+        {
+          "id": "name",
+          "label": "이름",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자의 이름",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "reg-no",
+          "label": "등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "등록번호",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "blood-type",
+          "label": "혈액형",
+          "acceptedExpressions": [
+            "{tf.blood-type}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액형 등을",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "open-question",
+          "label": "개방형 질문",
+          "acceptedExpressions": [
+            "{pid.open-question}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "개방형으로 질문하여",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "wristband",
+          "label": "환자확인팔찌",
+          "acceptedExpressions": [
+            "{pid.wristband}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "환자확인팔찌"
+        },
+        {
+          "id": "blood-bag",
+          "label": "혈액백",
+          "acceptedExpressions": [
+            "{tf.blood-bag}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액백"
+        },
+        {
+          "id": "compare",
+          "label": "팔찌와 혈액백 대조",
+          "acceptedExpressions": [
+            "{act.compare}",
+            "통해*확인"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대조하여"
+        },
+        {
+          "id": "two-person",
+          "label": "의료인 2인이 직접 실시",
+          "acceptedExpressions": [
+            "{tf.two-person}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "(의료인 2인이 직접 실시)"
+        },
+        {
+          "id": "unconscious-clause",
+          "label": "무의식 대상자 확인 방법",
+          "acceptedExpressions": [
+            "{pid.unconscious}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "단, 무의식 대상자의 경우",
+          "recallOnly": true
+        },
+        {
+          "id": "mismatch-recheck",
+          "label": "불일치 시 혈액은행에 혈액형검사 재확인",
+          "acceptedExpressions": [
+            "혈액형*검사*{act.check}",
+            "혈액은행*{act.check}",
+            "혈액은행*재확인",
+            "혈액은행*문의"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "일치하지 않으면 EMR 확인 후 혈액은행에 혈액형검사를 재확인한다",
+          "recallOnly": true
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "mismatch-emr",
+          "label": "불일치 시 EMR 확인",
+          "acceptedExpressions": [
+            "emr*{act.check}",
+            "전자의무기록*{act.check}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "EMR 확인 후"
+        },
+        {
+          "id": "direct",
+          "label": "직접",
+          "acceptedExpressions": [
+            "직접"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "직접 실시"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "open-question-unconscious",
+          "label": "무의식 대상자에게 개방형 질문",
+          "expressions": [
+            "{pid.open-question}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "무의식 대상자의 경우 환자확인팔찌와 혈액백을 통해 대상자를 확인한다",
+          "appliesWhen": "patient_unconscious"
+        },
+        {
+          "id": "single-person",
+          "label": "의료인 1인이 단독으로 실시",
+          "expressions": [
+            "혼자",
+            "1인",
+            "한명이",
+            "단독"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "(의료인 2인이 직접 실시)"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "patient_unconscious",
+          "whenUnknown": "required",
+          "sourceExcerpt": "단, 무의식 대상자의 경우 환자확인팔찌와 혈액백을 통해 대상자를 확인한다"
+        }
+      ],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "대상자 확인 공통 구조(sample-rules pidRule)를 따르고 카드 이름은 혈액백, 질문 항목에 혈액형을 더했다.",
+        "\"(의료인 2인이 직접 실시)\"는 원문대로 한 항목 안의 필수 세부사항(비핵심)으로 두었다. 2인 확인을 핵심으로 볼지 교수 확인 필요(REVIEW_ISSUES transfusion:8).",
+        "\"※ 일치하지 않으면 … 재확인한다\"는 불일치 상황의 절차라 원문 암기 시험에서만 필수(recallOnly). 불일치 상황을 나타내는 조건 키는 아직 없다."
+      ]
+    },
+    {
+      "itemId": "transfusion:9",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "explain",
+          "label": "대상자에게 설명",
+          "acceptedExpressions": [
+            "{act.explain}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "설명한다"
+        },
+        {
+          "id": "necessity",
+          "label": "수혈 필요성 설명",
+          "acceptedExpressions": [
+            "필요성",
+            "필요한*이유",
+            "왜*필요"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈 필요성을 설명한 후"
+        },
+        {
+          "id": "transfusion-history",
+          "label": "그동안 수혈경험 유무 확인",
+          "acceptedExpressions": [
+            "수혈*경험",
+            "수혈*이력",
+            "수혈*받은*적",
+            "수혈*받아*본",
+            "수혈력"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "그동안 수혈경험"
+        },
+        {
+          "id": "reaction-history",
+          "label": "부작용 경험 유무 확인",
+          "acceptedExpressions": [
+            "{tf.adverse}*경험",
+            "{tf.adverse}*이력",
+            "{tf.adverse}*있었는지",
+            "{tf.adverse}*겪"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "부작용 경험 유무를 확인하며"
+        },
+        {
+          "id": "purpose",
+          "label": "수혈의 목적",
+          "acceptedExpressions": [
+            "목적"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈의 목적"
+        },
+        {
+          "id": "effect",
+          "label": "효과",
+          "acceptedExpressions": [
+            "효과"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "효과"
+        },
+        {
+          "id": "method",
+          "label": "방법",
+          "acceptedExpressions": [
+            "방법"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "방법"
+        },
+        {
+          "id": "adverse",
+          "label": "부작용(설명 내용)",
+          "acceptedExpressions": [
+            "{tf.adverse}*{act.explain}",
+            "{tf.adverse}에*대해",
+            "{tf.adverse}*대하여",
+            "방법*{tf.adverse}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "부작용에 대해 설명한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:10",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "vs-check",
+          "label": "활력징후 체크",
+          "acceptedExpressions": [
+            "{tf.vs}*{act.check}",
+            "{tf.vs}*{act.measure}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "활력징후를 체크하고"
+        },
+        {
+          "id": "before-transfusion",
+          "label": "시점: 수혈 전",
+          "acceptedExpressions": [
+            "수혈*전",
+            "수혈하기*전",
+            "수혈*시작*전",
+            "수혈*직전"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈 전"
+        },
+        {
+          "id": "patient-status",
+          "label": "대상자 상태 확인",
+          "acceptedExpressions": [
+            "상태*{act.check}",
+            "상태*{act.assess}",
+            "상태*사정"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자 상태를 확인한다"
+        },
+        {
+          "id": "iv-fluid",
+          "label": "주입중인 수액 확인",
+          "acceptedExpressions": [
+            "수액*{act.check}",
+            "수액*{act.assess}",
+            "주입*중인*수액"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주입중인 수액을 확인한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "timing-release",
+          "label": "시점 혼동: 수혈 전 대신 혈액 불출 전",
+          "expressions": [
+            "{tf.blood-release}*전"
+          ],
+          "severity": "minor",
+          "sourceExcerpt": "수혈 전 대상자 상태를 확인한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "transfusion:2(혈액 불출 전 활력징후)와 시점이 다르다. 이 행에 \"불출 전\"을 쓰면 가벼운 반대(부분 정답)로 둔다."
+      ]
+    },
+    {
+      "itemId": "transfusion:11",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "skin-check",
+          "label": "피부상태 확인",
+          "acceptedExpressions": [
+            "피부*상태",
+            "피부*{act.check}",
+            "피부*{act.assess}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "피부상태를 확인하고"
+        },
+        {
+          "id": "itching",
+          "label": "가려움증 유무 확인",
+          "acceptedExpressions": [
+            "가려움",
+            "가렵",
+            "가려운",
+            "소양"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "가려움증 유무 등을 확인한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "\"가려움증 유무 등\"은 \"등\"이 붙었지만 이 행에서 유일하게 이름이 나온 확인 대상이라 필수 세부사항으로 두었다. 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "transfusion:12",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:13",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "glove-on",
+          "label": "장갑 착용",
+          "acceptedExpressions": [
+            "{tf.glove-on}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "장갑을 착용한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:14",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "clamp-close",
+          "label": "조절기(clamp)를 잠근다",
+          "acceptedExpressions": [
+            "{tf.clamp}*{act.close}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "조절기(clamp)를 완전히 잠근다"
+        },
+        {
+          "id": "completely",
+          "label": "완전히",
+          "acceptedExpressions": [
+            "완전히",
+            "완전하게",
+            "꽉",
+            "확실히"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "완전히 잠근다"
+        },
+        {
+          "id": "connect-heading",
+          "label": "수혈세트와 혈액백을 연결",
+          "acceptedExpressions": [
+            "{tf.set}*{tf.blood-bag}*{tf.connect}",
+            "{tf.blood-bag}*{tf.set}*{tf.connect}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈세트와 혈액백을 연결한다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "take-out",
+          "label": "수혈세트를 꺼내어",
+          "acceptedExpressions": [
+            "꺼내",
+            "꺼낸",
+            "개봉"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "수혈세트를 꺼내어"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "clamp-open",
+          "label": "조절기를 잠그지 않고 엶",
+          "expressions": [
+            "{tf.clamp}*{act.open}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "조절기(clamp)를 완전히 잠근다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:15",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "insert-spike",
+          "label": "삽입침을 혈액백에 삽입",
+          "acceptedExpressions": [
+            "{tf.spike}*{act.insert}",
+            "{tf.blood-bag}*{act.insert}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "삽입침을 혈액백에 정확하게 삽입한다"
+        },
+        {
+          "id": "into-bag",
+          "label": "혈액백에",
+          "acceptedExpressions": [
+            "{tf.blood-bag}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액백에"
+        },
+        {
+          "id": "accurately",
+          "label": "정확하게",
+          "acceptedExpressions": [
+            "정확"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "정확하게"
+        },
+        {
+          "id": "no-puncture",
+          "label": "Puncture가 되지 않도록",
+          "acceptedExpressions": [
+            "puncture",
+            "펑크",
+            "구멍",
+            "뚫",
+            "찢어",
+            "찢기"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "Puncture가 되지 않도록",
+          "polarity": "negative"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "엔진 한계: \"혈액백에 구멍이 나지 않도록 삽입침을 정확하게 찔러 넣는다\"처럼 혈액백 바로 뒤(10글자 안, 같은 절)에 \"지않\"이 오면 into-bag(혈액백에)이 부정된 것으로 보아 반대 행동 → 오답이 된다. 의미상 정답인 답안이다."
+      ]
+    },
+    {
+      "itemId": "transfusion:16",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "fill-chamber",
+          "label": "Drip chamber에 혈액을 채운다",
+          "acceptedExpressions": [
+            "{tf.chamber}*채"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "Drip chamber에 2/3-3/4 이상 혈액을 채운다"
+        },
+        {
+          "id": "fill-level",
+          "label": "채우는 높이 2/3-3/4",
+          "acceptedExpressions": [
+            "2/3*3/4"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "2/3-3/4 이상",
+          "matchStrategy": "any_expression"
+        },
+        {
+          "id": "air-heading",
+          "label": "수혈세트의 공기를 제거",
+          "acceptedExpressions": [
+            "공기*{act.remove}",
+            "공기*빼",
+            "air*{act.remove}",
+            "에어*{act.remove}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈세트의 공기를 제거한다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "blood",
+          "label": "혈액",
+          "acceptedExpressions": [
+            "혈액"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "혈액을 채운다"
+        },
+        {
+          "id": "or-more",
+          "label": "이상",
+          "acceptedExpressions": [
+            "이상"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "이상"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "엔진 한계: 분수(2/3, 3/4)에 맞는 표준 단위가 없어 numericRules(range)로 쓸 수 없다. \"2/3*3/4\" 개념 표현으로 두었다. 다른 값(예: 1/2)을 써도 값 오류가 아니라 누락(부분 정답)으로 처리된다.",
+        "원문 \"2/3-3/4 이상\"은 범위와 \"이상\"이 함께 있어 하한(2/3 이상)인지 범위(2/3~3/4)인지 모호하다. 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "transfusion:17",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "remove-air",
+          "label": "공기 제거",
+          "acceptedExpressions": [
+            "공기*{act.remove}",
+            "공기*빼",
+            "air*{act.remove}",
+            "에어*{act.remove}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "공기를 완전히 제거한다"
+        },
+        {
+          "id": "clamp-open",
+          "label": "clamp를 연다",
+          "acceptedExpressions": [
+            "{tf.clamp}*{act.open}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "clamp를 열고"
+        },
+        {
+          "id": "completely",
+          "label": "완전히",
+          "acceptedExpressions": [
+            "완전히",
+            "완전하게",
+            "남김없이",
+            "모두"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "완전히 제거한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:18",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "disinfect",
+          "label": "알코올 솜으로 연결부위 소독",
+          "acceptedExpressions": [
+            "연결*부위*소독",
+            "연결부*소독",
+            "{obj.cotton-alcohol}*소독",
+            "{obj.cotton-alcohol}*{act.wipe}",
+            "{tf.stopcock}*소독"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "알코올 솜으로 연결부위를 소독한다"
+        },
+        {
+          "id": "open-cap",
+          "label": "보호덮개를 연다",
+          "acceptedExpressions": [
+            "덮개*{act.open}",
+            "덮개*제거",
+            "캡*{act.open}",
+            "캡*제거",
+            "cap*{act.open}",
+            "뚜껑*{act.open}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "보호덮개를 열고"
+        },
+        {
+          "id": "swab",
+          "label": "알코올 솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올 솜으로"
+        },
+        {
+          "id": "saline-line",
+          "label": "생리식염수 주입 line의 3-way stopcock",
+          "acceptedExpressions": [
+            "식염수*line",
+            "식염수*라인",
+            "ns*라인",
+            "n/s*라인",
+            "ns*line",
+            "생리식염수"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "생리식염수 주입 line에 있는 3-way stopcock"
+        },
+        {
+          "id": "connect-heading",
+          "label": "수혈세트와 3-way stopcock 연결",
+          "acceptedExpressions": [
+            "{tf.set}*{tf.stopcock}*{tf.connect}",
+            "{tf.stopcock}*{tf.set}*{tf.connect}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈세트와 3-way stopcock을 연결한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:19",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "connect-set",
+          "label": "수혈세트를 연결",
+          "acceptedExpressions": [
+            "{tf.set}*{tf.connect}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수혈세트를 연결한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:20",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "blood-in",
+          "label": "수혈제제가 주입되도록 함",
+          "acceptedExpressions": [
+            "{tf.blood-product}*주입되",
+            "{tf.blood-product}*들어가",
+            "{tf.blood-product}*흐르",
+            "{tf.blood-product}*주입"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수혈제제가 주입되도록 하고"
+        },
+        {
+          "id": "turn-stopcock",
+          "label": "3-way의 조절기를 돌림",
+          "acceptedExpressions": [
+            "{tf.stopcock}*돌",
+            "조절기*돌",
+            "레버*돌",
+            "방향*돌"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "3-way의 조절기를 돌려서"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "fluid-not-infused",
+          "label": "다른 수액이 주입되지 않도록(부정형)",
+          "acceptedExpressions": [
+            "수액*주입",
+            "수액*들어가",
+            "수액*흐르"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "다른 수액이 주입되지 않도록 한다",
+          "polarity": "negative"
+        },
+        {
+          "id": "fluid-line-closed",
+          "label": "수액 라인을 막음(긍정형)",
+          "acceptedExpressions": [
+            "수액*{act.close}",
+            "수액*차단",
+            "수액*막"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "수액제제가 연결되어 있는 라인은 다른 수액이 주입되지 않도록 한다"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "fluid-flows",
+          "label": "수액이 함께 주입되도록 함",
+          "expressions": [
+            "수액*주입되도록",
+            "수액*주입되게",
+            "수액*동시*주입",
+            "수액*같이*주입",
+            "수액*함께*주입"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "다른 수액이 주입되지 않도록 한다"
+        }
+      ],
+      "alternativeGroups": [
+        {
+          "id": "fluid-blocked",
+          "label": "수액 라인으로 다른 수액이 주입되지 않도록 함",
+          "conceptIds": [
+            "fluid-not-infused",
+            "fluid-line-closed"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수액제제가 연결되어 있는 라인은 다른 수액이 주입되지 않도록 한다"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "\"다른 수액이 주입되지 않도록\"은 부정형(주입되지 않도록)과 긍정형(수액 라인을 잠근다)을 대체 묶음으로 둘 다 인정한다."
+      ]
+    },
+    {
+      "itemId": "transfusion:21",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "start",
+          "label": "조절기를 열어 수혈 시작",
+          "acceptedExpressions": [
+            "수혈*시작",
+            "수혈*개시",
+            "주입*시작"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수혈을 시작하고"
+        },
+        {
+          "id": "clamp-open",
+          "label": "수혈세트 조절기(clamp)를 연다",
+          "acceptedExpressions": [
+            "{tf.clamp}*{act.open}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "조절기(clamp)를 열어서"
+        },
+        {
+          "id": "flow-check",
+          "label": "잘 들어가는지 확인",
+          "acceptedExpressions": [
+            "잘*들어가는지",
+            "잘*주입되는지",
+            "들어가는지",
+            "주입되는지",
+            "흐르는지",
+            "잘*들어가",
+            "주입*{act.check}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "잘 들어가는지"
+        },
+        {
+          "id": "rate-heading",
+          "label": "주입속도를 조절",
+          "acceptedExpressions": [
+            "{tf.rate}*조절",
+            "{tf.rate}*맞추",
+            "{tf.rate}*맞춘",
+            "{tf.rate}*맞춰"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주입속도를 조절한다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "no-swelling-neg",
+          "label": "팔이 붓지 않는지(부정형)",
+          "acceptedExpressions": [
+            "붓",
+            "부어"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "팔이 붓지 않는지를 확인한다",
+          "polarity": "negative"
+        },
+        {
+          "id": "swelling-check",
+          "label": "팔 부종 확인(긍정형)",
+          "acceptedExpressions": [
+            "붓는지",
+            "부었는지",
+            "부종*{act.check}",
+            "부종*{act.observe}",
+            "부종*여부",
+            "붓기*{act.check}",
+            "부종*유무"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "팔이 붓지 않는지를 확인한다"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "swelling",
+          "label": "팔이 붓지 않는지 확인",
+          "conceptIds": [
+            "no-swelling-neg",
+            "swelling-check"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "팔이 붓지 않는지를 확인한다"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "\"팔이 붓지 않는지 확인\"은 원문 표현이 부정형이라 부정형 개념과 \"붓는지 확인\" 같은 긍정형 개념을 대체 묶음으로 둔다(엔진은 부정 표지가 든 표현을 긍정 행동으로 볼 수 없다).",
+        "엔진 한계: \"잘 들어가는지 팔이 붓지 않는지 확인\"처럼 쉼표 없이 이어 쓰면 \"들어가는지\" 뒤 10글자 안의 \"지않\"이 부정으로 걸려 flow-check가 반대(오답)로 판정될 수 있다."
+      ]
+    },
+    {
+      "itemId": "transfusion:22",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "set-rate",
+          "label": "주입속도를 맞춘다",
+          "acceptedExpressions": [
+            "{tf.rate}",
+            "맞추",
+            "맞춘",
+            "맞춰",
+            "조절",
+            "주입"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주입속도를 맞춘다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "first",
+          "label": "첫",
+          "acceptedExpressions": [
+            "첫",
+            "처음",
+            "초기",
+            "초반"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "첫 15분 동안"
+        }
+      ],
+      "numericRules": [
+        {
+          "id": "initial-rate",
+          "label": "초기 주입속도 15~20gtt/min",
+          "kind": "range",
+          "min": 15,
+          "max": 20,
+          "unit": "gtt/min",
+          "contextExpressions": [
+            "{tf.rate}",
+            "맞추",
+            "맞춘",
+            "주입"
+          ],
+          "critical": true,
+          "sourceExcerpt": "15~20gtts/min으로 주입속도를 맞춘다"
+        },
+        {
+          "id": "initial-period",
+          "label": "첫 15분 동안",
+          "kind": "exact",
+          "value": 15,
+          "unit": "분",
+          "contextExpressions": [
+            "첫",
+            "처음",
+            "초기",
+            "초반",
+            "동안"
+          ],
+          "critical": true,
+          "sourceExcerpt": "첫 15분 동안"
+        }
+      ],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "시험 기준으로만 쓴다: \"첫 15분 동안 15~20gtts/min\"은 기관 지침과 다를 수 있다(REVIEW_ISSUES transfusion:22). 임상 지침이 아니다.",
+        "속도 범위는 범위 전체를 요구한다(하나만 쓰면 부분 정답). mL/hr 등 다른 단위는 단위 오류(오답)."
+      ]
+    },
+    {
+      "itemId": "transfusion:23",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        },
+        {
+          "id": "glove-off",
+          "label": "장갑을 벗은 후",
+          "acceptedExpressions": [
+            "{tf.glove-off}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "장갑을 벗은 후"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [
+        {
+          "id": "glove-then-hygiene",
+          "label": "장갑을 벗은 후 손위생(순서)",
+          "kind": "ordered",
+          "subjectExpressions": [
+            "{tf.glove-off}"
+          ],
+          "objectExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "critical": false,
+          "sourceExcerpt": "장갑을 벗은 후, 손소독제로 손위생을 실시한다"
+        }
+      ]
+    },
+    {
+      "itemId": "transfusion:24",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "observe",
+          "label": "주의 깊게 관찰",
+          "acceptedExpressions": [
+            "{act.observe}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "주의 깊게 관찰하고"
+        },
+        {
+          "id": "explain",
+          "label": "다음사항을 대상자에게 설명",
+          "acceptedExpressions": [
+            "{act.explain}",
+            "교육"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "다음사항을 대상자에게 설명한다"
+        },
+        {
+          "id": "right-after",
+          "label": "수혈 직후",
+          "acceptedExpressions": [
+            "직후",
+            "시작하자마자",
+            "시작*바로"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈 직후"
+        },
+        {
+          "id": "site",
+          "label": "주사부위",
+          "acceptedExpressions": [
+            "주사*부위",
+            "주사부",
+            "주입*부위",
+            "정맥*부위"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사부위에"
+        },
+        {
+          "id": "edema",
+          "label": "부종",
+          "acceptedExpressions": [
+            "부종",
+            "붓",
+            "부어",
+            "부음"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "부종"
+        },
+        {
+          "id": "pain",
+          "label": "통증",
+          "acceptedExpressions": [
+            "통증",
+            "아프",
+            "아픔",
+            "아파"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "통증"
+        },
+        {
+          "id": "nausea",
+          "label": "오심/구토",
+          "acceptedExpressions": [
+            "오심",
+            "구토",
+            "메스꺼",
+            "토할",
+            "울렁"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "오심/구토"
+        },
+        {
+          "id": "itch",
+          "label": "피부 가려움",
+          "acceptedExpressions": [
+            "가려",
+            "가렵",
+            "소양"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "피부 가려움"
+        },
+        {
+          "id": "redness",
+          "label": "발적",
+          "acceptedExpressions": [
+            "발적",
+            "붉어",
+            "빨개",
+            "홍반"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "발적"
+        },
+        {
+          "id": "fever",
+          "label": "발열",
+          "acceptedExpressions": [
+            "발열",
+            "열이*나",
+            "열이*오르",
+            "열감",
+            "고열"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "발열"
+        },
+        {
+          "id": "chills",
+          "label": "오한",
+          "acceptedExpressions": [
+            "오한",
+            "춥",
+            "추위",
+            "떨림"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "오한"
+        },
+        {
+          "id": "report",
+          "label": "이야기할 것(알림)",
+          "acceptedExpressions": [
+            "이야기",
+            "얘기",
+            "말하",
+            "말할",
+            "말해",
+            "말씀",
+            "{act.inform}",
+            "호출",
+            "콜벨"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "바로 이야기할 것"
+        },
+        {
+          "id": "immediately",
+          "label": "바로",
+          "acceptedExpressions": [
+            "바로",
+            "즉시",
+            "곧바로",
+            "{act.quickly}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "바로 이야기할 것"
+        },
+        {
+          "id": "infusion-time",
+          "label": "혈액제재에 따른 주입시간",
+          "acceptedExpressions": [
+            "{tf.blood-product}*시간",
+            "종류*시간",
+            "주입*시간",
+            "투여*시간"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액제재에 따른 주입시간"
+        },
+        {
+          "id": "vs-measure",
+          "label": "활력징후를 측정할 것",
+          "acceptedExpressions": [
+            "{tf.vs}*{act.measure}",
+            "{tf.vs}*{act.check}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "활력징후를 측정할 것"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "carefully",
+          "label": "주의 깊게",
+          "acceptedExpressions": [
+            "주의*깊",
+            "세심",
+            "면밀"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "주의 깊게"
+        },
+        {
+          "id": "flow-neg",
+          "label": "혈액이 잘 들어가지 않거나(부정형)",
+          "acceptedExpressions": [
+            "들어가",
+            "주입되"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "혈액이 잘 들어가지 않거나",
+          "polarity": "negative"
+        },
+        {
+          "id": "flow-pos",
+          "label": "주입이 막힘(긍정형)",
+          "acceptedExpressions": [
+            "막히",
+            "막힘",
+            "막혀",
+            "느려",
+            "멈추",
+            "멈춤"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "혈액이 잘 들어가지 않거나"
+        }
+      ],
+      "numericRules": [
+        {
+          "id": "observe-period",
+          "label": "수혈 직후 15분간 관찰",
+          "kind": "exact",
+          "value": 15,
+          "unit": "분",
+          "contextExpressions": [
+            "{act.observe}",
+            "주의*깊"
+          ],
+          "bindingRequired": true,
+          "critical": true,
+          "sourceExcerpt": "15분간 주의 깊게 관찰하고"
+        },
+        {
+          "id": "vs-time",
+          "label": "수혈 시작 후 15분에 활력징후 측정",
+          "kind": "exact",
+          "value": 15,
+          "unit": "분",
+          "contextExpressions": [
+            "{tf.vs}",
+            "시작"
+          ],
+          "critical": false,
+          "sourceExcerpt": "수혈 시작 후 15분에 활력징후를 측정할 것"
+        }
+      ],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "poor-flow",
+          "label": "혈액이 잘 들어가지 않음",
+          "conceptIds": [
+            "flow-neg",
+            "flow-pos"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액이 잘 들어가지 않거나"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "관찰 시간 15분은 핵심 수치(다른 값이면 오답, bindingRequired로 \"관찰\"과 같은 절이어야 인정), 활력징후 측정 시점 15분은 세부 수치(다른 값이면 부분 정답)로 두었다.",
+        "엔진 한계: 활력징후 측정 시점(vs-time)에 bindingRequired를 걸면 활력징후를 언급하지 않은 답안이 unbound(검토 필요)가 되어 연결 없이 두었다. 그래서 활력징후 시점을 빠뜨려도 관찰 시간 15분이 있으면 vs-time은 충족으로 처리된다(활력징후 측정 자체는 vs-measure 개념이 따로 본다).",
+        "엔진 한계: 관찰 시간을 빠뜨리고 활력징후 측정 시점 15분만 쓰면, 관찰 시간 규칙이 \"다른 대상에 연결된 수치(misbound)\"로 판정되어 누락(부분)이 아니라 오답이 된다.",
+        "원문 \"혈액제재\"는 통상 표기 \"혈액제제\"와 다르다(REVIEW_ISSUES transfusion:24). 별칭에 두 표기를 모두 넣었다.",
+        "증상 목록(부종·통증·혈액이 잘 들어가지 않음·오심/구토·피부 가려움·발적·발열·오한)은 \"등\" 없이 나열되어 각각 필수 세부사항으로 두었다."
+      ]
+    },
+    {
+      "itemId": "transfusion:25",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "organize",
+          "label": "사용한 물품 정리",
+          "acceptedExpressions": [
+            "{act.organize}",
+            "{obj.supplies}*{act.dispose}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "사용한 물품을 정리한다"
+        },
+        {
+          "id": "needle",
+          "label": "주사바늘",
+          "acceptedExpressions": [
+            "바늘",
+            "needle"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사바늘은"
+        },
+        {
+          "id": "sharps-bin",
+          "label": "손상성 폐기물 전용용기",
+          "acceptedExpressions": [
+            "손상성",
+            "sharp"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손상성 폐기물 전용용기에"
+        },
+        {
+          "id": "swab",
+          "label": "알코올솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올솜과"
+        },
+        {
+          "id": "syringe",
+          "label": "주사기",
+          "acceptedExpressions": [
+            "주사기",
+            "syringe"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사기는"
+        },
+        {
+          "id": "general-bin",
+          "label": "일반 의료 폐기물 전용용기",
+          "acceptedExpressions": [
+            "일반*의료*폐기물",
+            "일반*폐기물",
+            "일반의료"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "일반 의료 폐기물 전용용기에"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "needle-general",
+          "label": "주사바늘을 일반 의료 폐기물에 버림",
+          "expressions": [
+            "일반*의료*폐기물",
+            "일반*폐기물",
+            "일반의료"
+          ],
+          "contextExpressions": [
+            "바늘",
+            "needle"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "주사바늘은 손상성 폐기물 전용용기에 버리고"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [
+        {
+          "id": "needle-sharps",
+          "label": "주사바늘 → 손상성 폐기물 용기",
+          "kind": "co_occurrence",
+          "subjectExpressions": [
+            "바늘",
+            "needle"
+          ],
+          "objectExpressions": [
+            "손상성",
+            "sharp"
+          ],
+          "forbiddenObjectExpressions": [
+            "일반*의료*폐기물",
+            "일반*폐기물",
+            "일반의료"
+          ],
+          "critical": false,
+          "sourceExcerpt": "주사바늘은 손상성 폐기물 전용용기에 버리고"
+        },
+        {
+          "id": "swab-syringe-general",
+          "label": "알코올솜·주사기 → 일반 의료 폐기물 용기",
+          "kind": "co_occurrence",
+          "subjectExpressions": [
+            "{obj.cotton-alcohol}",
+            "주사기"
+          ],
+          "objectExpressions": [
+            "일반*의료*폐기물",
+            "일반*폐기물",
+            "일반의료"
+          ],
+          "forbiddenObjectExpressions": [
+            "손상성"
+          ],
+          "critical": false,
+          "sourceExcerpt": "알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다"
+        }
+      ],
+      "reviewNotes": [
+        "원문 괄호의 주사바늘·주사기는 수혈 절차(수혈세트·3-way 연결)에서 사용 물품으로 나오지 않는다. 다른 실습의 정리 문구가 그대로 온 것일 수 있어 교수 확인 필요(원문은 수정하지 않음)."
+      ]
+    },
+    {
+      "itemId": "transfusion:26",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.wash-act}",
+            "{hh.hygiene-act}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손을 씻는다"
+        },
+        {
+          "id": "wash-method",
+          "label": "씻는 방법(물·비누 손씻기)",
+          "acceptedExpressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        },
+        {
+          "id": "soap-water",
+          "label": "물과 비누",
+          "acceptedExpressions": [
+            "{hh.soap-water}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "rub-instead",
+          "label": "물·비누 손씻기 대신 손소독제 사용",
+          "expressions": [
+            "{hh.rub-agent}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "transfusion:27",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "record",
+          "label": "Chart 또는 EMR에 기록",
+          "acceptedExpressions": [
+            "{act.record}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "기록한다"
+        },
+        {
+          "id": "place",
+          "label": "Chart 또는 EMR",
+          "acceptedExpressions": [
+            "chart",
+            "차트",
+            "emr",
+            "전자의무기록",
+            "간호기록",
+            "기록지"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "Chart 또는 EMR에"
+        },
+        {
+          "id": "product-type",
+          "label": "혈액제제의 종류",
+          "acceptedExpressions": [
+            "{tf.blood-product}*종류",
+            "제제*종류",
+            "혈액제제",
+            "혈액제재",
+            "수혈제제"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액제제의 종류"
+        },
+        {
+          "id": "blood-type",
+          "label": "혈액형",
+          "acceptedExpressions": [
+            "{tf.blood-type}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액형"
+        },
+        {
+          "id": "irradiation",
+          "label": "irradiation 유무",
+          "acceptedExpressions": [
+            "irradiation",
+            "방사선",
+            "조사*유무",
+            "이라디에이션"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "irradiation 유무"
+        },
+        {
+          "id": "volume",
+          "label": "수혈 양",
+          "acceptedExpressions": [
+            "수혈*양",
+            "수혈량",
+            "주입량",
+            "주입*양",
+            "혈액량"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈 양"
+        },
+        {
+          "id": "start-time",
+          "label": "주입 시작시간",
+          "acceptedExpressions": [
+            "시작*시간",
+            "시작*시각",
+            "주입*시작"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주입 시작시간"
+        },
+        {
+          "id": "rate",
+          "label": "주입속도",
+          "acceptedExpressions": [
+            "{tf.rate}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주입속도"
+        },
+        {
+          "id": "vs",
+          "label": "활력징후",
+          "acceptedExpressions": [
+            "{tf.vs}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "활력징후"
+        },
+        {
+          "id": "vs-periods",
+          "label": "수혈 전·중·후",
+          "acceptedExpressions": [
+            "전*중*후"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈 전·중·후"
+        },
+        {
+          "id": "adverse",
+          "label": "수혈 부작용 발생 유무",
+          "acceptedExpressions": [
+            "{tf.adverse}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "수혈 부작용 발생 유무"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "괄호 속 기록 항목은 \"등\" 없이 나열되어 각각 필수 세부사항으로 두었다."
+      ]
+    }
+  ]
+}

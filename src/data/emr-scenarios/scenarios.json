@@ -1,0 +1,241 @@
+{
+  "version": "1.0.0",
+  "notice": "모든 사례는 가상 연습 사례입니다. 실제 환자·실제 처방이 아니며 약물명은 추상 이름(약물A 등)입니다. 용량·시간·속도 값은 임상 근거가 없는 연습용 값입니다. R-I Scale 자료가 없어 혈당으로 인슐린 투여량을 계산하지 않습니다(인슐린 투여량은 사례에 정해진 처방값).",
+  "scenarios": [
+    {
+      "scenarioId": "oral-practice-1",
+      "skillId": "oral",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님)",
+      "reviewStatus": "abstract_practice",
+      "reviewNote": "추상 약물명·연습용 값. 기록값 대조만 채점하며 임상 적절성은 판단하지 않는다. 교수 검토 전.",
+      "title": "경구투약 — 예정 시각과 실제 투약 시각이 다른 사례",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 내과 병동 입원 중이며 의식이 명료하고 삼킴에 문제가 없다." },
+      "medicationOrder": ["약물A 500mg PO, 1일 1회 09:00 (가상 처방)"],
+      "procedureEvents": [
+        { "time": "09:00", "text": "투약 예정 시각. 대상자가 검사실에서 돌아오지 않아 대기함.", "performed": true },
+        { "time": "09:10", "text": "대상자 확인 후 약물A 500mg 1정을 물과 함께 복용하는 것을 끝까지 확인함.", "performed": true },
+        { "text": "추가 투약은 하지 않음.", "performed": false, "key": "extra-dose", "label": "추가 투약", "expressions": ["추가*투약", "추가*투여", "1정*더"] }
+      ],
+      "observationEvents": [{ "time": "09:40", "text": "복용 후 오심·구토 등 특이 반응 없음." }],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": { "prn_medication": false, "medication_not_given": false },
+      "expectedRecordValues": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "약물A", "expressions": ["약물a"], "conflicting": ["약물b", "약물c"] },
+        "dose": { "kind": "quantity", "display": "500mg", "value": 500, "unit": "mg" },
+        "route": { "kind": "text", "display": "경구(PO)", "expressions": ["경구", "po", "구강*투여", "복용"], "conflicting": ["근육", "im", "피하", "sc", "정맥", "iv", "피내"] },
+        "time": { "kind": "time", "display": "09:10(실제 투약 시각)", "hour": 9, "minute": 10 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없", "오심*구토*없"] }
+      },
+      "unconfirmedReactions": [
+        { "label": "오심", "expressions": ["오심*호소", "오심*있"] },
+        { "label": "구토", "expressions": ["구토*함", "구토*있"] }
+      ],
+      "referenceNote": "09:10 홍길동 님에게 약물A 500mg 경구(PO) 투약함. 복용을 끝까지 확인함. 09:40 복용 후 특이 반응 없음. 김간호(서명)"
+    },
+    {
+      "scenarioId": "im-practice-1",
+      "skillId": "im",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님). 채점 엔진 확인용 im-case-1을 바탕으로 함",
+      "reviewStatus": "abstract_practice",
+      "reviewNote": "추상 약물명·연습용 값. 기록값 대조만 채점하며 임상 적절성은 판단하지 않는다. 교수 검토 전.",
+      "title": "근육주사 — 측둔부위 주사 사례",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 외과 병동 입원 중." },
+      "medicationOrder": ["약물A 50mg IM, 09:00 1회 (가상 처방)"],
+      "procedureEvents": [
+        { "time": "09:00", "text": "대상자 확인 후 우측 측둔부위(중둔근)에 약물A 50mg 근육주사함.", "performed": true },
+        { "text": "주사 후 주사 부위 마사지는 하지 않음.", "performed": false, "key": "massage", "label": "주사 부위 마사지", "expressions": ["마사지"] }
+      ],
+      "observationEvents": [{ "time": "09:20", "text": "주사 부위 발적·통증 호소 없음. 특이 반응 없음." }],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": { "prn_medication": false, "medication_not_given": false },
+      "expectedRecordValues": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "약물A", "expressions": ["약물a"], "conflicting": ["약물b", "약물c"] },
+        "dose": { "kind": "quantity", "display": "50mg", "value": 50, "unit": "mg" },
+        "route": { "kind": "text", "display": "근육주사(IM)", "expressions": ["근육주사", "근육 주사", "근육*투여", "im", "근주"], "conflicting": ["피하", "정맥", "iv", "sc", "경구", "po", "피내"] },
+        "time": { "kind": "time", "display": "09:00", "hour": 9, "minute": 0 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "injection-site": { "kind": "text", "display": "우측 측둔부위(중둔근)", "expressions": ["우측*측둔", "오른쪽*측둔", "rt*측둔", "우측*중둔근", "오른쪽*중둔근", "우측*복면"], "conflicting": ["좌측", "왼쪽", "배둔", "외측광근", "삼각근", "대퇴"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없", "특이*소견*없"] }
+      },
+      "unconfirmedReactions": [
+        { "label": "발적", "expressions": ["발적*있", "발적*관찰", "발적*보임"] },
+        { "label": "통증 호소", "expressions": ["통증*호소", "통증*있"] }
+      ],
+      "referenceNote": "09:00 홍길동 님 약물A 50mg 근육주사(IM), 우측 측둔부위(중둔근)에 투여함. 09:20 주사 부위 특이 반응 없음. 김간호(서명)"
+    },
+    {
+      "scenarioId": "sc-bst-practice-1",
+      "skillId": "sc-bst",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님). 채점 엔진 확인용 sc-bst-case-1을 바탕으로 함",
+      "reviewStatus": "abstract_practice",
+      "reviewNote": "추상 약물명·연습용 값. 인슐린 투여량은 사례에 정한 처방값이며 혈당 수치로 계산한 값이 아니다(R-I Scale 자료 없음). 기록값 대조만 채점. 교수 검토 전.",
+      "title": "간이 혈당측정 후 인슐린 피하주사 사례",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 아침 식전 혈당 측정 처방이 있다." },
+      "medicationOrder": ["07:30 식전 간이 혈당측정 (가상 처방)", "인슐린A 4U SC, 07:30 식전 1회 (가상 처방값 · 혈당 수치로 정한 값 아님)"],
+      "procedureEvents": [
+        { "time": "07:30", "text": "대상자 확인 후 간이 혈당 측정. 결과 182mg/dL.", "performed": true },
+        { "time": "07:30", "text": "처방대로 인슐린A 4U를 좌측 복부에 피하주사함.", "performed": true }
+      ],
+      "observationEvents": [{ "time": "07:50", "text": "식은땀·떨림 등 저혈당 증상 없음. 특이 반응 없음." }],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": { "prn_medication": false, "medication_not_given": false, "glucose_measured": true },
+      "expectedRecordValues": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "인슐린A", "expressions": ["인슐린a"], "conflicting": ["인슐린b"] },
+        "dose": { "kind": "quantity", "display": "4U", "value": 4, "unit": "u", "contextExpressions": ["인슐린", "용량", "투여"] },
+        "route": { "kind": "text", "display": "피하주사(SC)", "expressions": ["피하주사", "피하 주사", "피하*투여", "sc", "sq"], "conflicting": ["근육", "im", "정맥", "iv", "피내"] },
+        "time": { "kind": "time", "display": "07:30", "hour": 7, "minute": 30 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "injection-site": { "kind": "text", "display": "좌측 복부", "expressions": ["좌측*복부", "왼쪽*복부", "lt*복부", "좌측*복근", "좌*복부"], "conflicting": ["우측", "오른쪽", "삼각근", "대퇴", "둔부"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없", "저혈당*증상*없"] },
+        "glucose-result": { "kind": "quantity", "display": "182mg/dL", "value": 182, "unit": "mg/dl" },
+        "insulin-dose": { "kind": "quantity", "display": "4U", "value": 4, "unit": "u", "contextExpressions": ["인슐린", "투여", "용량"] }
+      },
+      "unconfirmedReactions": [{ "label": "저혈당 증상", "expressions": ["저혈당*증상*있", "식은땀*있", "떨림*있", "식은땀*호소", "떨림*호소"] }],
+      "referenceNote": "07:30 홍길동 님 식전 간이 혈당 182mg/dL. 인슐린A 4U 피하주사(SC), 좌측 복부에 투여함. 07:50 저혈당 증상 없음, 특이 반응 없음. 김간호(서명)"
+    },
+    {
+      "scenarioId": "sc-practice-1",
+      "skillId": "sc",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님)",
+      "reviewStatus": "abstract_practice",
+      "reviewNote": "추상 약물명·연습용 값. 혈당을 측정하지 않은 사례라 혈당측정결과·인슐린 투여량은 '해당 없음'으로 채점한다(항목 암기 시험에서는 원문대로 포함). 교수 검토 전.",
+      "title": "피하주사 단독 — 혈당 측정이 없는 사례",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 피하주사 처방만 있고 혈당 측정 처방은 없다." },
+      "medicationOrder": ["약물C 0.5mL SC, 10:00 1회 (가상 처방)"],
+      "procedureEvents": [{ "time": "10:00", "text": "대상자 확인 후 좌측 상완 후면에 약물C 0.5mL 피하주사함.", "performed": true }],
+      "observationEvents": [{ "time": "10:20", "text": "주사 부위 특이 반응 없음." }],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": { "prn_medication": false, "medication_not_given": false, "glucose_measured": false },
+      "expectedRecordValues": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "약물C", "expressions": ["약물c"], "conflicting": ["약물a", "약물b"] },
+        "dose": { "kind": "quantity", "display": "0.5mL", "value": 0.5, "unit": "ml" },
+        "route": { "kind": "text", "display": "피하주사(SC)", "expressions": ["피하주사", "피하 주사", "피하*투여", "sc", "sq"], "conflicting": ["근육", "im", "정맥", "iv", "피내"] },
+        "time": { "kind": "time", "display": "10:00", "hour": 10, "minute": 0 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "injection-site": { "kind": "text", "display": "좌측 상완 후면", "expressions": ["좌측*상완", "왼쪽*상완", "lt*상완", "좌측*팔*뒤"], "conflicting": ["우측", "오른쪽", "복부", "대퇴", "둔부"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없"] }
+      },
+      "unconfirmedReactions": [{ "label": "주사 부위 발적", "expressions": ["발적*있", "발적*관찰"] }],
+      "referenceNote": "10:00 홍길동 님 약물C 0.5mL 피하주사(SC), 좌측 상완 후면에 투여함. 10:20 주사 부위 특이 반응 없음. 김간호(서명)"
+    },
+    {
+      "scenarioId": "id-practice-1",
+      "skillId": "id",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님). 판독 시점은 자료집 수기 자료 id-reading-time 원문 범위(15-20분) 안",
+      "reviewStatus": "abstract_practice",
+      "reviewNote": "추상 약물명·연습용 값. 원문에 '피부반응결과'와 '결과'가 따로 있어 둘 다 판독 결과로 채점하며, 한 번만 써도 중복 감점하지 않는다. 교수 검토 전.",
+      "title": "피내주사 — 피부반응검사 판독 사례",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 약물D 투여 전 피부반응검사 처방." },
+      "medicationOrder": ["약물D 피부반응검사(skin test) ID, 10:00 (가상 처방)"],
+      "procedureEvents": [
+        { "time": "10:00", "text": "대상자 확인 후 좌측 전박 내측에 약물D 피부반응검사 용액을 피내주사함. 주사 부위를 표시함.", "performed": true },
+        { "time": "10:15", "text": "판독함. 구진·발적 없고 경결 0.3cm로 음성.", "performed": true },
+        { "text": "주사 부위 문지르기는 하지 않음.", "performed": false, "key": "rub", "label": "주사 부위 문지르기", "expressions": ["문질", "마사지"] }
+      ],
+      "observationEvents": [{ "time": "10:15", "text": "가려움·호흡곤란 등 특이 반응 없음." }],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": { "prn_medication": false, "medication_not_given": false },
+      "expectedRecordValues": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "약물D", "expressions": ["약물d"], "conflicting": ["약물a", "약물b", "약물c"] },
+        "route": { "kind": "text", "display": "피내주사(ID)", "expressions": ["피내주사", "피내 주사", "피내*투여", "피내", "id"], "conflicting": ["근육", "im", "피하", "sc", "정맥", "iv"] },
+        "time": { "kind": "time", "display": "10:00(주사) · 10:15(판독)", "hour": 10, "minute": 0 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "skin-test-result": { "kind": "text", "display": "음성", "expressions": ["음성", "negative", "(-)"], "conflicting": ["양성", "positive", "의양성"] },
+        "injection-site": { "kind": "text", "display": "좌측 전박 내측", "expressions": ["좌측*전박", "왼쪽*전박", "lt*전박", "좌측*팔*안쪽"], "conflicting": ["우측", "오른쪽", "상완", "등"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없"] },
+        "reading-result": { "kind": "text", "display": "음성(10:15 판독)", "expressions": ["음성", "negative", "(-)"], "conflicting": ["양성", "positive", "의양성"] }
+      },
+      "unconfirmedReactions": [
+        { "label": "가려움", "expressions": ["가려움*호소", "가려움*있", "소양감*있"] },
+        { "label": "호흡곤란", "expressions": ["호흡곤란*호소", "호흡곤란*있"] }
+      ],
+      "referenceNote": "10:00 홍길동 님 약물D 피부반응검사, 피내주사(ID) 좌측 전박 내측. 10:15 판독 결과 음성(경결 0.3cm, 구진·발적 없음). 특이 반응 없음. 김간호(서명)"
+    },
+    {
+      "scenarioId": "iv-practice-1",
+      "skillId": "iv",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님)",
+      "reviewStatus": "abstract_practice",
+      "reviewNote": "추상 수액명·연습용 값. 주입속도·바늘 크기는 사례 사실을 옮겼는지만 채점하며 임상 적절성은 판단하지 않는다. 교수 검토 전.",
+      "title": "정맥주사 — 주입펌프로 수액 주입 사례",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 수액 주입 처방이 있다." },
+      "medicationOrder": ["수액A 1000mL IV, 주입펌프 100mL/hr, 14:00 시작 (가상 처방)", "투여목적: 수분 보충 (가상 처방)"],
+      "procedureEvents": [
+        { "time": "14:00", "text": "대상자 확인 후 좌측 전박에 22G 카테터로 정맥 천자, 수액A 1000mL를 주입펌프로 100mL/hr 주입 시작함.", "performed": true },
+        { "text": "카테터 재천자는 하지 않음.", "performed": false, "key": "re-puncture", "label": "재천자", "expressions": ["재천자", "다시*천자"] }
+      ],
+      "observationEvents": [{ "time": "14:30", "text": "주입 부위 부종·통증 없음. 특이 반응 없음." }],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": { "prn_medication": false, "medication_not_given": false },
+      "expectedRecordValues": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "수액A", "expressions": ["수액a"], "conflicting": ["수액b", "수액c"] },
+        "dose": { "kind": "quantity", "display": "1000mL", "value": 1000, "unit": "ml", "contextExpressions": ["수액", "용량", "총"] },
+        "route": { "kind": "text", "display": "정맥(IV)", "expressions": ["정맥", "iv"], "conflicting": ["근육", "im", "피하", "sc", "피내", "경구", "po"] },
+        "needle-size": { "kind": "quantity", "display": "22G", "value": 22, "unit": "gauge", "contextExpressions": ["카테터", "바늘", "천자", "게이지"] },
+        "infusion-rate": { "kind": "quantity", "display": "100mL/hr", "value": 100, "unit": "ml/hr", "contextExpressions": ["속도", "주입", "펌프"] },
+        "time": { "kind": "time", "display": "14:00", "hour": 14, "minute": 0 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "purpose": { "kind": "text", "display": "수분 보충", "expressions": ["수분*보충", "수분*공급"] },
+        "injection-site": { "kind": "text", "display": "좌측 전박", "expressions": ["좌측*전박", "왼쪽*전박", "lt*전박", "좌측*팔"], "conflicting": ["우측", "오른쪽", "손등", "발등"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없", "부종*통증*없"] }
+      },
+      "unconfirmedReactions": [
+        { "label": "주입 부위 부종", "expressions": ["부종*있", "부종*관찰"] },
+        { "label": "통증 호소", "expressions": ["통증*호소", "통증*있"] }
+      ],
+      "referenceNote": "14:00 홍길동 님 좌측 전박 22G 카테터로 정맥(IV) 천자, 수액A 1000mL 주입펌프 100mL/hr로 주입 시작. 투여목적: 수분 보충. 14:30 주입 부위 특이 반응 없음. 김간호(서명)"
+    },
+    {
+      "scenarioId": "transfusion-review-1",
+      "skillId": "transfusion",
+      "scenarioVersion": "1.0.0",
+      "sourceType": "fictional_practice",
+      "sourceReference": "NURSING STEP 가상 연습 사례(학교 제공 사례 아님)",
+      "reviewStatus": "needs_review",
+      "reviewNote": "실제 혈액제제·혈액형·활력징후 값이 들어가는 사례라 임상 검토 전에는 자동 채점하지 않는다. 수혈은 진행 중(종료 전)이므로 수혈 후 활력징후는 아직 관찰하지 않았고, 기록을 요구하지 않는다.",
+      "title": "수혈 — 수혈 진행 중 기록 사례(검토 필요)",
+      "patientContext": { "name": "홍길동", "summary": "가상 대상자 홍길동. 수혈 처방이 있다. 수혈은 아직 진행 중이다." },
+      "medicationOrder": ["농축적혈구 1 unit 수혈 (가상 처방, 검토 전)"],
+      "procedureEvents": [
+        { "time": "14:00", "text": "두 사람이 대상자·혈액 확인 후 수혈 시작. 혈액형 A형 Rh+, irradiation 함, 320mL, 시작 속도 15gtt/min(가상 값).", "performed": true }
+      ],
+      "observationEvents": [
+        { "time": "13:50", "text": "수혈 전 활력징후 측정(가상 값).", "phase": "before" },
+        { "time": "14:15", "text": "수혈 시작 15분 뒤 활력징후 측정(가상 값). 부작용 증상 없음.", "phase": "during" }
+      ],
+      "recordingAuthor": { "name": "김간호", "role": "간호학생" },
+      "applicableConditions": {},
+      "expectedRecordValues": {
+        "blood-product": { "kind": "text", "display": "농축적혈구", "expressions": ["농축적혈구", "rbc", "prbc"] },
+        "blood-type": { "kind": "text", "display": "A형 Rh+", "expressions": ["a형", "a+", "a rh+"] },
+        "irradiation": { "kind": "text", "display": "irradiation 함", "expressions": ["irradiation*함", "방사선*조사*함", "irradiation*o", "irradiated"] },
+        "volume": { "kind": "quantity", "display": "320mL", "value": 320, "unit": "ml" },
+        "start-time": { "kind": "time", "display": "14:00", "hour": 14, "minute": 0 },
+        "infusion-rate": { "kind": "quantity", "display": "15gtt/min", "value": 15, "unit": "gtt/min" },
+        "vital-signs": { "kind": "presence", "display": "수혈 전(13:50)·수혈 중(14:15) 활력징후 — 수혈 후는 아직 관찰 전", "expressions": ["활력징후", "v/s", "vs"] },
+        "adverse-reaction": { "kind": "text", "display": "14:15 현재 부작용 없음", "expressions": ["부작용*없", "이상*반응*없", "특이*반응*없"] }
+      },
+      "unconfirmedReactions": [{ "label": "수혈 후 활력징후(아직 관찰 전)", "expressions": ["수혈*후*활력징후", "수혈*종료*후"] }],
+      "referenceNote": "(검토 전 참고) 14:00 농축적혈구 1 unit, A형 Rh+, irradiation 함, 320mL 수혈 시작, 15gtt/min. 수혈 전(13:50)·수혈 중(14:15) 활력징후 측정함. 14:15 현재 수혈 부작용 없음. 김간호(서명)"
+    }
+  ]
+}

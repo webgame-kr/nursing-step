@@ -1,0 +1,46 @@
+{
+  "description": "STEP 1 사양서에 적힌 schemaVersion 1.0.0 회귀 기준값. 원본 JSON의 validation 필드에서 가져온 값이 아니다. 실제 데이터를 집계한 값과 비교한다.",
+  "schemaVersion": "1.0.0",
+  "counts": {
+    "sourceImages": 22,
+    "skills": 7,
+    "checklistRows": 206,
+    "emrDefinitions": 7,
+    "writtenTopics": 28,
+    "skillsWithPO1AndPO5": 6,
+    "handWashItems": 13,
+    "handRubItems": 24,
+    "checklistDraftRule": 37,
+    "checklistRequiresAuthoring": 169,
+    "writtenRequiresAuthoring": 25,
+    "writtenClinicalHold": 3
+  },
+  "rowsBySkill": {
+    "oral": 29,
+    "im": 25,
+    "sc-bst": 36,
+    "sc": 20,
+    "id": 29,
+    "iv": 39,
+    "transfusion": 28
+  },
+  "lastMainNumberBySkill": {
+    "oral": 20,
+    "im": 25,
+    "sc-bst": 36,
+    "sc": 20,
+    "id": 29,
+    "iv": 39,
+    "transfusion": 27
+  },
+  "emrItemBySkill": {
+    "oral": "oral:19",
+    "im": "im:25",
+    "sc-bst": "sc-bst:36",
+    "sc": "sc:20",
+    "id": "id:29",
+    "iv": "iv:39",
+    "transfusion": "transfusion:27"
+  },
+  "clinicalHoldTopicIds": ["transfusion-hemolytic", "transfusion-febrile", "transfusion-allergic"]
+}

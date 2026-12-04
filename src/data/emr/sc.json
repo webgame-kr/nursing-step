@@ -1,0 +1,133 @@
+{
+  "skillId": "sc",
+  "checklistItemId": "sc:20",
+  "fields": [
+    "대상자명",
+    "약명",
+    "용량",
+    "경로",
+    "시간",
+    "서명",
+    "필요시 투약목적",
+    "주사부위",
+    "대상자의 반응",
+    "투약 못한 이유",
+    "혈당측정결과",
+    "인슐린 투여량"
+  ],
+  "inputMode": "single_free_text",
+  "hideFieldHints": true,
+  "fieldRules": [
+    {
+      "label": "대상자명",
+      "aliases": [
+        "환자명",
+        "환자 이름",
+        "대상자 이름"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "약명",
+      "aliases": [
+        "약물명",
+        "약물 이름"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "용량",
+      "aliases": [
+        "투여량",
+        "약물 용량"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "경로",
+      "aliases": [
+        "투여경로",
+        "투약경로"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "시간",
+      "aliases": [
+        "투약시간",
+        "투여시간"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "서명",
+      "aliases": [
+        "간호사 서명",
+        "간호학생 서명"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "필요시 투약목적",
+      "aliases": [
+        "필요 시 투약 목적",
+        "투여 목적"
+      ],
+      "conditional": true,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "주사부위",
+      "aliases": [
+        "투여부위",
+        "주사 부위"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "대상자의 반응",
+      "aliases": [
+        "환자 반응",
+        "대상자 반응"
+      ],
+      "conditional": false,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "투약 못한 이유",
+      "aliases": [
+        "미투약 사유",
+        "투약하지 못한 이유",
+        "투약못한 이유"
+      ],
+      "conditional": true,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "혈당측정결과",
+      "aliases": [
+        "혈당 수치",
+        "BST 결과",
+        "혈당측정치"
+      ],
+      "conditional": true,
+      "status": "draft_aliases_review_required"
+    },
+    {
+      "label": "인슐린 투여량",
+      "aliases": [
+        "인슐린 용량",
+        "인슐린 투약량"
+      ],
+      "conditional": true,
+      "status": "draft_aliases_review_required"
+    }
+  ]
+}

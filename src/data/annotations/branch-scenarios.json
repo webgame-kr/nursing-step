@@ -1,0 +1,4 @@
+[
+  { "skillId": "oral", "branchGroup": "oral-tablet", "label": "알약", "studyDefault": "show_all", "examActivation": "undecided_requires_exam_instruction" },
+  { "skillId": "oral", "branchGroup": "oral-liquid", "label": "물약", "studyDefault": "show_all", "examActivation": "undecided_requires_exam_instruction" }
+]

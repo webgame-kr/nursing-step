@@ -1,0 +1,2801 @@
+{
+  "skillId": "sc-bst",
+  "version": "2.0.0-draft",
+  "authoredFrom": "checklist_original_text",
+  "rules": [
+    {
+      "itemId": "sc-bst:1",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.wash-act}",
+            "{hh.hygiene-act}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손을 씻는다"
+        },
+        {
+          "id": "wash-method",
+          "label": "씻는 방법(물·비누 손씻기)",
+          "acceptedExpressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        },
+        {
+          "id": "soap-water",
+          "label": "물과 비누",
+          "acceptedExpressions": [
+            "{hh.soap-water}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "rub-instead",
+          "label": "물·비누 손씻기 대신 손소독제 사용",
+          "expressions": [
+            "{hh.rub-agent}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:2",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "prepare",
+          "label": "필요한 물품 준비",
+          "acceptedExpressions": [
+            "{act.prepare}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "필요한 물품을 준비한다"
+        },
+        {
+          "id": "meter",
+          "label": "혈당측정기",
+          "acceptedExpressions": [
+            "{bst.glucose-meter}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당측정기"
+        },
+        {
+          "id": "strip",
+          "label": "검사지",
+          "acceptedExpressions": [
+            "{bst.test-strip}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "검사지"
+        },
+        {
+          "id": "lancet-device",
+          "label": "채혈기",
+          "acceptedExpressions": [
+            "{bst.lancet-device}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "채혈기"
+        },
+        {
+          "id": "lancet",
+          "label": "채혈침",
+          "acceptedExpressions": [
+            "{bst.lancet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "채혈침"
+        },
+        {
+          "id": "cotton",
+          "label": "소독솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "소독솜 등"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "괄호 속 물품은 '등'으로 끝나는 예시지만 원문 암기 대상이라 필수 세부사항(비핵심)으로 두었다. 빠지면 실전 대비 모드에서 부분 정답."
+      ]
+    },
+    {
+      "itemId": "sc-bst:3",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "introduce",
+          "label": "간호사 자신을 소개",
+          "acceptedExpressions": [
+            "{act.introduce}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "간호사 자신을 소개한다"
+        },
+        {
+          "id": "self",
+          "label": "간호사 자신",
+          "acceptedExpressions": [
+            "{pt.self}*{act.introduce}",
+            "자기*소개"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "간호사 자신을"
+        },
+        {
+          "id": "carry-supplies",
+          "label": "준비한 물품을 가지고",
+          "acceptedExpressions": [
+            "{obj.supplies}*가지고",
+            "{obj.supplies}*들고",
+            "{obj.supplies}*챙겨",
+            "{obj.supplies}*가져"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "준비한 물품을 가지고"
+        },
+        {
+          "id": "go-to-patient",
+          "label": "대상자에게 감",
+          "acceptedExpressions": [
+            "{pt.patient}에게*가",
+            "{pt.patient}한테*가",
+            "{pt.patient}*방문",
+            "{pt.patient}*찾아",
+            "병실*가",
+            "병실*방문"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자에게 가서"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:4",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:5",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "confirm",
+          "label": "대상자 확인",
+          "acceptedExpressions": [
+            "{pid.confirm}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "대상자를 확인한다"
+        },
+        {
+          "id": "name",
+          "label": "이름",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자의 이름",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "reg-no",
+          "label": "등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "등록번호",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "open-question",
+          "label": "개방형 질문",
+          "acceptedExpressions": [
+            "{pid.open-question}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "개방형으로 질문하여",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "wristband",
+          "label": "환자확인팔찌",
+          "acceptedExpressions": [
+            "{pid.wristband}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "환자확인팔찌"
+        },
+        {
+          "id": "treatment-sheet",
+          "label": "처치 준비표",
+          "acceptedExpressions": [
+            "{bst.treatment-sheet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "처치 준비표"
+        },
+        {
+          "id": "compare",
+          "label": "팔찌와 처치 준비표 대조",
+          "acceptedExpressions": [
+            "{act.compare}",
+            "통해*확인"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대조하여"
+        },
+        {
+          "id": "unconscious-clause",
+          "label": "무의식 대상자 확인 방법",
+          "acceptedExpressions": [
+            "{pid.unconscious}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "단, 무의식 대상자의 경우",
+          "recallOnly": true
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "open-question-unconscious",
+          "label": "무의식 대상자에게 개방형 질문",
+          "expressions": [
+            "{pid.open-question}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "단, 무의식 대상자의 경우 환자확인팔찌와 처치 준비표를 대조하여 대상자를 확인한다",
+          "appliesWhen": "patient_unconscious"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "patient_unconscious",
+          "whenUnknown": "required",
+          "sourceExcerpt": "단, 무의식 대상자의 경우 환자확인팔찌와 처치 준비표를 대조하여 대상자를 확인한다"
+        }
+      ],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:6",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "explain",
+          "label": "설명한다",
+          "acceptedExpressions": [
+            "{act.explain}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "설명한다"
+        },
+        {
+          "id": "glucose",
+          "label": "혈당측정",
+          "acceptedExpressions": [
+            "혈당",
+            "bst"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당측정"
+        },
+        {
+          "id": "purpose",
+          "label": "목적",
+          "acceptedExpressions": [
+            "목적"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "목적과"
+        },
+        {
+          "id": "procedure",
+          "label": "절차",
+          "acceptedExpressions": [
+            "절차",
+            "방법",
+            "과정"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "절차에 대해"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:7",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "assess-site",
+          "label": "채혈하기 적절한지 확인",
+          "acceptedExpressions": [
+            "적절*{act.check}",
+            "적합*{act.check}",
+            "{act.assess}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "채혈하기 적절한지 확인한"
+        },
+        {
+          "id": "wipe",
+          "label": "소독솜으로 닦음",
+          "acceptedExpressions": [
+            "{act.wipe}",
+            "소독하",
+            "소독한"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "소독솜으로 닦아"
+        },
+        {
+          "id": "fingertip",
+          "label": "손가락 끝",
+          "acceptedExpressions": [
+            "{bst.fingertip}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손가락 끝을"
+        },
+        {
+          "id": "cotton",
+          "label": "소독솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "소독솜으로"
+        },
+        {
+          "id": "dry",
+          "label": "말린다",
+          "acceptedExpressions": [
+            "{bst.dry}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "말린다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:8",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "load-lancet",
+          "label": "채혈기에 채혈침을 끼움",
+          "acceptedExpressions": [
+            "{bst.lancet}*{bst.attach}",
+            "{bst.attach}*{bst.lancet}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "채혈기에 채혈침을 끼워"
+        },
+        {
+          "id": "adjust-depth",
+          "label": "삽입 깊이 조절",
+          "acceptedExpressions": [
+            "{bst.depth}*{bst.adjust}",
+            "{bst.adjust}*{bst.depth}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "삽입 깊이를 조절한다"
+        },
+        {
+          "id": "skin-condition",
+          "label": "피부 상태에 맞도록",
+          "acceptedExpressions": [
+            "피부*상태",
+            "피부*두께",
+            "피부에*맞"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "피부 상태에 맞도록"
+        },
+        {
+          "id": "device",
+          "label": "채혈기",
+          "acceptedExpressions": [
+            "{bst.lancet-device}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "채혈기에"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:9",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "prepare-meter",
+          "label": "혈당측정기 준비",
+          "acceptedExpressions": [
+            "{bst.glucose-meter}*{act.prepare}",
+            "{act.prepare}*{bst.glucose-meter}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "혈당측정기를 준비한다"
+        },
+        {
+          "id": "take-strip",
+          "label": "검사지를 꺼냄",
+          "acceptedExpressions": [
+            "{bst.test-strip}*꺼내",
+            "{bst.test-strip}*꺼낸",
+            "꺼내*{bst.test-strip}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "검사지를 꺼내"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "per-machine",
+          "label": "기계에 따라 시행",
+          "acceptedExpressions": [
+            "기계에*따라",
+            "기기에*따라",
+            "기종에*따라",
+            "기계마다"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "기계에 따라 시행"
+        },
+        {
+          "id": "power-on",
+          "label": "전원 작동",
+          "acceptedExpressions": [
+            "전원"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "전원 작동"
+        },
+        {
+          "id": "insert-strip",
+          "label": "검사지 삽입",
+          "acceptedExpressions": [
+            "{bst.test-strip}*{act.insert}",
+            "{bst.test-strip}*꽂",
+            "{bst.test-strip}*끼우",
+            "{bst.test-strip}*끼워"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "검사지 삽입"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "괄호 속 '전원 작동, 검사지 삽입'은 '기계에 따라 시행'이라 선택 개념으로 두었다."
+      ]
+    },
+    {
+      "itemId": "sc-bst:10",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "press-button",
+          "label": "버튼을 누름",
+          "acceptedExpressions": [
+            "{bst.button}*{bst.press}",
+            "{bst.button}*클릭"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "버튼을 누른다"
+        },
+        {
+          "id": "fingertip",
+          "label": "손가락 끝부분",
+          "acceptedExpressions": [
+            "{bst.fingertip}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손가락 끝부분의"
+        },
+        {
+          "id": "side",
+          "label": "측면",
+          "acceptedExpressions": [
+            "{bst.side}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "측면에"
+        },
+        {
+          "id": "place-device",
+          "label": "채혈기를 놓음",
+          "acceptedExpressions": [
+            "{bst.lancet-device}*놓",
+            "{bst.lancet-device}*대고",
+            "{bst.lancet-device}*대어",
+            "{bst.lancet-device}*위치"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "채혈기를 놓고"
+        },
+        {
+          "id": "puncture",
+          "label": "채혈침이 피부를 천자",
+          "acceptedExpressions": [
+            "{bst.puncture}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "천자하도록"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "instant",
+          "label": "순간적으로",
+          "acceptedExpressions": [
+            "순간"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "순간적으로"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "center-of-pad",
+          "label": "손가락 끝 측면이 아닌 가운데를 천자",
+          "expressions": [
+            "정중앙",
+            "한가운데",
+            "가운데",
+            "중앙",
+            "지문*부위"
+          ],
+          "contextExpressions": [
+            "{bst.fingertip}"
+          ],
+          "severity": "minor",
+          "sourceExcerpt": "손가락 끝부분의 측면에"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "원문은 '측면'만 적는다. '가운데·중앙'에 천자하는 답을 가벼운 반대(부분 정답)로 둔 것은 '측면'과 다른 위치라는 판단이다 — 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "sc-bst:11",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "apply-blood",
+          "label": "혈액방울을 검사지에 묻힘",
+          "acceptedExpressions": [
+            "{bst.test-strip}*{bst.apply}",
+            "{bst.blood-drop}*{bst.apply}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "혈액방울을 검사지에 묻히고"
+        },
+        {
+          "id": "natural-flow",
+          "label": "혈액이 자연스럽게 흘러나오게",
+          "acceptedExpressions": [
+            "{bst.natural-flow}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액이 자연스럽게 흘러나오게"
+        },
+        {
+          "id": "blood-drop",
+          "label": "혈액방울",
+          "acceptedExpressions": [
+            "{bst.blood-drop}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈액방울을"
+        },
+        {
+          "id": "strip",
+          "label": "검사지",
+          "acceptedExpressions": [
+            "{bst.test-strip}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "검사지에"
+        },
+        {
+          "id": "press-site",
+          "label": "천자부위를 소독솜으로 누름",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}*{bst.press}",
+            "{bst.press}*지혈",
+            "지혈"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "천자부위는 소독솜으로 눌러준다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "squeeze",
+          "label": "혈액을 짜냄(자연스럽게 흘러나오게 하지 않음)",
+          "expressions": [
+            "{bst.squeeze}"
+          ],
+          "severity": "minor",
+          "sourceExcerpt": "혈액이 자연스럽게 흘러나오게"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "원문 '자연스럽게 흘러나오게'에 비추어 '짜낸다'를 가벼운 반대(부분 정답)로 두었다 — 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "sc-bst:12",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "check-value",
+          "label": "수치 확인",
+          "acceptedExpressions": [
+            "{bst.result}*{act.check}",
+            "{bst.result}*읽"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "수치를 확인하고"
+        },
+        {
+          "id": "monitor",
+          "label": "혈당측정기 모니터",
+          "acceptedExpressions": [
+            "모니터",
+            "화면",
+            "{bst.glucose-meter}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당측정기의 모니터에"
+        },
+        {
+          "id": "memo",
+          "label": "메모한다",
+          "acceptedExpressions": [
+            "{bst.memo}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "메모한"
+        },
+        {
+          "id": "explain",
+          "label": "대상자에게 설명",
+          "acceptedExpressions": [
+            "{act.explain}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자에게 설명한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:13",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "tidy",
+          "label": "사용한 물품 정리",
+          "acceptedExpressions": [
+            "{act.organize}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "사용한 물품을 정리한다"
+        },
+        {
+          "id": "lancet-sharps",
+          "label": "채혈침은 손상성 폐기물 전용용기",
+          "acceptedExpressions": [
+            "{bst.lancet}*{bst.sharps}",
+            "{bst.sharps}*{bst.lancet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "채혈침은 손상성 폐기물 전용용기에 버리고"
+        },
+        {
+          "id": "general-waste",
+          "label": "소독솜·검사지는 일반 의료폐기물 전용용기",
+          "acceptedExpressions": [
+            "{bst.general-waste}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "일반 의료폐기물 전용용기에 버린다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "cotton",
+          "label": "사용했던 소독솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "사용했던 소독솜"
+        },
+        {
+          "id": "bloody-strip",
+          "label": "혈액이 묻은 검사지",
+          "acceptedExpressions": [
+            "{bst.test-strip}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "혈액이 묻은 검사지는"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "lancet-general",
+          "label": "채혈침을 일반 의료폐기물 용기에 버림",
+          "expressions": [
+            "{bst.general-waste}"
+          ],
+          "contextExpressions": [
+            "{bst.lancet}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "채혈침은 손상성 폐기물 전용용기에 버리고"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "엔진 한계: 쉼표가 절 경계라서 '채혈침과 소독솜, 검사지는 모두 일반 의료폐기물 전용용기에 버린다'처럼 쉼표로 나열하면 채혈침과 '일반 의료폐기물'이 다른 절로 갈려 반대 행동(lancet-general)을 잡지 못하고 부분 정답(lancet-sharps 누락)이 된다. 원문대로라면 오답이어야 한다."
+      ]
+    },
+    {
+      "itemId": "sc-bst:14",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:15",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "record",
+          "label": "기록한다",
+          "acceptedExpressions": [
+            "{act.record}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "기록한다"
+        },
+        {
+          "id": "record-sheet",
+          "label": "혈당 기록지",
+          "acceptedExpressions": [
+            "{bst.record-sheet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당 기록지에"
+        },
+        {
+          "id": "value",
+          "label": "혈당 측정치",
+          "acceptedExpressions": [
+            "{bst.result}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당 측정치를"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:16",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "confirm-dose",
+          "label": "투약할 인슐린 양 확정",
+          "acceptedExpressions": [
+            "인슐린*{sc.amount}*{sc.decide}",
+            "{sc.decide}*인슐린*{sc.amount}",
+            "{sc.amount}*{sc.decide}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "투약할 인슐린 양을 확정한 후"
+        },
+        {
+          "id": "prepare",
+          "label": "필요한 물품 준비",
+          "acceptedExpressions": [
+            "{act.prepare}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "필요한 물품을 준비한다"
+        },
+        {
+          "id": "ri-scale",
+          "label": "R-I Scale에 따라",
+          "acceptedExpressions": [
+            "{sc.ri-scale}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "R-I Scale에 따른"
+        },
+        {
+          "id": "glucose-basis",
+          "label": "혈당 측정치에 따라",
+          "acceptedExpressions": [
+            "혈당*{bst.result}",
+            "혈당*따라",
+            "혈당*맞춰"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당 측정치에 따라"
+        },
+        {
+          "id": "med-card",
+          "label": "투약카드",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드"
+        },
+        {
+          "id": "cotton",
+          "label": "알콜솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알콜솜"
+        },
+        {
+          "id": "insulin",
+          "label": "인슐린",
+          "acceptedExpressions": [
+            "인슐린"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "인슐린"
+        },
+        {
+          "id": "insulin-syringe",
+          "label": "인슐린 주사기",
+          "acceptedExpressions": [
+            "{sc.insulin-syringe}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "인슐린 주사기"
+        },
+        {
+          "id": "site-sheet",
+          "label": "주사부위기록지",
+          "acceptedExpressions": [
+            "{sc.site-record-sheet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사부위기록지"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "R-I Scale 표(혈당 구간별 인슐린 용량)는 원문에 없다(annotations/ri-scale.json: not_provided_in_source). 혈당값→인슐린 용량의 정오는 채점하지 않고, 스케일에 따라 양을 확정하는 과정만 채점한다. 인슐린 용량 수치 규칙을 만들지 않았다.",
+        "'인슐린' 물품 개념은 '인슐린 양', '인슐린 주사기'에서도 충족되므로 따로 누락을 잡지 못한다."
+      ]
+    },
+    {
+      "itemId": "sc-bst:17",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:18",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "check",
+          "label": "투약처방과 투약원칙 확인",
+          "acceptedExpressions": [
+            "{act.check}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "을 확인한다"
+        },
+        {
+          "id": "order",
+          "label": "투약처방",
+          "acceptedExpressions": [
+            "투약처방",
+            "투약*처방",
+            "처방"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약처방"
+        },
+        {
+          "id": "rights",
+          "label": "투약원칙(5 rights)",
+          "acceptedExpressions": [
+            "5rights",
+            "5right",
+            "fiverights",
+            "투약원칙",
+            "투약*5원칙",
+            "5가지*원칙",
+            "5원칙"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약원칙(5 rights"
+        },
+        {
+          "id": "reg-no",
+          "label": "대상자 등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자 등록번호"
+        },
+        {
+          "id": "patient-name",
+          "label": "대상자명",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자명"
+        },
+        {
+          "id": "drug-name",
+          "label": "약명",
+          "acceptedExpressions": [
+            "{sc.drug-name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약명"
+        },
+        {
+          "id": "dose",
+          "label": "용량",
+          "acceptedExpressions": [
+            "용량"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "용량"
+        },
+        {
+          "id": "route",
+          "label": "투여경로",
+          "acceptedExpressions": [
+            "{sc.route}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투여경로"
+        },
+        {
+          "id": "time",
+          "label": "시간",
+          "acceptedExpressions": [
+            "시간"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "시간 등"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "med-card",
+          "label": "투약카드",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "투약카드 또는 컴퓨터 출력물 등"
+        },
+        {
+          "id": "printout",
+          "label": "컴퓨터 출력물",
+          "acceptedExpressions": [
+            "컴퓨터*출력물",
+            "출력물"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "컴퓨터 출력물"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "원문은 '5 rights'라 쓰고 괄호 안에 6개 항목(대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간)을 '등'으로 나열한다. 체크리스트 원문 그대로 6개 항목을 필수 세부사항(비핵심)으로 두었다.",
+        "수기 자료의 '투약의 6원칙'(source-differences: five-rights-vs-six-rights)은 이 행의 정답 기준으로 쓰지 않는다. '6원칙'이라고만 쓰면 투약원칙 개념이 누락으로 잡힌다 — 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "sc-bst:19",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "prepare",
+          "label": "약물을 주사기에 준비",
+          "acceptedExpressions": [
+            "{act.prepare}",
+            "뽑아",
+            "채워",
+            "채우"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "주사기에 준비한다"
+        },
+        {
+          "id": "exact-amount",
+          "label": "정확한 양",
+          "acceptedExpressions": [
+            "정확"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "정확한 양의"
+        },
+        {
+          "id": "syringe",
+          "label": "주사기",
+          "acceptedExpressions": [
+            "{sc.syringe}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사기에"
+        },
+        {
+          "id": "per-card",
+          "label": "투약카드에 따라",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드에 따라"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "drug",
+          "label": "약물",
+          "acceptedExpressions": [
+            "약물",
+            "인슐린",
+            "약을"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "약물을"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:20",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "introduce",
+          "label": "간호사 자신을 소개",
+          "acceptedExpressions": [
+            "{act.introduce}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "간호사 자신을 소개한다"
+        },
+        {
+          "id": "self",
+          "label": "간호사 자신",
+          "acceptedExpressions": [
+            "{pt.self}*{act.introduce}",
+            "자기*소개"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "간호사 자신을"
+        },
+        {
+          "id": "carry-supplies",
+          "label": "준비한 물품을 가지고",
+          "acceptedExpressions": [
+            "{obj.supplies}*가지고",
+            "{obj.supplies}*들고",
+            "{obj.supplies}*챙겨",
+            "{obj.supplies}*가져"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "준비한 물품을 가지고"
+        },
+        {
+          "id": "go-to-patient",
+          "label": "대상자에게 감",
+          "acceptedExpressions": [
+            "{pt.patient}에게*가",
+            "{pt.patient}한테*가",
+            "{pt.patient}*방문",
+            "{pt.patient}*찾아",
+            "병실*가",
+            "병실*방문"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자에게 가서"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:21",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:22",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "confirm",
+          "label": "대상자 확인",
+          "acceptedExpressions": [
+            "{pid.confirm}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "대상자를 확인한다"
+        },
+        {
+          "id": "name",
+          "label": "이름",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자의 이름",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "reg-no",
+          "label": "등록번호",
+          "acceptedExpressions": [
+            "{pid.reg-no}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "등록번호",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "open-question",
+          "label": "개방형 질문",
+          "acceptedExpressions": [
+            "{pid.open-question}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "개방형으로 질문하여",
+          "appliesWhen": "!patient_unconscious"
+        },
+        {
+          "id": "wristband",
+          "label": "환자확인팔찌",
+          "acceptedExpressions": [
+            "{pid.wristband}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "환자확인팔찌"
+        },
+        {
+          "id": "med-card",
+          "label": "약카드",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약카드"
+        },
+        {
+          "id": "compare",
+          "label": "팔찌와 약카드 대조",
+          "acceptedExpressions": [
+            "{act.compare}",
+            "통해*확인"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대조하여"
+        },
+        {
+          "id": "unconscious-clause",
+          "label": "무의식 대상자 확인 방법",
+          "acceptedExpressions": [
+            "{pid.unconscious}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "단, 무의식 대상자의 경우",
+          "recallOnly": true
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "open-question-unconscious",
+          "label": "무의식 대상자에게 개방형 질문",
+          "expressions": [
+            "{pid.open-question}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다",
+          "appliesWhen": "patient_unconscious"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "patient_unconscious",
+          "whenUnknown": "required",
+          "sourceExcerpt": "단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다"
+        }
+      ],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:23",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "explain",
+          "label": "설명한다",
+          "acceptedExpressions": [
+            "{act.explain}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "설명한"
+        },
+        {
+          "id": "purpose",
+          "label": "투여 목적",
+          "acceptedExpressions": [
+            "목적"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투여 목적"
+        },
+        {
+          "id": "method",
+          "label": "방법",
+          "acceptedExpressions": [
+            "방법"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "방법"
+        },
+        {
+          "id": "action",
+          "label": "약물의 작용",
+          "acceptedExpressions": [
+            "작용",
+            "효과"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약물의 작용"
+        },
+        {
+          "id": "precautions",
+          "label": "유의사항",
+          "acceptedExpressions": [
+            "유의사항",
+            "유의점",
+            "주의사항",
+            "주의점"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "유의사항"
+        },
+        {
+          "id": "invite-questions",
+          "label": "의문사항이 있으면 질문하도록 함",
+          "acceptedExpressions": [
+            "{act.ask-questions}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "질문하도록 한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:24",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "select-site",
+          "label": "주사 부위 선택",
+          "acceptedExpressions": [
+            "{sc.site}*선택",
+            "{sc.site}*정하",
+            "{sc.site}*정한",
+            "{sc.site}*고르",
+            "{sc.site}*결정"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "주사 부위를 선택한"
+        },
+        {
+          "id": "site-sheet",
+          "label": "인슐린 주사 부위 기록지(그림표)를 봄",
+          "acceptedExpressions": [
+            "{sc.site-record-sheet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "인슐린 주사 부위 기록지(그림표)를 보고"
+        },
+        {
+          "id": "comfortable-position",
+          "label": "편안한 자세",
+          "acceptedExpressions": [
+            "편안*자세",
+            "편한*자세"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "편안한 자세를 취하도록 한다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:25",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "assess-skin",
+          "label": "주사부위 피부 이상 사정",
+          "acceptedExpressions": [
+            "{sc.skin-finding}*{act.assess}",
+            "있는지*{act.assess}",
+            "피부*상태*{act.assess}",
+            "{sc.site}*사정",
+            "이상*유무*{act.assess}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "있는지 사정한"
+        },
+        {
+          "id": "rotate",
+          "label": "이번에 교대로 주사할 부위 확인",
+          "acceptedExpressions": [
+            "{sc.rotate}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "교대로 주사해야할 주사부위를 확인한다"
+        },
+        {
+          "id": "previous-site",
+          "label": "이전 주사부위 확인",
+          "acceptedExpressions": [
+            "{sc.previous-site}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "이전 주사부위를 확인하고"
+        },
+        {
+          "id": "expose",
+          "label": "주사부위 노출",
+          "acceptedExpressions": [
+            "노출"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "노출시키고"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "bruise",
+          "label": "타박상",
+          "acceptedExpressions": [
+            "타박상",
+            "멍"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "타박상"
+        },
+        {
+          "id": "edema",
+          "label": "부종",
+          "acceptedExpressions": [
+            "부종",
+            "붓기",
+            "부어"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "부종"
+        },
+        {
+          "id": "induration",
+          "label": "경결",
+          "acceptedExpressions": [
+            "경결"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "경결"
+        },
+        {
+          "id": "tenderness",
+          "label": "민감성",
+          "acceptedExpressions": [
+            "민감"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "민감성"
+        },
+        {
+          "id": "discoloration",
+          "label": "변색",
+          "acceptedExpressions": [
+            "변색"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "변색"
+        },
+        {
+          "id": "deltoid",
+          "label": "삼각근",
+          "acceptedExpressions": [
+            "삼각근"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "삼각근"
+        },
+        {
+          "id": "thigh",
+          "label": "대퇴근",
+          "acceptedExpressions": [
+            "대퇴"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "대퇴근"
+        },
+        {
+          "id": "abdomen",
+          "label": "복근",
+          "acceptedExpressions": [
+            "복근",
+            "복부",
+            "배"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "복근 등"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "skin-findings",
+          "label": "사정할 이상 소견(타박상, 부종, 경결, 민감성, 변색 등)",
+          "conceptIds": [
+            "bruise",
+            "edema",
+            "induration",
+            "tenderness",
+            "discoloration"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "타박상, 부종, 경결, 민감성, 변색 등이 있는지 사정한"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "이상 소견 5가지는 원문이 '등'으로 예시하므로 하나 이상 쓰면 충족하는 묶음(비핵심)으로 두었다. 원문 암기 기준으로 5개 모두 요구할지 교수 확인 필요."
+      ]
+    },
+    {
+      "itemId": "sc-bst:26",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손위생을 실시한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손위생을 실시한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:27",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "wipe",
+          "label": "주사부위를 닦음",
+          "acceptedExpressions": [
+            "{act.wipe}",
+            "소독하",
+            "소독한"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "원을 그리며 닦는다"
+        },
+        {
+          "id": "cotton",
+          "label": "알코올 솜",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올 솜으로"
+        },
+        {
+          "id": "center-out",
+          "label": "중심에서 가장자리로",
+          "acceptedExpressions": [
+            "{sc.center-out}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "중심에서 가장자리로"
+        },
+        {
+          "id": "circle",
+          "label": "원을 그리며",
+          "acceptedExpressions": [
+            "{sc.circle}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "원을 그리며"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [
+        {
+          "id": "diameter",
+          "label": "닦는 범위 직경",
+          "kind": "range",
+          "min": 5,
+          "max": 8,
+          "unit": "cm",
+          "contextExpressions": [
+            "{sc.diameter}",
+            "원",
+            "범위"
+          ],
+          "critical": false,
+          "sourceExcerpt": "직경 5-8cm 정도"
+        }
+      ],
+      "contradictions": [
+        {
+          "id": "outside-in",
+          "label": "가장자리에서 중심으로(반대 방향) 닦음",
+          "expressions": [
+            "{sc.outside-in}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "중심에서 가장자리로"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "직경 '5-8cm 정도'는 '정도'가 붙어 있어 비핵심 수치로 두었다(틀리면 부분 정답)."
+      ]
+    },
+    {
+      "itemId": "sc-bst:28",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "remove-cap",
+          "label": "주사바늘 뚜껑 제거",
+          "acceptedExpressions": [
+            "{sc.cap}*{act.remove}",
+            "{sc.cap}*벗기",
+            "{sc.cap}*벗겨",
+            "{sc.cap}*벗긴",
+            "{sc.cap}*열"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "주사바늘 뚜껑을 제거한 후"
+        },
+        {
+          "id": "grasp-skin",
+          "label": "주사부위 주변 피부를 잡음",
+          "acceptedExpressions": [
+            "피부*{sc.grasp}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "주사부위 주변 피부를 잡는다"
+        },
+        {
+          "id": "thumb-index",
+          "label": "엄지와 검지로",
+          "acceptedExpressions": [
+            "{sc.thumb-index}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "엄지와 검지로"
+        },
+        {
+          "id": "cotton-ready",
+          "label": "알코올 솜 준비",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}*{act.prepare}",
+            "{obj.cotton-alcohol}*들",
+            "{obj.cotton-alcohol}*쥐",
+            "{obj.cotton-alcohol}*끼"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올 솜을 준비하고"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "non-holding-hand",
+          "label": "주사기를 잡지 않은 손",
+          "acceptedExpressions": [
+            "주사기*잡지않은*손",
+            "주사기*쥐지않은*손"
+          ],
+          "required": false,
+          "critical": false,
+          "polarity": "negative",
+          "sourceExcerpt": "주사기를 잡지 않은 손에"
+        },
+        {
+          "id": "other-hand",
+          "label": "다른 손(반대 손)",
+          "acceptedExpressions": [
+            "{sc.other-hand}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "주사기를 잡지 않은 손에"
+        },
+        {
+          "id": "around-site",
+          "label": "주사부위 주변",
+          "acceptedExpressions": [
+            "주변"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "주사부위 주변"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [
+        {
+          "id": "which-hand",
+          "label": "주사기를 잡지 않은 손에 알코올 솜",
+          "conceptIds": [
+            "non-holding-hand",
+            "other-hand"
+          ],
+          "minMatches": 1,
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사기를 잡지 않은 손에 알코올 솜을 준비하고"
+        }
+      ],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "'주사기를 잡지 않은 손'은 표현 안에 부정('지 않은')이 있어 부정형 개념으로 따로 두고, '반대 손·다른 손'과 대체 묶음으로 묶었다."
+      ]
+    },
+    {
+      "itemId": "sc-bst:29",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "insert",
+          "label": "주사바늘 삽입",
+          "acceptedExpressions": [
+            "{sc.needle}*{act.insert}",
+            "삽입",
+            "자입",
+            "찔러",
+            "찌르"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "정확하게 삽입한 후"
+        },
+        {
+          "id": "inject",
+          "label": "약물 주입",
+          "acceptedExpressions": [
+            "주입",
+            "밀어*넣"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약물을 주입한다"
+        },
+        {
+          "id": "quickly",
+          "label": "빠르게",
+          "acceptedExpressions": [
+            "{sc.quick}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "빠르면서도"
+        },
+        {
+          "id": "accurately",
+          "label": "정확하게",
+          "acceptedExpressions": [
+            "정확"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "정확하게"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "adjust-angle",
+          "label": "피하조직 두께에 따라 각도 조정",
+          "acceptedExpressions": [
+            "피하조직*두께",
+            "피하지방*두꺼",
+            "지방층*두꺼",
+            "두꺼운*경우",
+            "두꺼우면",
+            "각도*조정",
+            "각도*조절"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "피하조직 층 두께에 따라 각도를 조정할 수 있다"
+        }
+      ],
+      "numericRules": [
+        {
+          "id": "angle",
+          "label": "삽입 각도",
+          "kind": "range",
+          "min": 45,
+          "max": 90,
+          "unit": "도",
+          "contextExpressions": [
+            "각도",
+            "{act.insert}",
+            "{sc.needle}"
+          ],
+          "critical": true,
+          "sourceExcerpt": "45°~90°각도로"
+        },
+        {
+          "id": "depth",
+          "label": "삽입 길이",
+          "kind": "exact",
+          "value": 1.5,
+          "unit": "cm",
+          "contextExpressions": [
+            "{act.insert}",
+            "길이",
+            "깊이",
+            "{sc.needle}"
+          ],
+          "critical": false,
+          "sourceExcerpt": "1.5cm 가량"
+        }
+      ],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "삽입 길이 '1.5cm 가량'은 '가량'이 붙어 비핵심 수치로 두었고 허용 오차는 원문에 근거가 없어 주지 않았다. 수기 자료는 삽입 길이를 '피부를 집었을 때 높이의 1/2'로 적는다(source-differences: sc-insertion-length) — 이 행은 체크리스트 원문만 기준으로 채점한다.",
+        "괄호 속 '피하지방층이 두꺼운 경우 90°각도로 삽입'은 선택 개념으로 두었다. 이 괄호 안의 90°를 다른 값으로 잘못 써도 삽입 각도 범위(45~90°)를 이미 맞게 썼다면 잡아내지 못한다(엔진 한계: 같은 단위 수치가 두 번 나오는 행)."
+      ]
+    },
+    {
+      "itemId": "sc-bst:30",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "withdraw",
+          "label": "주사바늘을 뺌",
+          "acceptedExpressions": [
+            "{sc.needle}*{act.remove}",
+            "발침"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "바늘을 뺀"
+        },
+        {
+          "id": "quickly",
+          "label": "신속하게",
+          "acceptedExpressions": [
+            "{sc.quick}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "신속하게"
+        },
+        {
+          "id": "cotton-on-site",
+          "label": "알코올 솜을 주사부위에 올려놓음",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}*올려",
+            "{obj.cotton-alcohol}*올리",
+            "{obj.cotton-alcohol}*올린",
+            "{obj.cotton-alcohol}*대고",
+            "{obj.cotton-alcohol}*대어",
+            "{obj.cotton-alcohol}*놓"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올 솜을 주사부위에 올려놓고"
+        },
+        {
+          "id": "after-injection",
+          "label": "약을 다 주입한 뒤",
+          "acceptedExpressions": [
+            "다*주입",
+            "모두*주입",
+            "주입*끝",
+            "주입*완료",
+            "주입*후"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약을 다 주입하면"
+        },
+        {
+          "id": "syringe-tray",
+          "label": "주사기는 트레이에 놓음",
+          "acceptedExpressions": [
+            "{sc.tray}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사기는 트레이에 놓는다"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:31",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "no-massage",
+          "label": "주사부위를 마사지하지 않음",
+          "acceptedExpressions": [
+            "마사지",
+            "문지르",
+            "문질러",
+            "문지른",
+            "비비",
+            "비벼",
+            "주무르"
+          ],
+          "required": true,
+          "critical": true,
+          "polarity": "negative",
+          "sourceExcerpt": "주사부위는 마사지하지 않는다"
+        },
+        {
+          "id": "cotton-press",
+          "label": "알코올 솜을 대고 누름",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}*대고",
+            "{obj.cotton-alcohol}*대어",
+            "{obj.cotton-alcohol}*{bst.press}",
+            "{obj.cotton-alcohol}*올려"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "알코올 솜을 대고 살짝 눌러주되"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "엔진 한계: '~되'는 절 경계가 아니어서 '알코올 솜으로 살짝 누르되 마사지하지 않는다'처럼 한 절에 쓰면 앞의 '누르'·'알코올 솜'이 뒤의 '않는다'에 걸린 것으로 보일 수 있다(불확실 또는 반대). 그래서 '살짝 눌러준다'는 별도 개념으로 두지 않고, 알코올 솜 개념은 '대고'처럼 절이 끊기는 표현을 우선 인정한다. 교수 검토·엔진 보완 필요.",
+        "확인한 예(실전 대비): '알코올 솜으로 살짝 누르되 마사지는 하지 않는다.' → incorrect(cotton-press 반대로 판정), '알코올 솜으로 살짝 눌러주되 주사부위는 마사지하지 않는다.' → uncertain. 원문 기준으로는 둘 다 정답이어야 한다."
+      ]
+    },
+    {
+      "itemId": "sc-bst:32",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "record",
+          "label": "기록한다",
+          "acceptedExpressions": [
+            "{act.record}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "기록한다"
+        },
+        {
+          "id": "site-sheet",
+          "label": "인슐린 주사부위 기록지(그림표)",
+          "acceptedExpressions": [
+            "{sc.site-record-sheet}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "인슐린 주사부위 기록지(그림표)에"
+        },
+        {
+          "id": "what",
+          "label": "주사시행 사항",
+          "acceptedExpressions": [
+            "주사*시행",
+            "시행*사항",
+            "주사*내용",
+            "주사한*내용",
+            "시행*내용"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사시행 사항을"
+        },
+        {
+          "id": "date",
+          "label": "날짜",
+          "acceptedExpressions": [
+            "날짜",
+            "일자"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "날짜"
+        },
+        {
+          "id": "time",
+          "label": "시간",
+          "acceptedExpressions": [
+            "시간",
+            "시각"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "시간"
+        },
+        {
+          "id": "signature",
+          "label": "서명",
+          "acceptedExpressions": [
+            "{sc.signature}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "서명"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:33",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.hygiene-act}",
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손소독을 시행한다"
+        },
+        {
+          "id": "rub-agent",
+          "label": "손소독제 사용",
+          "acceptedExpressions": [
+            "{hh.rub-agent}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손소독제로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "wash-instead",
+          "label": "손소독제 대신 물·비누 손씻기",
+          "expressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "손소독제로 손소독을 시행한다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:34",
+      "status": "review_required",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "tidy",
+          "label": "사용한 물품 정리",
+          "acceptedExpressions": [
+            "{act.organize}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "사용한 물품을 정리한다"
+        },
+        {
+          "id": "no-recap",
+          "label": "주사바늘 뚜껑을 되씌우지 않음",
+          "acceptedExpressions": [
+            "{sc.recap}"
+          ],
+          "required": true,
+          "critical": false,
+          "polarity": "negative",
+          "sourceExcerpt": "뚜껑을 되씌우지 않은 채"
+        },
+        {
+          "id": "sharps",
+          "label": "손상성폐기물 전용용기",
+          "acceptedExpressions": [
+            "{bst.sharps}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "손상성폐기물 전용용기에 버리고"
+        },
+        {
+          "id": "general-waste",
+          "label": "일반 의료 폐기물 전용용기",
+          "acceptedExpressions": [
+            "{bst.general-waste}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "일반 의료 폐기물 전용용기에 버린다"
+        }
+      ],
+      "optionalConcepts": [
+        {
+          "id": "cotton-syringe",
+          "label": "알코올솜과 주사기",
+          "acceptedExpressions": [
+            "{obj.cotton-alcohol}",
+            "{sc.syringe}"
+          ],
+          "required": false,
+          "critical": false,
+          "sourceExcerpt": "알코올솜과 주사기는"
+        }
+      ],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "needle-general",
+          "label": "주사바늘을 일반 의료폐기물 용기에 버림",
+          "expressions": [
+            "{bst.general-waste}"
+          ],
+          "contextExpressions": [
+            "{sc.needle}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "주사바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용용기에 버리고"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "주사바늘을 일반 의료폐기물에 버리는 것은 같은 절에 '바늘'과 '일반 의료폐기물'이 함께 나올 때만 잡는다. 엔진 한계: 원문처럼 '주사바늘은 뚜껑을 되씌우지 않은 채 …' 절에는 부정이 있어 '주사바늘 → 손상성폐기물' 연결을 개념으로 직접 검사하지 못한다(손상성폐기물 개념만 따로 본다)."
+      ]
+    },
+    {
+      "itemId": "sc-bst:35",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "hand-hygiene",
+          "label": "손위생 실시",
+          "acceptedExpressions": [
+            "{hh.wash-act}",
+            "{hh.hygiene-act}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "손을 씻는다"
+        },
+        {
+          "id": "wash-method",
+          "label": "씻는 방법(물·비누 손씻기)",
+          "acceptedExpressions": [
+            "{hh.soap-water}",
+            "{hh.wash-act}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        },
+        {
+          "id": "soap-water",
+          "label": "물과 비누",
+          "acceptedExpressions": [
+            "{hh.soap-water}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "물과 비누로"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [
+        {
+          "id": "rub-instead",
+          "label": "물·비누 손씻기 대신 손소독제 사용",
+          "expressions": [
+            "{hh.rub-agent}"
+          ],
+          "severity": "major",
+          "sourceExcerpt": "물과 비누로 손을 씻는다"
+        }
+      ],
+      "alternativeGroups": [],
+      "conditionalRules": [],
+      "relationshipRules": []
+    },
+    {
+      "itemId": "sc-bst:36",
+      "status": "draft",
+      "version": "2.0.0-draft",
+      "requiredConcepts": [
+        {
+          "id": "record",
+          "label": "기록한다",
+          "acceptedExpressions": [
+            "{act.record}"
+          ],
+          "required": true,
+          "critical": true,
+          "sourceExcerpt": "EMR에 기록한다"
+        },
+        {
+          "id": "chart",
+          "label": "Chart 또는 EMR",
+          "acceptedExpressions": [
+            "{sc.chart}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "Chart 또는 EMR에"
+        },
+        {
+          "id": "per-card",
+          "label": "투약카드를 보면서",
+          "acceptedExpressions": [
+            "{pid.med-card}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약카드를 보면서"
+        },
+        {
+          "id": "patient-name",
+          "label": "대상자명",
+          "acceptedExpressions": [
+            "{pid.name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자명"
+        },
+        {
+          "id": "drug-name",
+          "label": "약명",
+          "acceptedExpressions": [
+            "{sc.drug-name}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "약명"
+        },
+        {
+          "id": "dose",
+          "label": "용량",
+          "acceptedExpressions": [
+            "용량"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "용량"
+        },
+        {
+          "id": "route",
+          "label": "경로",
+          "acceptedExpressions": [
+            "{sc.route}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "경로"
+        },
+        {
+          "id": "time",
+          "label": "시간",
+          "acceptedExpressions": [
+            "시간"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "시간"
+        },
+        {
+          "id": "signature",
+          "label": "서명",
+          "acceptedExpressions": [
+            "{sc.signature}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "서명"
+        },
+        {
+          "id": "prn-purpose",
+          "label": "필요시 투약목적",
+          "acceptedExpressions": [
+            "목적"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "필요시 투약목적",
+          "appliesWhen": "prn_medication"
+        },
+        {
+          "id": "site",
+          "label": "주사부위",
+          "acceptedExpressions": [
+            "{sc.site}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "주사부위"
+        },
+        {
+          "id": "response",
+          "label": "대상자의 반응",
+          "acceptedExpressions": [
+            "반응"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "대상자의 반응"
+        },
+        {
+          "id": "not-given-reason",
+          "label": "투약 못한 이유",
+          "acceptedExpressions": [
+            "못한*이유",
+            "못*이유",
+            "미투약*사유",
+            "투약*못한*사유"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "투약 못한 이유",
+          "appliesWhen": "medication_not_given"
+        },
+        {
+          "id": "glucose-result",
+          "label": "혈당측정결과",
+          "acceptedExpressions": [
+            "혈당*{bst.result}",
+            "혈당측정*결과"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "혈당측정결과"
+        },
+        {
+          "id": "insulin-dose",
+          "label": "인슐린 투여량",
+          "acceptedExpressions": [
+            "인슐린*{sc.amount}"
+          ],
+          "required": true,
+          "critical": false,
+          "sourceExcerpt": "인슐린 투여량"
+        }
+      ],
+      "optionalConcepts": [],
+      "numericRules": [],
+      "contradictions": [],
+      "alternativeGroups": [],
+      "conditionalRules": [
+        {
+          "conditionKey": "prn_medication",
+          "whenUnknown": "required",
+          "sourceExcerpt": "필요시 투약목적"
+        },
+        {
+          "conditionKey": "medication_not_given",
+          "whenUnknown": "required",
+          "sourceExcerpt": "투약 못한 이유"
+        }
+      ],
+      "relationshipRules": [],
+      "reviewNotes": [
+        "'필요시 투약목적', '투약 못한 이유'는 상황 조건(prn_medication, medication_not_given)이 붙은 항목이다. 원문 암기(상황 없음)에서는 모두 쓰도록 했다. 혈당측정결과·인슐린 투여량은 이 실습(혈당측정 포함)에서 항상 적용한다."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,841 @@
+{
+  "id": "sc-bst",
+  "name": "피하주사 (간이 혈당측정 검사 포함)",
+  "durationMinutes": 10,
+  "durationScope": "학교 표제의 술기 시간; EMR/수기 별도 시간 포함 여부 미확인",
+  "checklist": [
+    {
+      "id": "sc-bst:1",
+      "number": "1",
+      "order": 1,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:2",
+      "number": "2",
+      "order": 2,
+      "originalText": "필요한 물품을 준비한다. (혈당측정기, 검사지, 채혈기, 채혈침, 소독솜 등)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:3",
+      "number": "3",
+      "order": 3,
+      "originalText": "준비한 물품을 가지고 대상자에게 가서 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:4",
+      "number": "4",
+      "order": 4,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:5",
+      "number": "5",
+      "order": 5,
+      "originalText": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 처치 준비표를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 처치 준비표를 대조하여 대상자를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:6",
+      "number": "6",
+      "order": 6,
+      "originalText": "대상자에게 혈당측정 목적과 절차에 대해 설명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:7",
+      "number": "7",
+      "order": 7,
+      "originalText": "대상자의 손가락 끝을 채혈하기 적절한지 확인한 다음 소독솜으로 닦아 말린다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:8",
+      "number": "8",
+      "order": 8,
+      "originalText": "채혈기에 채혈침을 끼워 대상자의 피부 상태에 맞도록 삽입 깊이를 조절한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:9",
+      "number": "9",
+      "order": 9,
+      "originalText": "검사지를 꺼내 혈당측정기를 준비한다. (기계에 따라 시행 – 전원 작동, 검사지 삽입)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:10",
+      "number": "10",
+      "order": 10,
+      "originalText": "손가락 끝부분의 측면에 채혈기를 놓고 채혈침이 피부를 순간적으로 천자하도록 버튼을 누른다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:11",
+      "number": "11",
+      "order": 11,
+      "originalText": "천자 부위는 혈액이 자연스럽게 흘러나오게 한 다음 혈액방울을 검사지에 묻히고 천자부위는 소독솜으로 눌러준다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:12",
+      "number": "12",
+      "order": 12,
+      "originalText": "혈당측정기의 모니터에 나온 수치를 확인하고 메모한 후 대상자에게 설명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:13",
+      "number": "13",
+      "order": 13,
+      "originalText": "사용한 물품을 정리한다. (채혈침은 손상성 폐기물 전용용기에 버리고, 사용했던 소독솜과 혈액이 묻은 검사지는 일반 의료폐기물 전용용기에 버린다.)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:14",
+      "number": "14",
+      "order": 14,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:15",
+      "number": "15",
+      "order": 15,
+      "originalText": "혈당 기록지에 혈당 측정치를 기록한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "간이 혈당측정 검사"
+    },
+    {
+      "id": "sc-bst:16",
+      "number": "16",
+      "order": 16,
+      "originalText": "혈당 측정치에 따라 R-I Scale에 따른 투약할 인슐린 양을 확정한 후, 필요한 물품을 준비한다. (투약카드, 알콜솜, 인슐린, 인슐린 주사기, 주사부위기록지)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:17",
+      "number": "17",
+      "order": 17,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_05.webp",
+        "page": 47
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:18",
+      "number": "18",
+      "order": 18,
+      "originalText": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:19",
+      "number": "19",
+      "order": 19,
+      "originalText": "투약카드에 따라 정확한 양의 약물을 주사기에 준비한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:20",
+      "number": "20",
+      "order": 20,
+      "originalText": "준비한 물품을 가지고 대상자에게 가서 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:21",
+      "number": "21",
+      "order": 21,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:22",
+      "number": "22",
+      "order": 22,
+      "originalText": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:23",
+      "number": "23",
+      "order": 23,
+      "originalText": "약물의 투여 목적과 방법, 약물의 작용 및 유의사항에 대해 설명한 다음 의문사항이 있으면 질문하도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:24",
+      "number": "24",
+      "order": 24,
+      "originalText": "인슐린 주사 부위 기록지(그림표)를 보고 주사 부위를 선택한 후 대상자에게 편안한 자세를 취하도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:25",
+      "number": "25",
+      "order": 25,
+      "originalText": "주사부위(삼각근, 대퇴근, 복근 등)를 노출시키고, 주사부위에 타박상, 부종, 경결, 민감성, 변색 등이 있는지 사정한 다음 이전 주사부위를 확인하고 이번에 교대로 주사해야할 주사부위를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:26",
+      "number": "26",
+      "order": 26,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:27",
+      "number": "27",
+      "order": 27,
+      "originalText": "알코올 솜으로 주사부위를 중심에서 가장자리로 직경 5-8cm 정도의 원을 그리며 닦는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:28",
+      "number": "28",
+      "order": 28,
+      "originalText": "주사바늘 뚜껑을 제거한 후, 주사기를 잡지 않은 손에 알코올 솜을 준비하고 엄지와 검지로 주사부위 주변 피부를 잡는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:29",
+      "number": "29",
+      "order": 29,
+      "originalText": "주사바늘을 45°~90°각도로 1.5cm 가량 빠르면서도 정확하게 삽입한 후 약물을 주입한다. (대상자의 피하조직 층 두께에 따라 각도를 조정할 수 있다-피하지방층이 두꺼운 경우 90°각도로 삽입).",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:30",
+      "number": "30",
+      "order": 30,
+      "originalText": "약을 다 주입하면 알코올 솜을 주사부위에 올려놓고 신속하게 주사 바늘을 뺀 후 주사기는 트레이에 놓는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:31",
+      "number": "31",
+      "order": 31,
+      "originalText": "주사 놓은 부위에 알코올 솜을 대고 살짝 눌러주되 주사부위는 마사지하지 않는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:32",
+      "number": "32",
+      "order": 32,
+      "originalText": "인슐린 주사부위 기록지(그림표)에 주사시행 사항을 기록한다. (날짜, 시간, 서명)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:33",
+      "number": "33",
+      "order": 33,
+      "originalText": "손소독제로 손소독을 시행한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:34",
+      "number": "34",
+      "order": 34,
+      "originalText": "사용한 물품을 정리한다. (주사바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다.)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:35",
+      "number": "35",
+      "order": 35,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_06.webp",
+        "page": 48
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash",
+      "section": "피하주사"
+    },
+    {
+      "id": "sc-bst:36",
+      "number": "36",
+      "order": 36,
+      "originalText": "투약카드를 보면서 Chart 또는 EMR에 기록한다. (대상자명, 약명, 용량, 경로, 시간, 서명, 필요시 투약목적, 주사부위, 대상자의 반응, 투약 못한 이유, 혈당측정결과, 인슐린 투여량)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_07.webp",
+        "page": 49
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "emr_record",
+      "section": "피하주사"
+    }
+  ],
+  "po1KnowledgeTopics": [
+    "피하주사가 가능한 부위",
+    "적정 주사바늘의 크기와 각도"
+  ],
+  "notes": [
+    "R-I Scale의 구체적 용량표는 사진에 없음. 실제 처방 없이는 생성 금지.",
+    "간이 혈당측정 1~15, 피하주사 16~36."
+  ],
+  "numberedMainItemCount": 36,
+  "actualChecklistRowCount": 36,
+  "sourceImages": [
+    "KakaoTalk_20261204_024709784_05.webp",
+    "KakaoTalk_20261204_024709784_06.webp",
+    "KakaoTalk_20261204_024709784_07.webp"
+  ],
+  "writtenTopicIds": [
+    "rights6",
+    "sc-equipment",
+    "sc-sites",
+    "fasting-glucose"
+  ]
+}

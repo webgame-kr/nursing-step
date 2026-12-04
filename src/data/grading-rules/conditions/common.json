@@ -1,0 +1,82 @@
+{
+  "conditions": [
+    {
+      "key": "patient_unconscious",
+      "label": "무의식 대상자",
+      "sourceItemIds": ["oral:7", "im:7", "sc-bst:5", "sc-bst:22", "sc:6", "id:13", "iv:12", "transfusion:8"],
+      "description": "대상자 확인 항목의 '단, 무의식 대상자의 경우 …' 조건. 참이면 개방형 질문 대신 팔찌와 카드(또는 혈액백·처치 준비표) 대조로 확인한다."
+    },
+    {
+      "key": "oral_form_tablet",
+      "label": "알약 투약",
+      "exclusiveGroup": "oral-form",
+      "sourceItemIds": ["oral:3-1", "oral:3-2", "oral:3-3", "oral:3-4"],
+      "description": "경구투약 알약 준비 분기(3-1~3-4)."
+    },
+    {
+      "key": "oral_form_liquid",
+      "label": "물약 투약",
+      "exclusiveGroup": "oral-form",
+      "sourceItemIds": ["oral:4-1", "oral:4-2", "oral:4-3", "oral:4-4", "oral:4-5", "oral:4-6", "oral:4-7"],
+      "description": "경구투약 물약 준비 분기(4-1~4-7)."
+    },
+    {
+      "key": "im_site_gluteal_dorsal",
+      "label": "근육주사 부위: 둔부의 배면 부위",
+      "exclusiveGroup": "im-site",
+      "sourceItemIds": ["im:10"],
+      "description": "im:10 ① 부위를 선택한 상황."
+    },
+    {
+      "key": "im_site_gluteal_ventral",
+      "label": "근육주사 부위: 둔부의 복면 부위",
+      "exclusiveGroup": "im-site",
+      "sourceItemIds": ["im:10"],
+      "description": "im:10 ② 부위를 선택한 상황."
+    },
+    {
+      "key": "im_site_thigh",
+      "label": "근육주사 부위: 대퇴 부위",
+      "exclusiveGroup": "im-site",
+      "sourceItemIds": ["im:10"],
+      "description": "im:10 ③ 부위를 선택한 상황."
+    },
+    {
+      "key": "im_site_deltoid",
+      "label": "근육주사 부위: 삼각근 중앙 부위",
+      "exclusiveGroup": "im-site",
+      "sourceItemIds": ["im:10"],
+      "description": "im:10 ④ 부위를 선택한 상황."
+    },
+    {
+      "key": "id_false_positive",
+      "label": "피내반응 의양성",
+      "sourceItemIds": ["id:28"],
+      "description": "id:28 '※ 참고: 결과 판독시 의양성으로 나온 경우 …' 절차가 적용되는 상황."
+    },
+    {
+      "key": "transfusion_request_form_by_policy",
+      "label": "기관 지침상 혈액수령요청서 바코드 부착 필요",
+      "sourceItemIds": ["transfusion:2-1"],
+      "description": "transfusion:2-1 '(기관 지침에 따라 필요시)'. 거짓이면 항목 전체가 해당 없음."
+    },
+    {
+      "key": "prn_medication",
+      "label": "필요시(PRN) 투약",
+      "sourceItemIds": ["oral:19", "im:25", "sc-bst:36", "sc:20", "id:29"],
+      "description": "EMR '필요시 투약목적' 기록 항목이 적용되는 상황."
+    },
+    {
+      "key": "medication_not_given",
+      "label": "투약하지 못함",
+      "sourceItemIds": ["oral:19", "im:25", "sc-bst:36", "sc:20", "id:29", "iv:39"],
+      "description": "EMR '투약 못한 이유' 기록 항목이 적용되는 상황."
+    },
+    {
+      "key": "glucose_measured",
+      "label": "혈당을 측정함",
+      "sourceItemIds": ["sc:20"],
+      "description": "피하주사 단독 EMR의 조건부 항목(혈당측정결과, 인슐린 투여량)이 적용되는 상황."
+    }
+  ]
+}

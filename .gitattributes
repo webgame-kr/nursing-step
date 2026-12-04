@@ -1,0 +1,4 @@
+# 원본 DB SHA-256 검사가 줄바꿈 변환으로 깨지지 않도록 저장소·작업 폴더 모두 LF
+* text=auto eol=lf
+data/raw/** -text
+*.png binary

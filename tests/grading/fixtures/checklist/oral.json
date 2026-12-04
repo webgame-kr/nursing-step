@@ -1,0 +1,1200 @@
+{
+  "skillId": "oral",
+  "fixtures": [
+    {
+      "itemId": "oral:1",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:1",
+      "mode": "concept",
+      "answer": "비누와 물로 손 씻기를 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "어순만 바꾼 표현"
+    },
+    {
+      "itemId": "oral:1",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 문질러 소독한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제",
+      "expectedContradictions": [
+        "rub-instead"
+      ]
+    },
+    {
+      "itemId": "oral:1",
+      "mode": "strict_semantic",
+      "answer": "손위생을 한다.",
+      "expectedStatus": "partial",
+      "case": "core_only",
+      "description": "방법(물·비누) 누락",
+      "expectedMissingConcepts": [
+        "wash-method",
+        "soap-water"
+      ]
+    },
+    {
+      "itemId": "oral:2",
+      "mode": "strict_semantic",
+      "answer": "투약카드(또는 약 카드 판)에서 대상자의 약물이 들어 있는 약을 꺼내어 투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:2",
+      "mode": "strict_semantic",
+      "answer": "약 카드 판에서 대상자 약을 꺼내고, 투약처방(투약카드나 컴퓨터 출력물)과 5 rights(등록번호, 환자명, 약명, 용량, 투여경로, 시간)를 대조한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "확인→대조, 대상자명→환자명"
+    },
+    {
+      "itemId": "oral:2",
+      "mode": "strict_semantic",
+      "answer": "투약카드에서 약을 꺼내 투약처방과 투약원칙을 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "5 rights 세부 항목 누락",
+      "expectedMissingConcepts": [
+        "right-reg-no",
+        "right-name",
+        "right-drug",
+        "right-dose",
+        "right-route",
+        "right-time"
+      ]
+    },
+    {
+      "itemId": "oral:2",
+      "mode": "concept",
+      "answer": "투약카드에서 약을 꺼내 투약처방과 투약원칙을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "missing_detail",
+      "description": "일반 학습 모드는 세부 누락을 피드백만"
+    },
+    {
+      "itemId": "oral:3-1",
+      "mode": "strict_semantic",
+      "answer": "알약: 약을 찾아서 투약카드와 대조한다. 1) 약통이나 약병을 약장에서 꺼낼 때 용기표지에 쓰여 있는 내용이 투약카드에 쓰여 있는 내용과 일치하는지 본다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(상황 없음)"
+    },
+    {
+      "itemId": "oral:3-1",
+      "mode": "strict_semantic",
+      "answer": "약통이나 약병을 약장에서 꺼낼 때 용기표지에 쓰여 있는 내용이 투약카드에 쓰여 있는 내용과 일치하는지 본다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "알약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:3-1",
+      "mode": "strict_semantic",
+      "answer": "약통이나 약병을 약장에서 꺼낼 때 용기표지와 투약카드를 대조한다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "물약 상황에서는 알약 행 해당 없음",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": false,
+            "oral_form_liquid": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:3-1",
+      "mode": "strict_semantic",
+      "answer": "약장에서 약병을 꺼낼 때 용기 라벨의 내용이 투약카드와 일치하는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "표지→라벨"
+    },
+    {
+      "itemId": "oral:3-1",
+      "mode": "strict_semantic",
+      "answer": "약을 투약카드와 대조한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "용기표지·꺼낼 때·약통 누락",
+      "expectedMissingConcepts": [
+        "label",
+        "timing-take-out",
+        "container"
+      ]
+    },
+    {
+      "itemId": "oral:3-2",
+      "mode": "near_verbatim",
+      "answer": "2) 용기표지를 다시 확인하고 병이나 통에서 정확한 양의 약을 약 수저로 꺼내어 약포지에 싼다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:3-2",
+      "mode": "strict_semantic",
+      "answer": "라벨을 다시 확인하고 정확한 용량을 약 숟가락으로 덜어 약포지에 싼다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "oral:3-2",
+      "mode": "strict_semantic",
+      "answer": "용기표지를 다시 확인하고 약을 꺼내 약포지에 싼다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "정확한 양·약 수저 누락",
+      "expectedMissingConcepts": [
+        "exact-amount",
+        "spoon"
+      ]
+    },
+    {
+      "itemId": "oral:3-2",
+      "mode": "concept",
+      "answer": "용기표지를 다시 확인하고 약을 꺼낸다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "핵심만(일반 학습)"
+    },
+    {
+      "itemId": "oral:3-2",
+      "mode": "strict_semantic",
+      "answer": "용기표지를 다시 확인하고 정확한 양의 약을 약 수저로 꺼내어 약포지에 싼다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "물약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": false,
+            "oral_form_liquid": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:3-3",
+      "mode": "strict_semantic",
+      "answer": "3) 약을 투약카드와 같이 투약쟁반에 놓는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:3-3",
+      "mode": "concept",
+      "answer": "약과 투약카드를 함께 트레이에 올려둔다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "쟁반→트레이"
+    },
+    {
+      "itemId": "oral:3-3",
+      "mode": "strict_semantic",
+      "answer": "약을 투약쟁반에 놓는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "투약카드와 같이 누락",
+      "expectedMissingConcepts": [
+        "with-card"
+      ]
+    },
+    {
+      "itemId": "oral:3-3",
+      "mode": "strict_semantic",
+      "answer": "약을 투약카드와 같이 투약쟁반에 놓는다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "물약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": false,
+            "oral_form_liquid": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:3-4",
+      "mode": "strict_semantic",
+      "answer": "4) 병이나 통을 약장에 넣을 때 투약카드와 다시 대조한다. (병실번호와 침상번호, 대상자명, 처방번호)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:3-4",
+      "mode": "strict_semantic",
+      "answer": "약병을 약장에 넣을 때 투약카드와 다시 대조한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "괄호 속 대조 항목 누락",
+      "expectedMissingConcepts": [
+        "ward-no",
+        "bed-no",
+        "patient-name",
+        "order-no"
+      ]
+    },
+    {
+      "itemId": "oral:3-4",
+      "mode": "concept",
+      "answer": "약병을 약장에 넣을 때 투약카드와 다시 대조한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "oral:3-4",
+      "mode": "strict_semantic",
+      "answer": "병이나 통을 약장에 넣을 때 투약카드와 다시 대조한다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "물약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": false,
+            "oral_form_liquid": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-1",
+      "mode": "strict_semantic",
+      "answer": "물약: 1) 병을 약장에서 꺼낼 때 약병의 표지에 쓰여 있는 내용을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-1",
+      "mode": "strict_semantic",
+      "answer": "약장에서 약병을 꺼낼 때 라벨에 적힌 내용을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "물약 상황, 표지→라벨",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": false,
+            "oral_form_liquid": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-1",
+      "mode": "strict_semantic",
+      "answer": "병을 약장에서 꺼낼 때 약병의 표지에 쓰여 있는 내용을 확인한다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "알약 상황에서는 물약 행 해당 없음",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-1",
+      "mode": "strict_semantic",
+      "answer": "약병의 표지를 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "꺼낼 때(시점) 누락",
+      "expectedMissingConcepts": [
+        "timing-take-out"
+      ]
+    },
+    {
+      "itemId": "oral:4-2",
+      "mode": "near_verbatim",
+      "answer": "2) 약을 따르기 전에 다시 약병의 표지를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-2",
+      "mode": "strict_semantic",
+      "answer": "물약을 따르기 전에 라벨을 한 번 더 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "다시→한 번 더"
+    },
+    {
+      "itemId": "oral:4-2",
+      "mode": "strict_semantic",
+      "answer": "약병의 표지를 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "다시·따르기 전(시점) 누락",
+      "expectedMissingConcepts": [
+        "again",
+        "timing-before-pour"
+      ]
+    },
+    {
+      "itemId": "oral:4-2",
+      "mode": "strict_semantic",
+      "answer": "약을 따르기 전에 다시 약병의 표지를 확인한다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "알약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-3",
+      "mode": "strict_semantic",
+      "answer": "3) 밑에 가라앉은 약이 잘 섞이도록 병을 흔든다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-3",
+      "mode": "strict_semantic",
+      "answer": "가라앉은 약이 골고루 섞이도록 약병을 흔들어 준다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "oral:4-3",
+      "mode": "strict_semantic",
+      "answer": "약병을 흔들지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "흔들기를 부정"
+    },
+    {
+      "itemId": "oral:4-3",
+      "mode": "strict_semantic",
+      "answer": "병을 흔든다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "목적·가라앉은 약 누락",
+      "expectedMissingConcepts": [
+        "mix",
+        "sediment"
+      ]
+    },
+    {
+      "itemId": "oral:4-4",
+      "mode": "strict_semantic",
+      "answer": "4) 약 잔 눈금을 눈높이로 하고 약병 라벨을 위로 하여 정확한 양을 따른다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-4",
+      "mode": "concept",
+      "answer": "라벨이 손바닥 쪽으로 가게 잡고 약컵 눈금을 눈높이에 맞춰 정확한 양을 붓는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "라벨 위로→손바닥 쪽"
+    },
+    {
+      "itemId": "oral:4-4",
+      "mode": "strict_semantic",
+      "answer": "약병 라벨을 아래로 하고 약 잔 눈금을 눈높이로 하여 정확한 양을 따른다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "라벨 방향 반대",
+      "expectedContradictions": [
+        "label-down"
+      ]
+    },
+    {
+      "itemId": "oral:4-4",
+      "mode": "strict_semantic",
+      "answer": "정확한 양을 약잔에 따른다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "눈금·눈높이·라벨 위로 누락",
+      "expectedMissingConcepts": [
+        "cup-scale",
+        "eye-level",
+        "label-up"
+      ]
+    },
+    {
+      "itemId": "oral:4-4",
+      "mode": "strict_semantic",
+      "answer": "약 잔 눈금을 눈높이로 하고 약병 라벨을 위로 하여 정확한 양을 따른다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "알약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-5",
+      "mode": "strict_semantic",
+      "answer": "5) 약 잔을 투약카드와 함께 투약쟁반에 놓는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-5",
+      "mode": "strict_semantic",
+      "answer": "약잔을 투약카드와 같이 쟁반에 올려 놓는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "함께→같이"
+    },
+    {
+      "itemId": "oral:4-5",
+      "mode": "strict_semantic",
+      "answer": "약잔을 쟁반에 놓는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "투약카드와 함께 누락",
+      "expectedMissingConcepts": [
+        "with-card"
+      ]
+    },
+    {
+      "itemId": "oral:4-5",
+      "mode": "strict_semantic",
+      "answer": "약 잔을 투약카드와 함께 투약쟁반에 놓는다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "알약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-6",
+      "mode": "strict_semantic",
+      "answer": "6) 약병에 약이 흐른 자국은 휴지나 깨끗한 거즈로 닦는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-6",
+      "mode": "strict_semantic",
+      "answer": "약병에 흘린 약 자국은 깨끗한 거즈로 닦아낸다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "휴지/거즈 중 하나"
+    },
+    {
+      "itemId": "oral:4-6",
+      "mode": "strict_semantic",
+      "answer": "약병에 흐른 자국을 닦는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "휴지·거즈 누락",
+      "expectedMissingConcepts": [
+        "tissue",
+        "gauze"
+      ]
+    },
+    {
+      "itemId": "oral:4-6",
+      "mode": "strict_semantic",
+      "answer": "약병에 약이 흐른 자국은 휴지나 깨끗한 거즈로 닦는다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "알약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:4-7",
+      "mode": "strict_semantic",
+      "answer": "7) 약병의 표지를 다시 확인하고 약을 약장에 넣는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:4-7",
+      "mode": "strict_semantic",
+      "answer": "약병 라벨을 한 번 더 확인한 후 약장에 다시 넣어 둔다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "oral:4-7",
+      "mode": "strict_semantic",
+      "answer": "약병의 표지를 확인하고 약장에 넣는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "다시(세 번째 확인) 누락",
+      "expectedMissingConcepts": [
+        "again"
+      ]
+    },
+    {
+      "itemId": "oral:4-7",
+      "mode": "concept",
+      "answer": "표지를 다시 확인하고 약장에 넣는다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "oral:4-7",
+      "mode": "strict_semantic",
+      "answer": "약병의 표지를 다시 확인하고 약을 약장에 넣는다.",
+      "expectedStatus": "not_applicable",
+      "case": "condition",
+      "description": "알약 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "oral_form_tablet": true,
+            "oral_form_liquid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:5",
+      "mode": "strict_semantic",
+      "answer": "약을 차린 트레이를 대상자에게 가지고 가서 간호사 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:5",
+      "mode": "concept",
+      "answer": "트레이를 들고 환자에게 가서 간호사 본인을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현(일반 학습)"
+    },
+    {
+      "itemId": "oral:5",
+      "mode": "near_verbatim",
+      "answer": "트레이를 들고 환자에게 가서 간호사 본인을 소개한다.",
+      "expectedStatus": "partial",
+      "case": "paraphrase",
+      "description": "원문 암기 모드: 내용은 맞지만 원문과 표현 차이 큼"
+    },
+    {
+      "itemId": "oral:5",
+      "mode": "strict_semantic",
+      "answer": "자신을 소개한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "트레이를 가지고 감·대상자에게 누락",
+      "expectedMissingConcepts": [
+        "bring",
+        "to-patient"
+      ]
+    },
+    {
+      "itemId": "oral:6",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:6",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "oral:6",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "oral:6",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "손소독제 누락",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ]
+    },
+    {
+      "itemId": "oral:7",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:7",
+      "mode": "strict_semantic",
+      "answer": "환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "무의식 상황: 팔찌·약카드 대조만으로 정답",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:7",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 이름과 등록번호를 개방형으로 질문하고 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "condition",
+      "description": "무의식 상황인데 개방형 질문",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "expectedContradictions": [
+        "open-question-unconscious"
+      ]
+    },
+    {
+      "itemId": "oral:7",
+      "mode": "strict_semantic",
+      "answer": "환자 이름을 물어보고 팔찌를 확인하여 대상자를 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "등록번호·개방형·약카드·대조·무의식 문구 누락",
+      "expectedMissingConcepts": [
+        "reg-no",
+        "open-question",
+        "med-card",
+        "compare",
+        "unconscious-clause"
+      ]
+    },
+    {
+      "itemId": "oral:7",
+      "mode": "concept",
+      "answer": "등록번호와 성함을 개방형으로 물어 환자를 확인하고 팔찌와 투약카드를 대조한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "일반 학습 모드: 핵심과 대부분 세부 포함"
+    },
+    {
+      "itemId": "oral:8",
+      "mode": "strict_semantic",
+      "answer": "환자에게 약(약 종류, 투여 목적, 부작용)에 대하여 설명한 다음 약물에 대한 의문사항이 있으면 질문하도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:8",
+      "mode": "strict_semantic",
+      "answer": "약의 종류, 투여 목적, 부작용을 환자에게 설명하고 궁금한 점이 있으면 질문하도록 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "의문사항→궁금한 점"
+    },
+    {
+      "itemId": "oral:8",
+      "mode": "strict_semantic",
+      "answer": "약에 대해 설명한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "설명 내용·질문 기회 누락",
+      "expectedMissingConcepts": [
+        "drug-kind",
+        "purpose",
+        "side-effect",
+        "invite-questions"
+      ]
+    },
+    {
+      "itemId": "oral:8",
+      "mode": "concept",
+      "answer": "환자에게 약 종류와 부작용을 설명한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "oral:9",
+      "mode": "strict_semantic",
+      "answer": "대상자가 약을 먹을 수 있도록 앉거나 파울러씨 체위를 취하도록 하되 앉는 것이 금기라면 측위를 취하도록 돕는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:9",
+      "mode": "strict_semantic",
+      "answer": "약을 먹을 수 있게 앉거나 반좌위를 취하게 하고 앉는 것이 금기이면 측위를 취하게 돕는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "파울러씨→반좌위"
+    },
+    {
+      "itemId": "oral:9",
+      "mode": "strict_semantic",
+      "answer": "앉거나 파울러씨 체위를 취하도록 돕는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "금기 시 측위 누락",
+      "expectedMissingConcepts": [
+        "contraindicated",
+        "lateral"
+      ]
+    },
+    {
+      "itemId": "oral:9",
+      "mode": "near_verbatim",
+      "answer": "대상자가 약을 먹을 수 있도록 앉거나 파울러씨 체위를 취하도록 하되 앉는 것이 금기라면 측위를 취하도록 돕는다",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기(마침표 없음)"
+    },
+    {
+      "itemId": "oral:10",
+      "mode": "strict_semantic",
+      "answer": "흘리지 않도록 휴지나 수건을 대준다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:10",
+      "mode": "strict_semantic",
+      "answer": "약을 흘리지 않게 수건을 받쳐 준다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "대준다→받쳐 준다"
+    },
+    {
+      "itemId": "oral:10",
+      "mode": "strict_semantic",
+      "answer": "휴지를 대준다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "목적(흘리지 않도록) 누락",
+      "expectedMissingConcepts": [
+        "prevent-spill"
+      ]
+    },
+    {
+      "itemId": "oral:11",
+      "mode": "strict_semantic",
+      "answer": "연하곤란이 있는지 확인하기 위해 침을 삼켜보거나 물을 한 모금 마셔보도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:11",
+      "mode": "strict_semantic",
+      "answer": "삼킴 곤란이 있는지 보려고 물을 한 모금 마셔 보게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "연하곤란→삼킴 곤란, 방법 하나"
+    },
+    {
+      "itemId": "oral:11",
+      "mode": "strict_semantic",
+      "answer": "연하곤란이 있는지 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "확인 방법 누락",
+      "expectedMissingConcepts": [
+        "saliva",
+        "water"
+      ]
+    },
+    {
+      "itemId": "oral:11",
+      "mode": "concept",
+      "answer": "연하곤란이 있는지 확인한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "oral:12",
+      "mode": "strict_semantic",
+      "answer": "알약은 한꺼번에 복용하지 말고, 입 속에 부드럽게 넣어주고 한 번에 한 알씩 복용하도록 돕는다. 알약 복용 후에 물약을 복용하도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:12",
+      "mode": "strict_semantic",
+      "answer": "알약은 한꺼번에 먹지 말고 입 안에 부드럽게 넣어 한 알씩 삼키도록 돕고, 알약을 먹은 다음 물약을 먹게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "복용→먹다, 후에→다음"
+    },
+    {
+      "itemId": "oral:12",
+      "mode": "strict_semantic",
+      "answer": "물약을 먼저 복용하게 한 후 알약을 한 알씩 복용하도록 돕는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물약을 먼저 복용(순서 반대)"
+    },
+    {
+      "itemId": "oral:12",
+      "mode": "strict_semantic",
+      "answer": "알약은 한꺼번에 복용하도록 한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "한꺼번에 복용(원문 금지 행동)"
+    },
+    {
+      "itemId": "oral:12",
+      "mode": "strict_semantic",
+      "answer": "알약은 한 번에 한 알씩 복용하도록 돕는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "금지·부드럽게·물약 순서 누락",
+      "expectedMissingConcepts": [
+        "not-all-at-once",
+        "gently",
+        "tablet-then-liquid"
+      ]
+    },
+    {
+      "itemId": "oral:13",
+      "mode": "strict_semantic",
+      "answer": "약물을 다 삼킬 때까지 대상자 옆에 있으면서, 약물복용 여부를 확인하기가 어려우면 대상자에게 말을 시켜보거나 입을 벌려보도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:13",
+      "mode": "strict_semantic",
+      "answer": "약을 다 삼킬 때까지 환자 곁에 있으며, 복용했는지 확인이 어려우면 입을 벌려 보게 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "옆→곁, 방법 하나"
+    },
+    {
+      "itemId": "oral:13",
+      "mode": "strict_semantic",
+      "answer": "약을 다 삼킬 때까지 대상자 옆에 있는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "복용 여부 확인·방법 누락",
+      "expectedMissingConcepts": [
+        "confirm-intake",
+        "talk",
+        "open-mouth"
+      ]
+    },
+    {
+      "itemId": "oral:13",
+      "mode": "concept",
+      "answer": "대상자가 약을 삼킬 때까지 옆에 있는다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "oral:14",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 약을 준 후에 투약카드를 쟁반 한 쪽 옆에 뒤집어 놓고 빈 약잔을 쟁반 한 쪽 옆에 놓는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:14",
+      "mode": "strict_semantic",
+      "answer": "약을 준 뒤 투약카드는 뒤집어서 쟁반 한쪽에 두고 빈 약잔도 쟁반 옆에 놓는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "oral:14",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 뒤집어 놓는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "쟁반 옆·빈 약잔·시점 누락",
+      "expectedMissingConcepts": [
+        "tray-side",
+        "empty-cup",
+        "after-giving"
+      ]
+    },
+    {
+      "itemId": "oral:15",
+      "mode": "near_verbatim",
+      "answer": "투약 후에는 대상자가 편안한 체위를 취하도록 도와준다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:15",
+      "mode": "strict_semantic",
+      "answer": "약을 복용한 후 환자가 편한 자세를 취하도록 돕는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "체위→자세"
+    },
+    {
+      "itemId": "oral:15",
+      "mode": "strict_semantic",
+      "answer": "편안한 체위를 취하도록 도와준다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "투약 후 시점 누락",
+      "expectedMissingConcepts": [
+        "after-med"
+      ]
+    },
+    {
+      "itemId": "oral:16",
+      "mode": "near_verbatim",
+      "answer": "손소독제로 손위생을 시행한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:16",
+      "mode": "concept",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "oral:16",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "oral:16",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "손소독제 누락",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ]
+    },
+    {
+      "itemId": "oral:17",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:17",
+      "mode": "concept",
+      "answer": "사용한 물건을 치운다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "정리→치우다"
+    },
+    {
+      "itemId": "oral:17",
+      "mode": "strict_semantic",
+      "answer": "정리한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "물품 누락",
+      "expectedMissingConcepts": [
+        "supplies"
+      ]
+    },
+    {
+      "itemId": "oral:18",
+      "mode": "near_verbatim",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:18",
+      "mode": "strict_semantic",
+      "answer": "손을 씻지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "손씻기를 부정"
+    },
+    {
+      "itemId": "oral:18",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 문질러 소독한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제",
+      "expectedContradictions": [
+        "rub-instead"
+      ]
+    },
+    {
+      "itemId": "oral:18",
+      "mode": "strict_semantic",
+      "answer": "손위생을 한다.",
+      "expectedStatus": "partial",
+      "case": "core_only",
+      "description": "방법(물·비누) 누락",
+      "expectedMissingConcepts": [
+        "wash-method",
+        "soap-water"
+      ]
+    },
+    {
+      "itemId": "oral:19",
+      "mode": "strict_semantic",
+      "answer": "약을 준 것을 투약카드를 보면서 chart 또는 EMR에 기록한다. (대상자명, 약명, 용량, 경로, 시간, 서명, 필요 시 투약목적, 대상자의 반응, 투약 못한 이유)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:19",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 EMR에 대상자명, 약명, 용량, 경로, 시간, 서명, 대상자의 반응을 기록한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "정규 투약·투약함 상황: 조건부 항목 해당 없음",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "prn_medication": false,
+            "medication_not_given": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "oral:19",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 EMR에 대상자명, 약명, 용량, 경로, 시간, 서명, 대상자의 반응을 기록한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "원문 암기(상황 없음): 조건부 항목도 학습 대상",
+      "expectedMissingConcepts": [
+        "rec-prn-purpose",
+        "rec-not-given"
+      ]
+    },
+    {
+      "itemId": "oral:19",
+      "mode": "concept",
+      "answer": "EMR에 기록한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "oral:20",
+      "mode": "strict_semantic",
+      "answer": "투약 종료한 카드는 환자이름을 확인 후 투약카드의 약칸에 약카드를 넣는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "oral:20",
+      "mode": "strict_semantic",
+      "answer": "투약이 끝난 카드는 환자 이름을 확인한 후 약칸에 꽂아 둔다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "넣는다→꽂아 둔다"
+    },
+    {
+      "itemId": "oral:20",
+      "mode": "strict_semantic",
+      "answer": "약카드를 약칸에 넣는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "이름 확인·종료 카드 누락",
+      "expectedMissingConcepts": [
+        "check-name",
+        "finished-card"
+      ]
+    }
+  ]
+}

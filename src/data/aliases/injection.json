@@ -1,0 +1,287 @@
+{
+  "domain": "주사(근육주사)",
+  "groups": [
+    {
+      "id": "inj.syringe",
+      "label": "주사기",
+      "terms": [
+        "주사기",
+        "시린지",
+        "syringe"
+      ]
+    },
+    {
+      "id": "inj.needle",
+      "label": "주사바늘",
+      "terms": [
+        "주사바늘",
+        "주사 바늘",
+        "바늘",
+        "니들",
+        "needle",
+        "주사침"
+      ]
+    },
+    {
+      "id": "inj.needle-cap",
+      "label": "바늘 뚜껑",
+      "terms": [
+        "뚜껑",
+        "캡",
+        "cap",
+        "바늘덮개",
+        "바늘 덮개",
+        "덮개"
+      ]
+    },
+    {
+      "id": "inj.site",
+      "label": "주사부위",
+      "terms": [
+        "주사부위",
+        "주사 부위",
+        "주사할*부위",
+        "주사놓을*부위",
+        "주사 놓을 부위",
+        "주사한*부위",
+        "주사 놓은 부위",
+        "주사놓은*부위",
+        "투여*부위"
+      ]
+    },
+    {
+      "id": "inj.expose",
+      "label": "노출시킨다",
+      "terms": [
+        "노출",
+        "드러내",
+        "드러나"
+      ]
+    },
+    {
+      "id": "inj.privacy",
+      "label": "프라이버시 유지",
+      "terms": [
+        "프라이버시",
+        "사생활",
+        "privacy",
+        "커튼",
+        "스크린",
+        "가림막",
+        "칸막이"
+      ]
+    },
+    {
+      "id": "inj.curtain",
+      "label": "커튼(스크린)",
+      "terms": [
+        "커튼",
+        "스크린",
+        "가림막",
+        "칸막이"
+      ]
+    },
+    {
+      "id": "inj.plunger",
+      "label": "주사기 내관",
+      "terms": [
+        "내관",
+        "플런저",
+        "plunger",
+        "피스톤"
+      ]
+    },
+    {
+      "id": "inj.blood",
+      "label": "혈액",
+      "terms": [
+        "혈액",
+        "피가",
+        "피는",
+        "피의",
+        "피 가",
+        "blood"
+      ]
+    },
+    {
+      "id": "inj.press",
+      "label": "누른다",
+      "terms": [
+        "누르",
+        "눌러",
+        "누른",
+        "압박",
+        "지그시"
+      ]
+    },
+    {
+      "id": "inj.rub",
+      "label": "문지른다",
+      "terms": [
+        "문질러",
+        "문지르",
+        "문지른",
+        "문질",
+        "마사지",
+        "비벼",
+        "비비",
+        "비빈"
+      ]
+    },
+    {
+      "id": "inj.taut",
+      "label": "피부를 팽팽하게",
+      "terms": [
+        "팽팽",
+        "피부*당겨",
+        "피부*긴장",
+        "피부*펴"
+      ]
+    },
+    {
+      "id": "inj.sharps",
+      "label": "손상성폐기물 용기",
+      "terms": [
+        "손상성폐기물",
+        "손상성 폐기물",
+        "손상성의료폐기물",
+        "손상성",
+        "sharps",
+        "샤프스",
+        "주사침*용기",
+        "주사침*통"
+      ]
+    },
+    {
+      "id": "inj.general-waste",
+      "label": "일반 의료 폐기물 용기",
+      "terms": [
+        "일반의료폐기물",
+        "일반 의료 폐기물",
+        "일반의료",
+        "일반*폐기물"
+      ],
+      "distinctFrom": [
+        "inj.sharps"
+      ]
+    },
+    {
+      "id": "inj.abnormal",
+      "label": "이상증상",
+      "terms": [
+        "이상증상",
+        "이상 증상",
+        "이상반응",
+        "이상 반응",
+        "이상이",
+        "이상한*증상",
+        "불편감"
+      ]
+    },
+    {
+      "id": "inj.greater-trochanter",
+      "label": "대전자",
+      "terms": [
+        "대전자",
+        "큰돌기",
+        "대퇴골*대전자",
+        "greater trochanter",
+        "greatertrochanter"
+      ]
+    },
+    {
+      "id": "inj.psis",
+      "label": "후상장골극",
+      "terms": [
+        "후상장골극",
+        "후상 장골극",
+        "위뒤엉덩뼈가시",
+        "psis",
+        "posterior superior iliac spine"
+      ]
+    },
+    {
+      "id": "inj.asis",
+      "label": "전상장골극",
+      "terms": [
+        "전상장골극",
+        "전상 장골극",
+        "위앞엉덩뼈가시",
+        "asis",
+        "anterior superior iliac spine"
+      ]
+    },
+    {
+      "id": "inj.iliac-crest",
+      "label": "장골능",
+      "terms": [
+        "장골능",
+        "장골 능",
+        "엉덩뼈능선",
+        "iliac crest",
+        "iliaccrest"
+      ]
+    },
+    {
+      "id": "inj.vastus-lateralis",
+      "label": "외측광근",
+      "terms": [
+        "외측광근",
+        "외측 광근",
+        "가쪽넓은근",
+        "vastus lateralis",
+        "vastuslateralis"
+      ]
+    },
+    {
+      "id": "inj.rectus-femoris",
+      "label": "대퇴직근",
+      "terms": [
+        "대퇴직근",
+        "대퇴 직근",
+        "넙다리곧은근",
+        "rectus femoris",
+        "rectusfemoris"
+      ]
+    },
+    {
+      "id": "inj.acromion",
+      "label": "견봉돌기",
+      "terms": [
+        "견봉돌기",
+        "견봉 돌기",
+        "견봉",
+        "어깨뼈봉우리",
+        "acromion"
+      ]
+    },
+    {
+      "id": "inj.finger-index",
+      "label": "둘째손가락(집게손가락)",
+      "terms": [
+        "집게손가락",
+        "집게 손가락",
+        "검지",
+        "둘째손가락",
+        "둘째 손가락",
+        "두번째 손가락",
+        "두 번째 손가락",
+        "시지"
+      ]
+    },
+    {
+      "id": "inj.finger-middle",
+      "label": "셋째손가락(가운데손가락)",
+      "terms": [
+        "가운데손가락",
+        "가운데 손가락",
+        "가운뎃손가락",
+        "중지",
+        "셋째손가락",
+        "셋째 손가락",
+        "세번째 손가락",
+        "세 번째 손가락"
+      ]
+    }
+  ]
+}

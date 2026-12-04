@@ -1,0 +1,622 @@
+{
+  "id": "transfusion",
+  "name": "수혈",
+  "durationMinutes": 10,
+  "durationScope": "학교 표제의 술기 시간; EMR/수기 별도 시간 포함 여부 미확인",
+  "checklist": [
+    {
+      "id": "transfusion:1",
+      "number": "1",
+      "order": 1,
+      "originalText": "수혈 처방을 확인한 후 수혈동의서를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:2",
+      "number": "2",
+      "order": 2,
+      "originalText": "혈액 불출 전 활력징후(체온, 맥박, 호흡, 혈압)를 체크한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:2-1",
+      "number": "2-1",
+      "order": 3,
+      "originalText": "(기관 지침에 따라 필요시) 혈액수령요청서에 수혈바코드를 부착한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "condition": "기관 지침에 따라 필요시"
+    },
+    {
+      "id": "transfusion:3",
+      "number": "3",
+      "order": 4,
+      "originalText": "혈액은행에서 수령해 온 혈액을 의료인 2인이 직접 적십자 혈액원 스티커와 병원의 혈액부착 스티커에 기재된 대상자 이름, 성별, 나이, 등록번호, 혈액제제, 혈액고유번호, 혈액형, 불출시간(혈액 불출 후 30분 이내 수혈), irradiation유무, 교차검사 결과, 유통기한, 혈액의 상태(공기방울, 혼탁도, 색깔 이상 등)를 확인하고 Chart 또는 EMR의 확인란에 서명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:4",
+      "number": "4",
+      "order": 5,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "transfusion:5",
+      "number": "5",
+      "order": 6,
+      "originalText": "혈액과 수혈세트, 알코올솜, 트레이, 곡반, 일회용 장갑, 청진기, 체온계, 혈압기를 준비한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:6",
+      "number": "6",
+      "order": 7,
+      "originalText": "담당 간호사와 담당의사(의료인 2인)가 함께 대상자에게 가서 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:7",
+      "number": "7",
+      "order": 8,
+      "originalText": "손 소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "transfusion:8",
+      "number": "8",
+      "order": 9,
+      "originalText": "대상자의 이름, 등록번호, 혈액형 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 혈액백을 대조하여 대상자를 확인한다. (의료인 2인이 직접 실시) 단, 무의식 대상자의 경우 환자확인팔찌와 혈액백을 통해 대상자를 확인한다. ※ 일치하지 않으면 EMR 확인 후 혈액은행에 혈액형검사를 재확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:9",
+      "number": "9",
+      "order": 10,
+      "originalText": "대상자에게 수혈 필요성을 설명한 후 그동안 수혈경험 및 부작용 경험 유무를 확인하며, 수혈의 목적, 효과, 방법, 부작용에 대해 설명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:10",
+      "number": "10",
+      "order": 11,
+      "originalText": "수혈 전 대상자 상태를 확인한다. 1) 활력징후를 체크하고, 주입중인 수액을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:11",
+      "number": "11",
+      "order": 12,
+      "originalText": "2) 피부상태를 확인하고, 가려움증 유무 등을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:12",
+      "number": "12",
+      "order": 13,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "transfusion:13",
+      "number": "13",
+      "order": 14,
+      "originalText": "장갑을 착용한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:14",
+      "number": "14",
+      "order": 15,
+      "originalText": "수혈세트와 혈액백을 연결한다. 1) 수혈세트를 꺼내어 조절기(clamp)를 완전히 잠근다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:15",
+      "number": "15",
+      "order": 16,
+      "originalText": "2) Puncture가 되지 않도록 삽입침을 혈액백에 정확하게 삽입한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:16",
+      "number": "16",
+      "order": 17,
+      "originalText": "수혈세트의 공기를 제거한다. 1) Drip chamber에 2/3-3/4 이상 혈액을 채운다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:17",
+      "number": "17",
+      "order": 18,
+      "originalText": "2) 수혈세트의 clamp를 열고 공기를 완전히 제거한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:18",
+      "number": "18",
+      "order": 19,
+      "originalText": "수혈세트와 3-way stopcock을 연결한다. 1) 생리식염수 주입 line에 있는 3-way stopcock 보호덮개를 열고 알코올 솜으로 연결부위를 소독한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_15.webp",
+        "page": 61
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:19",
+      "number": "19",
+      "order": 20,
+      "originalText": "2) 수혈세트를 연결한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:20",
+      "number": "20",
+      "order": 21,
+      "originalText": "3) 3-way의 조절기를 돌려서 수혈제제가 주입되도록 하고, 수액제제가 연결되어 있는 라인은 다른 수액이 주입되지 않도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:21",
+      "number": "21",
+      "order": 22,
+      "originalText": "수혈 시작 및 주입속도를 조절한다. 1) 수혈세트 조절기(clamp)를 열어서 수혈을 시작하고 잘 들어가는지, 팔이 붓지 않는지를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:22",
+      "number": "22",
+      "order": 23,
+      "originalText": "2) 첫 15분 동안 15~20gtts/min으로 주입속도를 맞춘다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:23",
+      "number": "23",
+      "order": 24,
+      "originalText": "장갑을 벗은 후, 손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "transfusion:24",
+      "number": "24",
+      "order": 25,
+      "originalText": "수혈 직후 15분간 주의 깊게 관찰하고, 다음사항을 대상자에게 설명한다. 1) 주사부위에 부종, 통증이 있거나, 혈액이 잘 들어가지 않거나, 오심/구토, 피부 가려움, 발적, 발열, 오한이 생기면 바로 이야기할 것 2) 혈액제재에 따른 주입시간 3) 수혈 시작 후 15분에 활력징후를 측정할 것",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:25",
+      "number": "25",
+      "order": 26,
+      "originalText": "사용한 물품을 정리한다. (주사바늘은 손상성 폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "transfusion:26",
+      "number": "26",
+      "order": 27,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "transfusion:27",
+      "number": "27",
+      "order": 28,
+      "originalText": "Chart 또는 EMR에 기록한다. (혈액제제의 종류, 혈액형, irradiation 유무, 수혈 양, 주입 시작시간과 주입속도, 수혈 전·중·후 활력징후, 수혈 부작용 발생 유무)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_16.webp",
+        "page": 62
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "emr_record"
+    }
+  ],
+  "po1KnowledgeTopics": [
+    "수혈 부작용 및 대처방법"
+  ],
+  "notes": [
+    "2-1은 기관 지침에 따라 필요시 수행. p62 페이지 번호 화면 밖으로 연속 페이지 추정.",
+    "수혈 전·중·후 기록은 각 실제 관찰 결과에 한해 작성."
+  ],
+  "numberedMainItemCount": 27,
+  "actualChecklistRowCount": 28,
+  "sourceImages": [
+    "KakaoTalk_20261204_024709784_15.webp",
+    "KakaoTalk_20261204_024709784_16.webp",
+    "KakaoTalk_20261204_024709784_17.webp"
+  ],
+  "writtenTopicIds": [
+    "stopcock",
+    "transfusion-hemolytic",
+    "transfusion-febrile",
+    "transfusion-allergic"
+  ]
+}

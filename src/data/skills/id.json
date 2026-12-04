@@ -1,0 +1,640 @@
+{
+  "id": "id",
+  "name": "피내주사",
+  "durationMinutes": 10,
+  "durationScope": "학교 표제의 술기 시간; EMR/수기 별도 시간 포함 여부 미확인",
+  "checklist": [
+    {
+      "id": "id:1",
+      "number": "1",
+      "order": 1,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "id:2",
+      "number": "2",
+      "order": 2,
+      "originalText": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:3",
+      "number": "3",
+      "order": 3,
+      "originalText": "주사기로 주사용 증류수(또는 생리식염수) 5ml를 앰플에서 빼낸다. (바이알에 1g의 약물이 들어있는 경우를 기준으로 한다)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:4",
+      "number": "4",
+      "order": 4,
+      "originalText": "약물이 든 바이알의 고무마개를 알코올 솜으로 닦는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:5",
+      "number": "5",
+      "order": 5,
+      "originalText": "바이알에 증류수(또는 생리식염수) 5mL를 멸균적으로 주입한다.(1000mg/5mL) (200mg/mL, ※참고 0.5g/V-2.5mL, 1g/V-5mL, 2g/V-10mL mix)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:6",
+      "number": "6",
+      "order": 6,
+      "originalText": "바이알에 들어있는 분말이 완전히 녹을 때까지 기포가 생기지 않게 조심스럽게 바이알을 흔든다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:7",
+      "number": "7",
+      "order": 7,
+      "originalText": "바이알의 고무마개를 알코올솜으로 다시 닦는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:8",
+      "number": "8",
+      "order": 8,
+      "originalText": "1mL 주사기로 바이알에서 0.1mL의 약물을 빼내 총량 1mL로 희석한다. (20mg/mL)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:9",
+      "number": "9",
+      "order": 9,
+      "originalText": "주사기 약물 중 0.9mL는 버리고 나머지 0.1mL를 다시 총량 1mL로 희석한다. (2mg/mL)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:10",
+      "number": "10",
+      "order": 10,
+      "originalText": "트레이에 투약카드 라벨을 붙인 약물이 든 주사기, 알코올 솜을 준비한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:11",
+      "number": "11",
+      "order": 11,
+      "originalText": "대상자에게 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:12",
+      "number": "12",
+      "order": 12,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "id:13",
+      "number": "13",
+      "order": 13,
+      "originalText": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:14",
+      "number": "14",
+      "order": 14,
+      "originalText": "피내주사 투약하는 목적과 절차를 설명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:15",
+      "number": "15",
+      "order": 15,
+      "originalText": "적절한 피내주사 부위를 선택하고(전완의 내측면), 대상자의 팔을 침대 바닥면이나 침상 밑 탁자(over-bed table)의 바닥면 위에 바로 펴서 얹은 다음 편안한 자세로 있게 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:16",
+      "number": "16",
+      "order": 16,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "id:17",
+      "number": "17",
+      "order": 17,
+      "originalText": "주사 놓을 부위를 알코올 솜으로 안에서 바깥쪽으로 직경 5-8cm 정도 둥글게 닦은 다음 알코올이 마를 때까지 잠시 기다린다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:18",
+      "number": "18",
+      "order": 18,
+      "originalText": "한 손에 알코올 솜을 준비하고 주사부위 위쪽 또는 아래쪽 2-3cm 떨어진 부위의 피부를 팽팽하게 잡아당긴다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_10.webp",
+        "page": 54
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:19",
+      "number": "19",
+      "order": 19,
+      "originalText": "주사바늘의 사면이 위로 오도록 하여 주사기가 피부와 10~15°각도를 유지하도록 잡은 다음 표피 아래 진피층에 주사바늘의 사면이 들어갈 때까지 피내에 삽입한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:20",
+      "number": "20",
+      "order": 20,
+      "originalText": "바늘이 삽입되면 피부를 잡아당겼던 손으로 주사기의 내관을 밀어 약물을 주입하여 약 5-6mm(0.05ml) 정도의 낭포가 생길 때까지 약물을 서서히 주입한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:21",
+      "number": "21",
+      "order": 21,
+      "originalText": "주사바늘을 빼낸 후 주사바늘이 빠져나온 부위로 약물이 나와 물기가 생긴 경우는 마른 멸균 거즈 또는 알코올 솜으로 살짝 닦아낸다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:22",
+      "number": "22",
+      "order": 22,
+      "originalText": "작은 낭포의 둘레를 볼펜으로 동그랗게 표시한 다음, 주사약명, 투여시간을 적는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:23",
+      "number": "23",
+      "order": 23,
+      "originalText": "주사부위는 마사지 하지 않는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:24",
+      "number": "24",
+      "order": 24,
+      "originalText": "대상자를 편안하게 해준다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:25",
+      "number": "25",
+      "order": 25,
+      "originalText": "손소독제로 손위생을 시행한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "id:26",
+      "number": "26",
+      "order": 26,
+      "originalText": "사용한 물품을 정리한다. (주사바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "id:27",
+      "number": "27",
+      "order": 27,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "id:28",
+      "number": "28",
+      "order": 28,
+      "originalText": "15분 후 발적, 팽진 생성, 소양증, 수포의 크기증가 등을 확인한다. ※ 참고: 결과 판독시 의양성으로 나온 경우 1mL 주사기에 생리식염수를 준비하여 위의 주사 부위의 3~4cm 떨어진 옆 또는 반대쪽 팔의 대칭 부위에 같은 양을 대조액으로(0.02~0.05mL) 피내주사 하여 음성 대조군을 만들어 비교한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "condition": "의양성일 때 참고 절차 적용"
+    },
+    {
+      "id": "id:29",
+      "number": "29",
+      "order": 29,
+      "originalText": "투약카드를 보면서 Chart 또는 EMR에 기록한다. (대상자명, 약명, 경로, 시간, 서명, 피부반응결과: 양성 혹은 음성, 필요시 투약목적, 주사부위, 대상자의 반응, 투약못한 이유, 결과)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_11.webp",
+        "page": 55
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "emr_record"
+    }
+  ],
+  "po1KnowledgeTopics": null,
+  "notes": [
+    "p55는 페이지 번호 화면 밖, 연속 페이지로 추정. PO1/PO5 페이지 미제공.",
+    "29번 EMR 원문에는 용량이 별도로 나열되지 않으며 결과가 중복 기재됨. 그대로 유지.",
+    "희석법과 판독 수치는 학교 자료의 특정 시험 절차로만 보존하며 실제 약물별 지침 확인 필요."
+  ],
+  "numberedMainItemCount": 29,
+  "actualChecklistRowCount": 29,
+  "sourceImages": [
+    "KakaoTalk_20261204_024709784_10.webp",
+    "KakaoTalk_20261204_024709784_11.webp"
+  ],
+  "writtenTopicIds": [
+    "rights6",
+    "id-equipment",
+    "id-sites",
+    "id-contra",
+    "id-reading",
+    "id-reading-time"
+  ]
+}

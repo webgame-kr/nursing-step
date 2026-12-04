@@ -1,0 +1,821 @@
+{
+  "id": "iv",
+  "name": "정맥주사 (주입펌프 사용 포함)",
+  "durationMinutes": 15,
+  "durationScope": "학교 표제의 술기 시간; EMR/수기 별도 시간 포함 여부 미확인",
+  "checklist": [
+    {
+      "id": "iv:1",
+      "number": "1",
+      "order": 1,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "iv:2",
+      "number": "2",
+      "order": 2,
+      "originalText": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 투약카드와 대조하여 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:3",
+      "number": "3",
+      "order": 3,
+      "originalText": "투약처방을 보고 수액의 유효일자, 이물질 유무 등을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:4",
+      "number": "4",
+      "order": 4,
+      "originalText": "정확한 수액, 수액 주입에 필요한 물품을 준비한다. : 수액백, 수액백 부착용 라벨, 수액세트, 혈관 카테터(Vinca®), 수액걸대(IV pole), 지혈대(Tourniquet), 투명 필름 드레싱(Tegaderm®), 알코올 솜 또는 클로르헥시딘, 곡반(puspan), Infusion pump (혹은 syringe pump), 투약카트 또는 쟁반(Tray)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:5",
+      "number": "5",
+      "order": 5,
+      "originalText": "수액백에 날짜, 호실, 병원번호, 대상자 이름, 수액명, 혼합약물, 용량, 주입속도 등이 적혀 있는 라벨을 부착하고 서명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:6",
+      "number": "6",
+      "order": 6,
+      "originalText": "수액과 수액세트를 연결한다. 1) 수액세트 조절기(clamp)를 잠그고, 수액의 고무마개를 알코올솜으로 닦은 후, 삽입침(spike)을 무균적으로 꽂아 점적통(drip chamber)에 표시된 눈금(1/2~2/3)까지 수액을 채운다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:7",
+      "number": "7",
+      "order": 7,
+      "originalText": "2) 수액걸대(IV pole)에 걸고 수액을 통과시켜 세트 안에 공기를 빼낸 다음 조절기(clamp)를 잠근다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:8",
+      "number": "8",
+      "order": 8,
+      "originalText": "Infusion pump의 전원을 켠 후 ‘ON’을 켜서 작동을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:9",
+      "number": "9",
+      "order": 9,
+      "originalText": "IV pole에 Infusion pump가 떨어지지 않게 꽉 조여 고정(또는 고정되어 있음을 확인)한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:10",
+      "number": "10",
+      "order": 10,
+      "originalText": "준비한 물품을 가지고 대상자에게 가서 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:11",
+      "number": "11",
+      "order": 11,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "iv:12",
+      "number": "12",
+      "order": 12,
+      "originalText": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 투약카드를 대조하여 대상자를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:13",
+      "number": "13",
+      "order": 13,
+      "originalText": "정맥주사 투약 및 주입펌프 사용 목적과 절차를 설명한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:14",
+      "number": "14",
+      "order": 14,
+      "originalText": "Infusion pump 전원을 연결하고 ‘ON’을 켜 둔다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:15",
+      "number": "15",
+      "order": 15,
+      "originalText": "수액세트의 끝을 대상자에게 주사할 부위 가까이 둔다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_12.webp",
+        "page": 57
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:16",
+      "number": "16",
+      "order": 16,
+      "originalText": "대상자에게 편안한 자세를 취하도록 하고 팔을 심장보다 낮게 위치하도록 한 다음 정맥의 상태를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:17",
+      "number": "17",
+      "order": 17,
+      "originalText": "주사할 부위보다 12-15cm 위를 지혈대로 묶고, 삽입할 카테터의 길이보다 정맥이 곧고 길게 두드러진 부위를 주사부위로 선정한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:18",
+      "number": "18",
+      "order": 18,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "iv:19",
+      "number": "19",
+      "order": 19,
+      "originalText": "천자할 정맥을 정하고 나면 알코올솜으로 주사 부위를 중심에서 가장자리로 직경 5-8cm의 원을 그리며 적어도 30초간 닦는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:20",
+      "number": "20",
+      "order": 20,
+      "originalText": "소독제로 소독한 후 완전히 건조한 후 접근하며 멸균 장갑을 착용하지 않으면 삽입 부위를 만져서는 안 된다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:21",
+      "number": "21",
+      "order": 21,
+      "originalText": "정맥천자 할 부위의 위쪽이나 아래쪽으로 2-3cm 떨어진 부분의 피부를 한손 엄지손가락으로 팽팽히 잡아당긴 다음 다른 손으로 카테터의 사면이 위로 오도록 하여 15-30° 각도로 혈류방향을 따라 정맥내로 삽입한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:22",
+      "number": "22",
+      "order": 22,
+      "originalText": "카테터 내로 혈액이 역류되면 카테터의 중심부를 잡고 카테터의 삽입 각도를 약간 낮추면서 카테터를 혈관으로 진입시키면서 카테터 길이만큼 탐침을 조금씩 빼낸다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:23",
+      "number": "23",
+      "order": 23,
+      "originalText": "카테터가 완전히 삽입된 후 바늘 아래에 알코올 솜을 받치고, 카테터를 잡지 않은 손으로 지혈대를 풀어준다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:24",
+      "number": "24",
+      "order": 24,
+      "originalText": "한 손으로 삽입된 카테터 삽입 부위 위쪽(카테터 삽입 길이만큼)을 눌러주어 혈액이 카테터를 통해 흘러내리지 않도록 하면서 다른 손으로 탐침을 재빨리 제거한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:25",
+      "number": "25",
+      "order": 25,
+      "originalText": "한 손은 카테터 삽입 부위 위쪽(카테터 삽입 길이만큼)을 눌러주며 다른 한 손은 수액세트의 튜브를 잡아서 카테터의 중심부와 연결하여 혈액이 카테터를 통해 흘러내리지 않도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:26",
+      "number": "26",
+      "order": 26,
+      "originalText": "한 손으로 카테터를 고정하듯 잡으면서 다른 손으로는 수액세트의 조절기를 풀어 수액의 주입을 확인한 후 수액세트를 잠근다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:27",
+      "number": "27",
+      "order": 27,
+      "originalText": "부종, 통증 등 침윤 증상이 있는지 카테터 삽입 부위의 조직을 관찰한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:28",
+      "number": "28",
+      "order": 28,
+      "originalText": "카테터에서 손을 떼어도 카테터 삽입 부분이 꺾이지 않도록 수액 주입관을 안정적 위치에 놓은 후 카테터 삽입 부위가 보이도록 필름 드레싱으로 고정하고 개방성을 한 번 더 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:29",
+      "number": "29",
+      "order": 29,
+      "originalText": "필름드레싱 위에 삽입날짜, 시간, 바늘의 크기, 간호사 서명을 쓴다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:30",
+      "number": "30",
+      "order": 30,
+      "originalText": "Infusion pump에 수액 세트를 꺾이지 않도록 장착한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:31",
+      "number": "31",
+      "order": 31,
+      "originalText": "처방을 정확하게 확인하여 시간당 주입량을 설정한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:32",
+      "number": "32",
+      "order": 32,
+      "originalText": "수액 세트의 clamp를 연다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:33",
+      "number": "33",
+      "order": 33,
+      "originalText": "‘시작’ 버튼을 눌러 수액 속도 설정 다시 확인(특히 소수점 확인)한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:34",
+      "number": "34",
+      "order": 34,
+      "originalText": "대상자의 안위(주사 부위의 통증, 부종, 발적 등)를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_13.webp",
+        "page": 58
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:35",
+      "number": "35",
+      "order": 35,
+      "originalText": "주사부위 통증, 부종 등 문제가 있거나 알람이 울리면 즉각 알리도록 대상자 또는 보호자에게 교육한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:36",
+      "number": "36",
+      "order": 36,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "iv:37",
+      "number": "37",
+      "order": 37,
+      "originalText": "사용한 물품을 정리한다. (주사 바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용 용기에 버리고 사용했던 알코올 솜과 주사기는 일반 의료 폐기물 전용 용기에 버린다)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "iv:38",
+      "number": "38",
+      "order": 38,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "iv:39",
+      "number": "39",
+      "order": 39,
+      "originalText": "EMR에 기록한다. (대상자명, 약명, 용량, 경로, 바늘 크기, 주입속도, 시간, 서명, 투여목적, 주사부위, 대상자의 반응, 투약 못한 이유)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_14.webp",
+        "page": 59
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "emr_record"
+    }
+  ],
+  "po1KnowledgeTopics": [
+    "분당 방울 수 계산 공식",
+    "정맥주사 부작용"
+  ],
+  "notes": [
+    "제목 상단 잘림: 정맥주사 (주입펌프 사용 포함)는 편의상 부여한 이름. p58~59 페이지 번호는 연속 페이지 추정.",
+    "사진에서 infusion pump 중심 절차 확인; 별도 syringe pump 조작 절차는 확인되지 않음."
+  ],
+  "numberedMainItemCount": 39,
+  "actualChecklistRowCount": 39,
+  "sourceImages": [
+    "KakaoTalk_20261204_024709784_12.webp",
+    "KakaoTalk_20261204_024709784_13.webp",
+    "KakaoTalk_20261204_024709784_14.webp"
+  ],
+  "writtenTopicIds": [
+    "rights6",
+    "iv-sites",
+    "iv-rate",
+    "iv-complications",
+    "stopcock"
+  ]
+}

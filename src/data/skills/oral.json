@@ -1,0 +1,646 @@
+{
+  "id": "oral",
+  "name": "경구투약",
+  "durationMinutes": 7,
+  "durationScope": "학교 표제의 술기 시간; EMR/수기 별도 시간 포함 여부 미확인",
+  "checklist": [
+    {
+      "id": "oral:1",
+      "number": "1",
+      "order": 1,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "oral:2",
+      "number": "2",
+      "order": 2,
+      "originalText": "투약카드(또는 약 카드 판)에서 대상자의 약물이 들어 있는 약을 꺼내어 투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:3-1",
+      "number": "3-1",
+      "order": 3,
+      "originalText": "알약: 약을 찾아서 투약카드와 대조한다. 1) 약통이나 약병을 약장에서 꺼낼 때 용기표지에 쓰여 있는 내용이 투약카드에 쓰여 있는 내용과 일치하는지 본다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-tablet",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:3-2",
+      "number": "3-2",
+      "order": 4,
+      "originalText": "2) 용기표지를 다시 확인하고 병이나 통에서 정확한 양의 약을 약 수저로 꺼내어 약포지에 싼다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-tablet",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:3-3",
+      "number": "3-3",
+      "order": 5,
+      "originalText": "3) 약을 투약카드와 같이 투약쟁반에 놓는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-tablet",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:3-4",
+      "number": "3-4",
+      "order": 6,
+      "originalText": "4) 병이나 통을 약장에 넣을 때 투약카드와 다시 대조한다. (병실번호와 침상번호, 대상자명, 처방번호)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-tablet",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-1",
+      "number": "4-1",
+      "order": 7,
+      "originalText": "물약: 1) 병을 약장에서 꺼낼 때 약병의 표지에 쓰여 있는 내용을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-2",
+      "number": "4-2",
+      "order": 8,
+      "originalText": "2) 약을 따르기 전에 다시 약병의 표지를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-3",
+      "number": "4-3",
+      "order": 9,
+      "originalText": "3) 밑에 가라앉은 약이 잘 섞이도록 병을 흔든다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-4",
+      "number": "4-4",
+      "order": 10,
+      "originalText": "4) 약 잔 눈금을 눈높이로 하고 약병 라벨을 위로 하여 정확한 양을 따른다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-5",
+      "number": "4-5",
+      "order": 11,
+      "originalText": "5) 약 잔을 투약카드와 함께 투약쟁반에 놓는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-6",
+      "number": "4-6",
+      "order": 12,
+      "originalText": "6) 약병에 약이 흐른 자국은 휴지나 깨끗한 거즈로 닦는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:4-7",
+      "number": "4-7",
+      "order": 13,
+      "originalText": "7) 약병의 표지를 다시 확인하고 약을 약장에 넣는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "branchGroup": "oral-liquid",
+      "branchActivation": "scenario_dependent_review_required"
+    },
+    {
+      "id": "oral:5",
+      "number": "5",
+      "order": 14,
+      "originalText": "약을 차린 트레이를 대상자에게 가지고 가서 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:6",
+      "number": "6",
+      "order": 15,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "oral:7",
+      "number": "7",
+      "order": 16,
+      "originalText": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:8",
+      "number": "8",
+      "order": 17,
+      "originalText": "환자에게 약(약 종류, 투여 목적, 부작용)에 대하여 설명한 다음 약물에 대한 의문사항이 있으면 질문하도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:9",
+      "number": "9",
+      "order": 18,
+      "originalText": "대상자가 약을 먹을 수 있도록 앉거나 파울러씨 체위를 취하도록 하되 앉는 것이 금기라면 측위를 취하도록 돕는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:10",
+      "number": "10",
+      "order": 19,
+      "originalText": "흘리지 않도록 휴지나 수건을 대준다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784.webp",
+        "page": 31
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:11",
+      "number": "11",
+      "order": 20,
+      "originalText": "연하곤란이 있는지 확인하기 위해 침을 삼켜보거나 물을 한 모금 마셔보도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:12",
+      "number": "12",
+      "order": 21,
+      "originalText": "알약은 한꺼번에 복용하지 말고, 입 속에 부드럽게 넣어주고 한 번에 한 알씩 복용하도록 돕는다. 알약 복용 후에 물약을 복용하도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:13",
+      "number": "13",
+      "order": 22,
+      "originalText": "약물을 다 삼킬 때까지 대상자 옆에 있으면서, 약물복용 여부를 확인하기가 어려우면 대상자에게 말을 시켜보거나 입을 벌려보도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:14",
+      "number": "14",
+      "order": 23,
+      "originalText": "대상자에게 약을 준 후에 투약카드를 쟁반 한 쪽 옆에 뒤집어 놓고 빈 약잔을 쟁반 한 쪽 옆에 놓는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:15",
+      "number": "15",
+      "order": 24,
+      "originalText": "투약 후에는 대상자가 편안한 체위를 취하도록 도와준다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:16",
+      "number": "16",
+      "order": 25,
+      "originalText": "손소독제로 손위생을 시행한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "oral:17",
+      "number": "17",
+      "order": 26,
+      "originalText": "사용한 물품을 정리한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "oral:18",
+      "number": "18",
+      "order": 27,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "oral:19",
+      "number": "19",
+      "order": 28,
+      "originalText": "약을 준 것을 투약카드를 보면서 chart 또는 EMR에 기록한다. (대상자명, 약명, 용량, 경로, 시간, 서명, 필요 시 투약목적, 대상자의 반응, 투약 못한 이유)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "emr_record"
+    },
+    {
+      "id": "oral:20",
+      "number": "20",
+      "order": 29,
+      "originalText": "투약 종료한 카드는 환자이름을 확인 후 투약카드의 약칸에 약카드를 넣는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_01.webp",
+        "page": 32
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    }
+  ],
+  "po1KnowledgeTopics": [
+    "경구투약 시 교육 내용 및 주의사항",
+    "경구투약 금기"
+  ],
+  "notes": [
+    "3-1~3-4 알약, 4-1~4-7 물약. 처방에 따른 분기 여부는 시험 지시 확인. 전체 원문 학습에서는 모두 표시."
+  ],
+  "numberedMainItemCount": 20,
+  "actualChecklistRowCount": 29,
+  "sourceImages": [
+    "KakaoTalk_20261204_024709784.webp",
+    "KakaoTalk_20261204_024709784_01.webp"
+  ],
+  "writtenTopicIds": [
+    "rights6",
+    "oral-education",
+    "oral-contra"
+  ]
+}

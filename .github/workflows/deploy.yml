@@ -1,0 +1,67 @@
+# GitHub Pages 배포. 데이터 검증·채점 규칙 검증·타입 검사·단위 테스트·빌드가 모두 통과해야 배포한다.
+# 학교 자료 재배포 허락은 2026-12-04 사용자가 확인했다(docs/DEPLOYMENT_GUIDE.md).
+# 저장소 Settings → Pages → Source 를 "GitHub Actions"로 두어야 한다.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: 데이터 검증
+        run: npm run validate:data
+
+      - name: 채점 규칙 검증
+        run: npm run validate:grading
+
+      - name: 타입 검사
+        run: npm run typecheck
+
+      - name: 단위 테스트
+        run: npm test
+
+      - name: 프로덕션 빌드
+        run: npm run build
+        env:
+          VITE_BASE: /nursing-step/
+
+      - name: 배포 대상 검사
+        run: npm run check:dist
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,568 @@
+{
+  "id": "im",
+  "name": "근육주사",
+  "durationMinutes": 7,
+  "durationScope": "학교 표제의 술기 시간; EMR/수기 별도 시간 포함 여부 미확인",
+  "checklist": [
+    {
+      "id": "im:1",
+      "number": "1",
+      "order": 1,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "im:2",
+      "number": "2",
+      "order": 2,
+      "originalText": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:3",
+      "number": "3",
+      "order": 3,
+      "originalText": "트레이에 투약카드와 약, 알코올 솜을 준비한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:4",
+      "number": "4",
+      "order": 4,
+      "originalText": "근육주사에 필요한 약물과 용량을 정확한 절차로 주사기에 준비한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:5",
+      "number": "5",
+      "order": 5,
+      "originalText": "준비한 물품을 가지고 대상자에게 가서 간호사 자신을 소개한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:6",
+      "number": "6",
+      "order": 6,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "im:7",
+      "number": "7",
+      "order": 7,
+      "originalText": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:8",
+      "number": "8",
+      "order": 8,
+      "originalText": "약물의 투여 목적과 절차, 약물의 작용 및 유의사항에 대해 설명한 다음 의문사항이 있으면 질문하도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:9",
+      "number": "9",
+      "order": 9,
+      "originalText": "프라이버시를 유지하며 대상자에게 편안한 체위를 취해주고, 주사부위(배둔근, 측둔근, 외측광근 등)를 노출시킨다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:10",
+      "number": "10",
+      "order": 10,
+      "originalText": "대상자의 상태와 약물 용량에 따라 적합한 주사부위를 다음 중 선택한다. ※ 해부학적 지점을 설명하면서 부위를 찾는다. ① 둔부의 배면 부위: 엎드려 누운 자세에서 엄지발가락을 안쪽으로 모으고 둔부를 노출시킨 다음 대전자와 후상장골극을 연결한 사선의 상외측이나 장골능에서 5cm 아래, 또는 둔부를 4등분한 상외측부위. ② 둔부의 복면 부위: 왼쪽 측위로 누워 오른쪽 무릎을 구부린 자세에서 둔부를 노출시킨 다음 간호사의 왼손 손바닥을 대상자의 오른쪽 대전자 위에, 집게손가락은 전상장골극(anterior superior iliac spine) 위에 올려놓고 가운데 손가락은 장골능을 따라 가능한 한 넓게 벌려서 둘째 손가락과 셋째 손가락사이의 공간. ③ 대퇴 부위: 앉거나 누운 자세에서 대퇴 부위를 노출시킨 다음 외측광근을 3등분한 가운데 부분, 또는 대퇴직근 부위. ④ 삼각근 중앙 부위: 앉거나 선 자세 또는 측위에서 어깨를 노출시킨 다음 상박의 외측, 견봉돌기에서 5cm 아래 부위.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure",
+      "condition": "제시된 주사부위 중 선택; 모든 부위 암기는 별도 학습"
+    },
+    {
+      "id": "im:11",
+      "number": "11",
+      "order": 11,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "im:12",
+      "number": "12",
+      "order": 12,
+      "originalText": "주사부위를 알코올솜으로 닦는다. (5cm 정도 부위를 안에서 밖으로 직경 5-8cm 정도 원을 그리면서 닦는다)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_02.webp",
+        "page": 44
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:13",
+      "number": "13",
+      "order": 13,
+      "originalText": "알코올이 마른 후 오른(왼)손으로 주사기를 집어 올려 주사바늘 뚜껑을 제거하고 왼(오른)쪽 첫째손가락과 둘째손가락으로 주사할 부위 피부를 팽팽하게 눌러 잡는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:14",
+      "number": "14",
+      "order": 14,
+      "originalText": "주사바늘(주로 23G)을 90°각도로 빠른 동작으로 피부 속으로 삽입한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:15",
+      "number": "15",
+      "order": 15,
+      "originalText": "피부를 잡았던 손의 엄지와 집게손가락으로 주사기 hub을 붙잡고 다른 손으로 주사기 내관을 약간 뒤로 당겨 혈액이 나오는지를 본다(만일 혈액이 나오면 바늘을 빼서 다시 준비하여 다른 부위에 주사를 놓아야 한다).",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:16",
+      "number": "16",
+      "order": 16,
+      "originalText": "주사기로 혈액이 나오지 않는다면 내관을 당겼던 손의 엄지손가락으로 내관을 밀어 약물을 천천히 조직 속으로 주사한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:17",
+      "number": "17",
+      "order": 17,
+      "originalText": "약물을 다 주입하면 알코올 솜으로 주사부위를 누르면서 삽입할 때와 같은 각도로 신속하게 주사바늘을 빼서 주사기를 트레이에 놓는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:18",
+      "number": "18",
+      "order": 18,
+      "originalText": "주사 놓은 부위에 알코올 솜을 대고 가볍게 문질러 준다. (주사바늘 제거 후 출혈이 있을 때는 주사부위를 1~2분 정도 압박한다.)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:19",
+      "number": "19",
+      "order": 19,
+      "originalText": "대상자의 환의를 입힌 후 자세를 편안하게 해준다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:20",
+      "number": "20",
+      "order": 20,
+      "originalText": "기대효과와 부작용을 설명해주고 이상증상이 생기면 알리도록 한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:21",
+      "number": "21",
+      "order": 21,
+      "originalText": "커튼(스크린)을 걷는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:22",
+      "number": "22",
+      "order": 22,
+      "originalText": "손소독제로 손위생을 실시한다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "손소독제로 손위생",
+            "acceptedExpressions": [
+              "손소독",
+              "손소독제",
+              "손 소독제",
+              "알코올 손소독"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손소독하지 않는다",
+          "손위생을 하지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_rub"
+    },
+    {
+      "id": "im:23",
+      "number": "23",
+      "order": 23,
+      "originalText": "사용한 물품을 정리한다. (주사바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "procedure"
+    },
+    {
+      "id": "im:24",
+      "number": "24",
+      "order": 24,
+      "originalText": "물과 비누로 손을 씻는다.",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "draft_rule",
+        "requiredConcepts": [
+          {
+            "label": "물",
+            "acceptedExpressions": [
+              "물",
+              "흐르는 물"
+            ]
+          },
+          {
+            "label": "비누",
+            "acceptedExpressions": [
+              "비누"
+            ]
+          },
+          {
+            "label": "손씻기",
+            "acceptedExpressions": [
+              "손을 씻",
+              "손씻",
+              "손 위생",
+              "손위생"
+            ]
+          }
+        ],
+        "numericConstraints": [],
+        "contradictions": [
+          "손을 씻지 않는다"
+        ]
+      },
+      "type": "hand_hygiene_wash"
+    },
+    {
+      "id": "im:25",
+      "number": "25",
+      "order": 25,
+      "originalText": "투약카드를 보면서 Chart 또는 EMR에 기록한다. (대상자명, 약명, 용량, 경로, 시간, 서명, 필요시 투약목적, 주사부위, 대상자의 반응, 투약 못한 이유)",
+      "source": {
+        "image": "KakaoTalk_20261204_024709784_03.webp",
+        "page": 45
+      },
+      "verificationStatus": "transcribed_from_photo",
+      "grading": {
+        "status": "requires_concept_rule_authoring",
+        "requiredConcepts": [],
+        "numericConstraints": [],
+        "contradictions": []
+      },
+      "type": "emr_record"
+    }
+  ],
+  "po1KnowledgeTopics": [
+    "근육주사가 가능한 부위 및 자세",
+    "근육주사 금기"
+  ],
+  "notes": [
+    "10번은 4가지 부위 중 선택하는 항목으로, 실제 시험 시나리오에 맞춰 채점. 흡인·마사지 등은 실제 임상에서 약물과 기관 지침에 따라 달라짐."
+  ],
+  "numberedMainItemCount": 25,
+  "actualChecklistRowCount": 25,
+  "sourceImages": [
+    "KakaoTalk_20261204_024709784_02.webp",
+    "KakaoTalk_20261204_024709784_03.webp",
+    "KakaoTalk_20261204_024709784_04.webp"
+  ],
+  "writtenTopicIds": [
+    "rights6",
+    "im-equipment",
+    "im-sites",
+    "im-contra"
+  ]
+}

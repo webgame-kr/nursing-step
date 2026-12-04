@@ -1,0 +1,1730 @@
+{
+  "iv:2": {
+    "requiredConcepts": [
+      {
+        "label": "투약처방",
+        "acceptedExpressions": [
+          "투약처방",
+          "처방"
+        ]
+      },
+      {
+        "label": "투약원칙(5 rights)",
+        "acceptedExpressions": [
+          "투약원칙",
+          "5rights",
+          "5right",
+          "5가지원칙",
+          "5원칙"
+        ]
+      },
+      {
+        "label": "투약카드와 대조",
+        "acceptedExpressions": [
+          "투약카드와대조",
+          "투약카드*대조",
+          "대조*투약카드",
+          "약카드*대조",
+          "투약카드*비교"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "괄호 안 5 rights 구성(등록번호·대상자명·약명·용량·투여경로·시간 등)은 \"등\"으로 열거된 예시라 개별 필수로 두지 않음. 개별 요구 여부 교수 확인 필요."
+  },
+  "iv:3": {
+    "requiredConcepts": [
+      {
+        "label": "투약처방",
+        "acceptedExpressions": [
+          "투약처방",
+          "처방"
+        ]
+      },
+      {
+        "label": "수액의 유효일자",
+        "acceptedExpressions": [
+          "유효일자",
+          "유효기간",
+          "유효기한",
+          "유통기한"
+        ]
+      },
+      {
+        "label": "이물질 유무",
+        "acceptedExpressions": [
+          "이물질"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:4": {
+    "requiredConcepts": [
+      {
+        "label": "수액백",
+        "acceptedExpressions": [
+          "수액백",
+          "수액bag",
+          "수액팩"
+        ]
+      },
+      {
+        "label": "수액백 부착용 라벨",
+        "acceptedExpressions": [
+          "라벨",
+          "레이블",
+          "label"
+        ]
+      },
+      {
+        "label": "수액세트",
+        "acceptedExpressions": [
+          "수액세트",
+          "수액set",
+          "ivset",
+          "수액 셋트"
+        ]
+      },
+      {
+        "label": "혈관 카테터",
+        "acceptedExpressions": [
+          "혈관카테터",
+          "카테터",
+          "vinca",
+          "정맥카테터"
+        ]
+      },
+      {
+        "label": "수액걸대(IV pole)",
+        "acceptedExpressions": [
+          "ivpole",
+          "수액걸대",
+          "폴대",
+          "iv 폴대"
+        ]
+      },
+      {
+        "label": "지혈대",
+        "acceptedExpressions": [
+          "지혈대",
+          "tourniquet",
+          "토니켓",
+          "토니켓"
+        ]
+      },
+      {
+        "label": "투명 필름 드레싱",
+        "acceptedExpressions": [
+          "필름드레싱",
+          "tegaderm",
+          "테가덤",
+          "투명드레싱"
+        ]
+      },
+      {
+        "label": "알코올 솜 또는 클로르헥시딘",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "클로르헥시딘",
+          "chlorhexidine"
+        ]
+      },
+      {
+        "label": "곡반",
+        "acceptedExpressions": [
+          "곡반",
+          "puspan",
+          "kidney basin"
+        ]
+      },
+      {
+        "label": "Infusion pump(혹은 syringe pump)",
+        "acceptedExpressions": [
+          "infusionpump",
+          "syringepump",
+          "주입펌프",
+          "인퓨전펌프",
+          "시린지펌프",
+          "실린지펌프"
+        ]
+      },
+      {
+        "label": "투약카트 또는 쟁반",
+        "acceptedExpressions": [
+          "투약카트",
+          "쟁반",
+          "tray",
+          "트레이"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문 물품 목록 11종을 모두 필수로 둠(정확한 수액 포함 여부는 \"수액백\"으로 대신 확인). 일부만 요구할지 교수 확인 필요."
+  },
+  "iv:5": {
+    "requiredConcepts": [
+      {
+        "label": "라벨 부착",
+        "acceptedExpressions": [
+          "라벨을부착",
+          "라벨*부착",
+          "라벨*붙",
+          "레이블*부착",
+          "레이블*붙"
+        ]
+      },
+      {
+        "label": "날짜",
+        "acceptedExpressions": [
+          "날짜",
+          "일자"
+        ]
+      },
+      {
+        "label": "호실",
+        "acceptedExpressions": [
+          "호실",
+          "병실",
+          "병실번호"
+        ]
+      },
+      {
+        "label": "병원번호",
+        "acceptedExpressions": [
+          "병원번호",
+          "등록번호"
+        ]
+      },
+      {
+        "label": "대상자 이름",
+        "acceptedExpressions": [
+          "대상자이름",
+          "대상자명",
+          "환자이름",
+          "환자명",
+          "이름"
+        ]
+      },
+      {
+        "label": "수액명",
+        "acceptedExpressions": [
+          "수액명",
+          "수액이름",
+          "수액종류"
+        ]
+      },
+      {
+        "label": "혼합약물",
+        "acceptedExpressions": [
+          "혼합약물",
+          "혼합약",
+          "첨가약물",
+          "혼합한약"
+        ]
+      },
+      {
+        "label": "용량",
+        "acceptedExpressions": [
+          "용량"
+        ]
+      },
+      {
+        "label": "주입속도",
+        "acceptedExpressions": [
+          "주입속도",
+          "수액속도"
+        ]
+      },
+      {
+        "label": "서명",
+        "acceptedExpressions": [
+          "서명",
+          "서명",
+          "사인"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "라벨 기재 항목 8개(날짜~주입속도)와 서명을 모두 필수로 둠. 원문 끝에 \"등\"이 있어 일부만 요구할지 교수 확인 필요."
+  },
+  "iv:6": {
+    "requiredConcepts": [
+      {
+        "label": "조절기(clamp) 잠금",
+        "acceptedExpressions": [
+          "조절기*잠그",
+          "조절기*잠근",
+          "clamp*잠그",
+          "clamp*잠근",
+          "클램프*잠그",
+          "클램프*잠근",
+          "조절기*닫",
+          "clamp*닫",
+          "클램프*닫"
+        ]
+      },
+      {
+        "label": "고무마개를 닦음",
+        "acceptedExpressions": [
+          "고무마개*닦",
+          "고무마개*소독"
+        ]
+      },
+      {
+        "label": "알코올솜",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "알코올 스왑",
+          "alcohol swab"
+        ]
+      },
+      {
+        "label": "삽입침(spike)",
+        "acceptedExpressions": [
+          "삽입침",
+          "spike",
+          "스파이크"
+        ]
+      },
+      {
+        "label": "무균적으로",
+        "acceptedExpressions": [
+          "무균적",
+          "무균"
+        ]
+      },
+      {
+        "label": "점적통(drip chamber)",
+        "acceptedExpressions": [
+          "점적통",
+          "dripchamber",
+          "드립챔버"
+        ]
+      },
+      {
+        "label": "눈금 1/2~2/3까지 채움",
+        "acceptedExpressions": [
+          "1/2~2/3",
+          "1/2-2/3",
+          "1/2에서2/3",
+          "2분의1*3분의2",
+          "절반*3분의2"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:7": {
+    "requiredConcepts": [
+      {
+        "label": "수액걸대(IV pole)",
+        "acceptedExpressions": [
+          "ivpole",
+          "수액걸대",
+          "폴대",
+          "iv 폴대"
+        ]
+      },
+      {
+        "label": "수액을 통과시킴",
+        "acceptedExpressions": [
+          "수액을통과",
+          "수액*통과",
+          "수액*흘려"
+        ]
+      },
+      {
+        "label": "세트 안 공기 제거",
+        "acceptedExpressions": [
+          "공기를빼",
+          "공기*빼",
+          "공기*제거"
+        ]
+      },
+      {
+        "label": "조절기(clamp) 잠금",
+        "acceptedExpressions": [
+          "조절기*잠근",
+          "조절기*잠그",
+          "clamp*잠근",
+          "clamp*잠그",
+          "클램프*잠근",
+          "클램프*잠그",
+          "조절기*닫",
+          "clamp*닫",
+          "클램프*닫"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:8": {
+    "requiredConcepts": [
+      {
+        "label": "Infusion pump(주입펌프)",
+        "acceptedExpressions": [
+          "infusionpump",
+          "주입펌프",
+          "인퓨전펌프",
+          "infusion 펌프"
+        ]
+      },
+      {
+        "label": "전원을 켬",
+        "acceptedExpressions": [
+          "전원을켠",
+          "전원*켜",
+          "전원*켠",
+          "전원on",
+          "전원*on"
+        ]
+      },
+      {
+        "label": "작동 확인",
+        "acceptedExpressions": [
+          "작동을확인",
+          "작동*확인",
+          "작동하는지"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:9": {
+    "requiredConcepts": [
+      {
+        "label": "IV pole",
+        "acceptedExpressions": [
+          "ivpole",
+          "수액걸대",
+          "폴대"
+        ]
+      },
+      {
+        "label": "Infusion pump(주입펌프)",
+        "acceptedExpressions": [
+          "infusionpump",
+          "주입펌프",
+          "인퓨전펌프",
+          "infusion 펌프"
+        ]
+      },
+      {
+        "label": "떨어지지 않게",
+        "acceptedExpressions": [
+          "떨어지지않",
+          "떨어지지않도록",
+          "낙하*않",
+          "빠지지않"
+        ]
+      },
+      {
+        "label": "꽉 조여 고정",
+        "acceptedExpressions": [
+          "고정",
+          "조여",
+          "조인",
+          "조이"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:10": {
+    "requiredConcepts": [
+      {
+        "label": "준비한 물품을 가지고",
+        "acceptedExpressions": [
+          "준비한물품",
+          "물품*가지고",
+          "물품*챙겨",
+          "물품"
+        ]
+      },
+      {
+        "label": "대상자에게 감",
+        "acceptedExpressions": [
+          "대상자에게",
+          "환자에게",
+          "대상자*에게"
+        ]
+      },
+      {
+        "label": "간호사 자신을 소개",
+        "acceptedExpressions": [
+          "자신을소개",
+          "자기소개",
+          "본인*소개",
+          "소개"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:12": {
+    "requiredConcepts": [
+      {
+        "label": "개방형 질문",
+        "acceptedExpressions": [
+          "개방형*질문",
+          "개방형"
+        ]
+      },
+      {
+        "label": "이름",
+        "acceptedExpressions": [
+          "이름",
+          "성함",
+          "대상자명",
+          "환자명"
+        ]
+      },
+      {
+        "label": "등록번호",
+        "acceptedExpressions": [
+          "등록번호",
+          "병원번호"
+        ]
+      },
+      {
+        "label": "환자확인팔찌",
+        "acceptedExpressions": [
+          "환자확인팔찌",
+          "확인팔찌",
+          "팔찌",
+          "환자확인밴드",
+          "인식밴드"
+        ]
+      },
+      {
+        "label": "약카드와 대조",
+        "acceptedExpressions": [
+          "약카드",
+          "투약카드"
+        ]
+      },
+      {
+        "label": "무의식 대상자의 경우",
+        "acceptedExpressions": [
+          "무의식",
+          "의식이없는",
+          "의식없는"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "무의식 대상자 단서(팔찌와 투약카드 대조)도 필수 개념으로 둠."
+  },
+  "iv:13": {
+    "requiredConcepts": [
+      {
+        "label": "정맥주사 투약",
+        "acceptedExpressions": [
+          "정맥주사",
+          "정맥투약",
+          "정맥내주사",
+          "정맥 주사"
+        ]
+      },
+      {
+        "label": "주입펌프 사용",
+        "acceptedExpressions": [
+          "주입펌프",
+          "infusionpump",
+          "인퓨전펌프"
+        ]
+      },
+      {
+        "label": "목적",
+        "acceptedExpressions": [
+          "목적"
+        ]
+      },
+      {
+        "label": "절차",
+        "acceptedExpressions": [
+          "절차",
+          "과정"
+        ]
+      },
+      {
+        "label": "설명",
+        "acceptedExpressions": [
+          "설명"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:14": {
+    "requiredConcepts": [
+      {
+        "label": "Infusion pump(주입펌프)",
+        "acceptedExpressions": [
+          "infusionpump",
+          "주입펌프",
+          "인퓨전펌프",
+          "infusion 펌프"
+        ]
+      },
+      {
+        "label": "전원 연결",
+        "acceptedExpressions": [
+          "전원을연결",
+          "전원*연결",
+          "전원*꽂",
+          "콘센트*꽂",
+          "콘센트*연결"
+        ]
+      },
+      {
+        "label": "ON을 켜 둠",
+        "acceptedExpressions": [
+          "on*켜",
+          "켜둔",
+          "켜놓",
+          "켜 둔다",
+          "전원*켜",
+          "on상태"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:15": {
+    "requiredConcepts": [
+      {
+        "label": "수액세트의 끝",
+        "acceptedExpressions": [
+          "수액세트의끝",
+          "수액세트*끝",
+          "수액줄*끝",
+          "수액라인*끝",
+          "수액세트끝"
+        ]
+      },
+      {
+        "label": "주사할 부위 가까이",
+        "acceptedExpressions": [
+          "주사할부위가까이",
+          "주사할부위*가까",
+          "주사부위*가까",
+          "주사할부위*근처",
+          "주사부위*근처"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:16": {
+    "requiredConcepts": [
+      {
+        "label": "편안한 자세",
+        "acceptedExpressions": [
+          "편안한자세",
+          "편한자세",
+          "편안하게"
+        ]
+      },
+      {
+        "label": "팔을 심장보다 낮게",
+        "acceptedExpressions": [
+          "심장보다낮게",
+          "심장보다*낮",
+          "심장*아래"
+        ]
+      },
+      {
+        "label": "정맥 상태 확인",
+        "acceptedExpressions": [
+          "정맥의상태",
+          "정맥*상태",
+          "혈관*상태",
+          "정맥*확인",
+          "혈관*확인"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "심장보다 높게",
+      "심장보다 위로",
+      "심장보다 높이"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:17": {
+    "requiredConcepts": [
+      {
+        "label": "주사 부위보다 위",
+        "acceptedExpressions": [
+          "cm위",
+          "위쪽",
+          "상부",
+          "보다위",
+          "cm상방",
+          "근위부"
+        ]
+      },
+      {
+        "label": "지혈대로 묶음",
+        "acceptedExpressions": [
+          "지혈대로묶",
+          "지혈대*묶",
+          "지혈대*감",
+          "지혈대*적용",
+          "tourniquet*묶",
+          "토니켓*묶"
+        ]
+      },
+      {
+        "label": "카테터 길이보다 길게",
+        "acceptedExpressions": [
+          "카테터의길이보다*길",
+          "카테터길이보다*길",
+          "카테터*길이보다*긴",
+          "카테터*길이*보다*길"
+        ]
+      },
+      {
+        "label": "곧은 정맥",
+        "acceptedExpressions": [
+          "곧고",
+          "곧은",
+          "똑바른",
+          "곧게"
+        ]
+      },
+      {
+        "label": "두드러진 부위",
+        "acceptedExpressions": [
+          "두드러진",
+          "돌출된",
+          "튀어나온",
+          "두드러지"
+        ]
+      },
+      {
+        "label": "주사부위로 선정",
+        "acceptedExpressions": [
+          "주사부위로선정",
+          "주사부위*선정",
+          "주사부위*선택",
+          "부위*선정",
+          "부위*선택"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "지혈대 위치(주사 부위 위)",
+        "unit": "cm",
+        "min": 12,
+        "max": 15
+      }
+    ],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "\"근위부\"를 \"위\"의 유사 표현으로 넣음(뜻이 같은지 확인 필요)."
+  },
+  "iv:19": {
+    "requiredConcepts": [
+      {
+        "label": "알코올솜",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "알코올 스왑",
+          "alcohol swab"
+        ]
+      },
+      {
+        "label": "중심에서 가장자리로",
+        "acceptedExpressions": [
+          "중심에서가장자리",
+          "중심*가장자리",
+          "안쪽에서바깥",
+          "안에서밖",
+          "중심*바깥",
+          "중앙*바깥",
+          "중앙*가장자리"
+        ]
+      },
+      {
+        "label": "원을 그리며",
+        "acceptedExpressions": [
+          "원을그리",
+          "원*그리",
+          "원형",
+          "나선"
+        ]
+      },
+      {
+        "label": "닦음(소독)",
+        "acceptedExpressions": [
+          "닦는",
+          "닦아",
+          "닦은",
+          "닦고",
+          "소독"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "소독 범위 직경",
+        "unit": "cm",
+        "min": 5,
+        "max": 8
+      },
+      {
+        "label": "최소 닦는 시간",
+        "unit": "초",
+        "value": 30
+      }
+    ],
+    "contradictions": [
+      "가장자리에서 중심",
+      "바깥에서 안쪽",
+      "밖에서 안으로",
+      "바깥쪽에서 안쪽"
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "\"나선\"을 원을 그리는 동작의 유사 표현으로 넣음. \"적어도\"(30초 이상) 자체는 개념으로 요구하지 않음."
+  },
+  "iv:20": {
+    "requiredConcepts": [
+      {
+        "label": "완전히 건조 후 접근",
+        "acceptedExpressions": [
+          "완전히건조",
+          "건조*후",
+          "건조된후",
+          "마른후",
+          "마르고",
+          "건조시킨"
+        ]
+      },
+      {
+        "label": "멸균 장갑",
+        "acceptedExpressions": [
+          "멸균장갑",
+          "멸균글러브"
+        ]
+      },
+      {
+        "label": "삽입 부위를 만지지 않음",
+        "acceptedExpressions": [
+          "삽입부위를만져서는안",
+          "삽입부위*만지지",
+          "삽입부위*만져서는안",
+          "만지지않",
+          "만져서는안",
+          "만지면안",
+          "손대지않",
+          "촉지하지않"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:21": {
+    "requiredConcepts": [
+      {
+        "label": "피부를 팽팽히 잡아당김",
+        "acceptedExpressions": [
+          "팽팽히",
+          "팽팽하게",
+          "잡아당"
+        ]
+      },
+      {
+        "label": "엄지손가락",
+        "acceptedExpressions": [
+          "엄지손가락",
+          "엄지"
+        ]
+      },
+      {
+        "label": "사면이 위로",
+        "acceptedExpressions": [
+          "사면이위로",
+          "사면*위",
+          "bevel*위",
+          "베벨*위",
+          "bevelup"
+        ]
+      },
+      {
+        "label": "혈류방향을 따라",
+        "acceptedExpressions": [
+          "혈류방향",
+          "혈류*방향",
+          "혈류를따라"
+        ]
+      },
+      {
+        "label": "정맥내로 삽입",
+        "acceptedExpressions": [
+          "정맥내로삽입",
+          "정맥*삽입",
+          "혈관*삽입",
+          "정맥내*삽입"
+        ]
+      }
+    ],
+    "numericConstraints": [
+      {
+        "label": "천자 부위에서 떨어진 거리",
+        "unit": "cm",
+        "min": 2,
+        "max": 3
+      },
+      {
+        "label": "삽입 각도",
+        "unit": "도",
+        "min": 15,
+        "max": 30
+      }
+    ],
+    "contradictions": [
+      "사면이 아래로",
+      "사면을 아래로",
+      "bevel down",
+      "사면이 아래쪽"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:22": {
+    "requiredConcepts": [
+      {
+        "label": "혈액 역류",
+        "acceptedExpressions": [
+          "혈액이역류",
+          "역류"
+        ]
+      },
+      {
+        "label": "카테터 중심부를 잡음",
+        "acceptedExpressions": [
+          "카테터의중심부를잡",
+          "중심부*잡",
+          "허브*잡",
+          "hub*잡"
+        ]
+      },
+      {
+        "label": "삽입 각도를 약간 낮춤",
+        "acceptedExpressions": [
+          "각도를약간낮추",
+          "각도*낮추",
+          "각도*낮게",
+          "각도*낮춰"
+        ]
+      },
+      {
+        "label": "카테터를 혈관으로 진입",
+        "acceptedExpressions": [
+          "혈관으로진입",
+          "혈관*진입",
+          "혈관*밀어",
+          "카테터*진입",
+          "카테터*밀어넣",
+          "카테터*전진"
+        ]
+      },
+      {
+        "label": "탐침을 조금씩 빼냄",
+        "acceptedExpressions": [
+          "탐침을조금씩빼",
+          "탐침*빼",
+          "탐침*뺀",
+          "탐침*제거",
+          "stylet*빼",
+          "스타일렛*빼"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:23": {
+    "requiredConcepts": [
+      {
+        "label": "카테터가 완전히 삽입된 후",
+        "acceptedExpressions": [
+          "완전히삽입",
+          "삽입된후",
+          "삽입후",
+          "삽입이끝난"
+        ]
+      },
+      {
+        "label": "바늘 아래",
+        "acceptedExpressions": [
+          "바늘아래",
+          "바늘밑",
+          "바늘*아래"
+        ]
+      },
+      {
+        "label": "알코올 솜을 받침",
+        "acceptedExpressions": [
+          "알코올솜을받치",
+          "알코올솜*받치",
+          "알콜솜*받치",
+          "알코올솜*받쳐",
+          "알콜솜*받쳐",
+          "알코올솜*대"
+        ]
+      },
+      {
+        "label": "지혈대를 풀어줌",
+        "acceptedExpressions": [
+          "지혈대를풀",
+          "지혈대*풀",
+          "tourniquet*풀",
+          "토니켓*풀",
+          "지혈대*제거",
+          "지혈대*푼"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:24": {
+    "requiredConcepts": [
+      {
+        "label": "삽입 부위 위쪽을 눌러줌",
+        "acceptedExpressions": [
+          "위쪽*눌러",
+          "위쪽*누르",
+          "위쪽*누른",
+          "위쪽*압박",
+          "위를*눌러",
+          "위를*누르",
+          "위를*압박"
+        ]
+      },
+      {
+        "label": "혈액이 흘러내리지 않도록",
+        "acceptedExpressions": [
+          "흘러내리지않",
+          "흐르지않",
+          "새지않",
+          "새어나오지않"
+        ]
+      },
+      {
+        "label": "재빨리",
+        "acceptedExpressions": [
+          "재빨리",
+          "빠르게",
+          "신속",
+          "빨리"
+        ]
+      },
+      {
+        "label": "탐침 제거",
+        "acceptedExpressions": [
+          "탐침을재빨리제거",
+          "탐침*제거",
+          "탐침*빼",
+          "탐침*뺀",
+          "stylet*제거",
+          "스타일렛*제거"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:25": {
+    "requiredConcepts": [
+      {
+        "label": "삽입 부위 위쪽을 눌러줌",
+        "acceptedExpressions": [
+          "위쪽*눌러",
+          "위쪽*누르",
+          "위쪽*누른",
+          "위쪽*압박",
+          "위를*눌러",
+          "위를*누르",
+          "위를*압박"
+        ]
+      },
+      {
+        "label": "수액세트의 튜브",
+        "acceptedExpressions": [
+          "수액세트의튜브",
+          "수액세트*튜브",
+          "수액세트",
+          "수액줄",
+          "수액라인"
+        ]
+      },
+      {
+        "label": "카테터 중심부와 연결",
+        "acceptedExpressions": [
+          "중심부와연결",
+          "중심부*연결",
+          "허브*연결",
+          "hub*연결",
+          "중심부에*연결"
+        ]
+      },
+      {
+        "label": "혈액이 흘러내리지 않도록",
+        "acceptedExpressions": [
+          "흘러내리지않",
+          "흐르지않",
+          "새지않",
+          "새어나오지않"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:26": {
+    "requiredConcepts": [
+      {
+        "label": "카테터를 고정하듯 잡음",
+        "acceptedExpressions": [
+          "카테터를고정",
+          "카테터*고정",
+          "카테터*잡"
+        ]
+      },
+      {
+        "label": "조절기를 풀어줌",
+        "acceptedExpressions": [
+          "조절기를풀",
+          "조절기*풀",
+          "조절기*열",
+          "clamp*열",
+          "clamp*풀",
+          "클램프*열",
+          "클램프*풀"
+        ]
+      },
+      {
+        "label": "수액 주입 확인",
+        "acceptedExpressions": [
+          "주입을확인",
+          "주입*확인",
+          "들어가*확인",
+          "잘들어가",
+          "주입되는지"
+        ]
+      },
+      {
+        "label": "수액세트를 잠금",
+        "acceptedExpressions": [
+          "수액세트를잠근",
+          "잠근",
+          "잠그",
+          "잠가",
+          "닫는",
+          "닫아"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:27": {
+    "requiredConcepts": [
+      {
+        "label": "부종",
+        "acceptedExpressions": [
+          "부종",
+          "붓기",
+          "부어"
+        ]
+      },
+      {
+        "label": "통증",
+        "acceptedExpressions": [
+          "통증",
+          "아픔",
+          "아프"
+        ]
+      },
+      {
+        "label": "침윤 증상",
+        "acceptedExpressions": [
+          "침윤"
+        ]
+      },
+      {
+        "label": "삽입 부위 조직 관찰",
+        "acceptedExpressions": [
+          "조직을관찰",
+          "조직*관찰",
+          "부위*관찰",
+          "부위*확인",
+          "관찰"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:28": {
+    "requiredConcepts": [
+      {
+        "label": "꺾이지 않도록",
+        "acceptedExpressions": [
+          "꺾이지않",
+          "꺾이지않",
+          "꺽이지않",
+          "꼬이지않",
+          "접히지않"
+        ]
+      },
+      {
+        "label": "주입관을 안정적 위치에",
+        "acceptedExpressions": [
+          "안정적위치",
+          "안정적*위치",
+          "안정된위치",
+          "안정적*놓"
+        ]
+      },
+      {
+        "label": "필름 드레싱으로 고정",
+        "acceptedExpressions": [
+          "필름드레싱",
+          "투명드레싱",
+          "tegaderm",
+          "테가덤"
+        ]
+      },
+      {
+        "label": "삽입 부위가 보이도록",
+        "acceptedExpressions": [
+          "보이도록",
+          "보이게",
+          "보일수있",
+          "관찰*가능"
+        ]
+      },
+      {
+        "label": "개방성 재확인",
+        "acceptedExpressions": [
+          "개방성",
+          "개존성",
+          "patency"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:29": {
+    "requiredConcepts": [
+      {
+        "label": "필름드레싱 위에 기재",
+        "acceptedExpressions": [
+          "필름드레싱",
+          "드레싱",
+          "tegaderm",
+          "테가덤"
+        ]
+      },
+      {
+        "label": "삽입날짜",
+        "acceptedExpressions": [
+          "삽입날짜",
+          "날짜",
+          "일자"
+        ]
+      },
+      {
+        "label": "시간",
+        "acceptedExpressions": [
+          "시간",
+          "시각"
+        ]
+      },
+      {
+        "label": "바늘의 크기",
+        "acceptedExpressions": [
+          "바늘의크기",
+          "바늘*크기",
+          "바늘굵기",
+          "바늘규격",
+          "카테터규격",
+          "카테터*크기"
+        ]
+      },
+      {
+        "label": "서명",
+        "acceptedExpressions": [
+          "간호사서명",
+          "서명",
+          "사인"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "\"게이지\"는 정규화에서 단위 g로 바뀌어 아무 숫자+g와도 맞으므로 유사 표현에서 뺌."
+  },
+  "iv:30": {
+    "requiredConcepts": [
+      {
+        "label": "Infusion pump(주입펌프)",
+        "acceptedExpressions": [
+          "infusionpump",
+          "주입펌프",
+          "인퓨전펌프",
+          "infusion 펌프"
+        ]
+      },
+      {
+        "label": "수액 세트 장착",
+        "acceptedExpressions": [
+          "수액세트를*장착",
+          "수액세트*장착",
+          "수액세트*끼",
+          "수액줄*장착",
+          "수액라인*장착",
+          "수액세트*걸"
+        ]
+      },
+      {
+        "label": "꺾이지 않도록",
+        "acceptedExpressions": [
+          "꺾이지않",
+          "꺾이지않",
+          "꺽이지않",
+          "꼬이지않",
+          "접히지않"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:31": {
+    "requiredConcepts": [
+      {
+        "label": "처방을 정확하게 확인",
+        "acceptedExpressions": [
+          "처방을정확하게확인",
+          "처방*확인",
+          "처방"
+        ]
+      },
+      {
+        "label": "시간당 주입량",
+        "acceptedExpressions": [
+          "시간당주입량",
+          "시간당*주입",
+          "ml/hr",
+          "시간당*용량",
+          "시간당*속도"
+        ]
+      },
+      {
+        "label": "설정",
+        "acceptedExpressions": [
+          "설정",
+          "입력",
+          "맞춘",
+          "맞춰",
+          "세팅"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:32": {
+    "requiredConcepts": [
+      {
+        "label": "수액 세트",
+        "acceptedExpressions": [
+          "수액세트",
+          "수액줄",
+          "수액라인"
+        ]
+      },
+      {
+        "label": "clamp를 연다",
+        "acceptedExpressions": [
+          "clamp를연",
+          "clamp*열",
+          "clamp*연다",
+          "조절기*열",
+          "조절기*연다",
+          "조절기를연",
+          "클램프*열",
+          "클램프*연다",
+          "클램프를연",
+          "clamp*풀",
+          "조절기*풀",
+          "클램프*풀"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "clamp를 잠근다",
+      "clamp를 닫는다",
+      "조절기를 잠근다",
+      "클램프를 잠근다",
+      "조절기를 닫는다"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:33": {
+    "requiredConcepts": [
+      {
+        "label": "'시작' 버튼을 누름",
+        "acceptedExpressions": [
+          "시작버튼",
+          "시작*누르",
+          "시작*눌러",
+          "start*버튼",
+          "start*누르",
+          "start*눌러"
+        ]
+      },
+      {
+        "label": "수액 속도 설정 다시 확인",
+        "acceptedExpressions": [
+          "수액속도설정다시확인",
+          "속도*다시*확인",
+          "속도*재확인",
+          "속도*확인",
+          "설정*재확인",
+          "설정*다시*확인"
+        ]
+      },
+      {
+        "label": "소수점 확인",
+        "acceptedExpressions": [
+          "소수점"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:34": {
+    "requiredConcepts": [
+      {
+        "label": "대상자의 안위",
+        "acceptedExpressions": [
+          "안위",
+          "편안"
+        ]
+      },
+      {
+        "label": "주사 부위",
+        "acceptedExpressions": [
+          "주사부위",
+          "주사한부위",
+          "삽입부위"
+        ]
+      },
+      {
+        "label": "통증",
+        "acceptedExpressions": [
+          "통증",
+          "아픔",
+          "아프"
+        ]
+      },
+      {
+        "label": "부종",
+        "acceptedExpressions": [
+          "부종",
+          "붓기",
+          "부어"
+        ]
+      },
+      {
+        "label": "발적",
+        "acceptedExpressions": [
+          "발적",
+          "붉어",
+          "빨개"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:35": {
+    "requiredConcepts": [
+      {
+        "label": "통증",
+        "acceptedExpressions": [
+          "통증",
+          "아픔",
+          "아프"
+        ]
+      },
+      {
+        "label": "부종",
+        "acceptedExpressions": [
+          "부종",
+          "붓기",
+          "부어"
+        ]
+      },
+      {
+        "label": "알람",
+        "acceptedExpressions": [
+          "알람",
+          "경보",
+          "알림음",
+          "alarm"
+        ]
+      },
+      {
+        "label": "즉각 알리도록",
+        "acceptedExpressions": [
+          "즉각알리",
+          "즉시알리",
+          "바로알리",
+          "즉각*알리",
+          "즉시*알리",
+          "바로*알리",
+          "즉시*말",
+          "바로*말",
+          "즉시*호출",
+          "바로*호출"
+        ]
+      },
+      {
+        "label": "대상자 또는 보호자",
+        "acceptedExpressions": [
+          "보호자",
+          "대상자",
+          "환자"
+        ]
+      },
+      {
+        "label": "교육",
+        "acceptedExpressions": [
+          "교육",
+          "설명"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:37": {
+    "requiredConcepts": [
+      {
+        "label": "사용한 물품 정리",
+        "acceptedExpressions": [
+          "물품을정리",
+          "물품*정리",
+          "정리"
+        ]
+      },
+      {
+        "label": "주사 바늘",
+        "acceptedExpressions": [
+          "주사바늘",
+          "바늘"
+        ]
+      },
+      {
+        "label": "뚜껑을 되씌우지 않음",
+        "acceptedExpressions": [
+          "뚜껑을되씌우지않",
+          "뚜껑*씌우지않",
+          "뚜껑*씌우지말",
+          "리캡하지않",
+          "리캡핑하지않",
+          "리캡*하지않",
+          "recap*하지않",
+          "뚜껑*닫지않"
+        ]
+      },
+      {
+        "label": "손상성폐기물 전용 용기",
+        "acceptedExpressions": [
+          "손상성폐기물",
+          "손상성*폐기물",
+          "손상성"
+        ]
+      },
+      {
+        "label": "알코올 솜과 주사기",
+        "acceptedExpressions": [
+          "알코올솜",
+          "알콜솜",
+          "주사기"
+        ]
+      },
+      {
+        "label": "일반 의료 폐기물 전용 용기",
+        "acceptedExpressions": [
+          "일반의료폐기물",
+          "일반*의료*폐기물",
+          "일반의료"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [
+      "뚜껑을 다시 씌운다",
+      "뚜껑을 되씌운다",
+      "뚜껑을 다시 씌워",
+      "뚜껑을 되씌워",
+      "리캡한다",
+      "리캡해서",
+      "리캡하여"
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv:39": {
+    "requiredConcepts": [
+      {
+        "label": "대상자명",
+        "acceptedExpressions": [
+          "대상자명",
+          "환자명",
+          "환자이름",
+          "대상자이름"
+        ]
+      },
+      {
+        "label": "약명",
+        "acceptedExpressions": [
+          "약명",
+          "약물명",
+          "약물이름",
+          "약이름"
+        ]
+      },
+      {
+        "label": "용량",
+        "acceptedExpressions": [
+          "용량",
+          "투여량"
+        ]
+      },
+      {
+        "label": "경로",
+        "acceptedExpressions": [
+          "경로"
+        ]
+      },
+      {
+        "label": "바늘 크기",
+        "acceptedExpressions": [
+          "바늘크기",
+          "바늘*크기",
+          "바늘규격",
+          "카테터규격",
+          "바늘굵기"
+        ]
+      },
+      {
+        "label": "주입속도",
+        "acceptedExpressions": [
+          "주입속도",
+          "수액속도"
+        ]
+      },
+      {
+        "label": "시간",
+        "acceptedExpressions": [
+          "시간",
+          "시각"
+        ]
+      },
+      {
+        "label": "서명",
+        "acceptedExpressions": [
+          "서명",
+          "서명",
+          "사인"
+        ]
+      },
+      {
+        "label": "투여목적",
+        "acceptedExpressions": [
+          "투여목적",
+          "투약목적",
+          "목적"
+        ]
+      },
+      {
+        "label": "주사부위",
+        "acceptedExpressions": [
+          "주사부위",
+          "투여부위"
+        ]
+      },
+      {
+        "label": "대상자의 반응",
+        "acceptedExpressions": [
+          "대상자의반응",
+          "대상자반응",
+          "환자반응",
+          "반응"
+        ]
+      }
+    ],
+    "numericConstraints": [],
+    "contradictions": [],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "기록 항목 중 skill.emr.fieldRules에서 conditional(해당 시)인 항목(투약못한이유)은 필수에서 뺐다. 다른 단원 EMR 규칙과 같은 기준."
+  }
+}

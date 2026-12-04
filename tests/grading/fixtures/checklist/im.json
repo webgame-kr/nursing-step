@@ -1,0 +1,1066 @@
+{
+  "skillId": "im",
+  "fixtures": [
+    {
+      "itemId": "im:1",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:1",
+      "mode": "concept",
+      "answer": "비누와 물로 손 씻기를 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "어순만 바꾼 표현"
+    },
+    {
+      "itemId": "im:1",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 문질러 소독한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제",
+      "expectedContradictions": [
+        "rub-instead"
+      ]
+    },
+    {
+      "itemId": "im:1",
+      "mode": "strict_semantic",
+      "answer": "손위생을 한다.",
+      "expectedStatus": "partial",
+      "case": "core_only",
+      "description": "방법(물·비누) 누락",
+      "expectedMissingConcepts": [
+        "wash-method",
+        "soap-water"
+      ]
+    },
+    {
+      "itemId": "im:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방(투약카드 또는 컴퓨터 출력물 등)과 투약원칙(5 rights: 대상자 등록번호, 대상자명, 약명, 용량, 투여경로, 시간 등)을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:2",
+      "mode": "strict_semantic",
+      "answer": "처방과 5 rights인 등록번호, 환자명, 약명, 용량, 경로, 시간을 확인한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:2",
+      "mode": "strict_semantic",
+      "answer": "투약처방을 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "투약원칙과 세부 항목 누락",
+      "expectedMissingConcepts": [
+        "five-rights",
+        "right-reg-no",
+        "right-name",
+        "right-drug",
+        "right-dose",
+        "right-route",
+        "right-time"
+      ]
+    },
+    {
+      "itemId": "im:3",
+      "mode": "strict_semantic",
+      "answer": "트레이에 투약카드와 약, 알코올 솜을 준비한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:3",
+      "mode": "strict_semantic",
+      "answer": "트레이에 투약카드, 약물, 알코올솜을 챙겨 둔다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "준비→챙기다"
+    },
+    {
+      "itemId": "im:3",
+      "mode": "strict_semantic",
+      "answer": "트레이에 투약카드와 약을 준비한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "알코올 솜 누락",
+      "expectedMissingConcepts": [
+        "swab"
+      ]
+    },
+    {
+      "itemId": "im:4",
+      "mode": "strict_semantic",
+      "answer": "근육주사에 필요한 약물과 용량을 정확한 절차로 주사기에 준비한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:4",
+      "mode": "strict_semantic",
+      "answer": "필요한 약물과 용량을 정확한 절차에 따라 주사기에 재어 준비한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:4",
+      "mode": "strict_semantic",
+      "answer": "약물을 주사기에 준비한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "용량·정확한 절차 누락",
+      "expectedMissingConcepts": [
+        "dose",
+        "procedure"
+      ]
+    },
+    {
+      "itemId": "im:4",
+      "mode": "concept",
+      "answer": "약물을 주사기에 준비한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "im:5",
+      "mode": "strict_semantic",
+      "answer": "준비한 물품을 가지고 대상자에게 가서 간호사 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:5",
+      "mode": "concept",
+      "answer": "준비물을 챙겨 환자에게 가서 자신을 소개한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:5",
+      "mode": "strict_semantic",
+      "answer": "간호사 자신을 소개한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "물품을 가지고 감·대상자에게 누락",
+      "expectedMissingConcepts": [
+        "bring",
+        "to-patient"
+      ]
+    },
+    {
+      "itemId": "im:6",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:6",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:6",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "im:6",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "손소독제 누락",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ]
+    },
+    {
+      "itemId": "im:7",
+      "mode": "strict_semantic",
+      "answer": "대상자의 이름, 등록번호 등을 개방형으로 질문하여 대상자를 확인하고, 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다. 단, 무의식 대상자의 경우 환자확인팔찌와 약카드를 통해 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:7",
+      "mode": "strict_semantic",
+      "answer": "환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "무의식 상황: 팔찌·약카드 대조만으로 정답",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "im:7",
+      "mode": "strict_semantic",
+      "answer": "대상자에게 이름과 등록번호를 개방형으로 질문하고 환자확인팔찌와 약카드를 대조하여 대상자를 확인한다.",
+      "expectedStatus": "incorrect",
+      "case": "condition",
+      "description": "무의식 상황인데 개방형 질문",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "patient_unconscious": true
+          }
+        }
+      },
+      "expectedContradictions": [
+        "open-question-unconscious"
+      ]
+    },
+    {
+      "itemId": "im:7",
+      "mode": "strict_semantic",
+      "answer": "환자 이름을 물어보고 팔찌를 확인하여 대상자를 확인한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "등록번호·개방형·약카드·대조·무의식 문구 누락",
+      "expectedMissingConcepts": [
+        "reg-no",
+        "open-question",
+        "med-card",
+        "compare",
+        "unconscious-clause"
+      ]
+    },
+    {
+      "itemId": "im:7",
+      "mode": "concept",
+      "answer": "등록번호와 성함을 개방형으로 물어 환자를 확인하고 팔찌와 투약카드를 대조한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "일반 학습 모드: 핵심과 대부분 세부 포함"
+    },
+    {
+      "itemId": "im:8",
+      "mode": "strict_semantic",
+      "answer": "약물의 투여 목적과 절차, 약물의 작용 및 유의사항에 대해 설명한 다음 의문사항이 있으면 질문하도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:8",
+      "mode": "strict_semantic",
+      "answer": "약물의 투여 목적, 절차, 작용과 주의사항을 설명하고 궁금한 점은 질문하도록 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "유의사항→주의사항"
+    },
+    {
+      "itemId": "im:8",
+      "mode": "strict_semantic",
+      "answer": "투여 목적과 절차를 설명한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "작용·유의사항·질문 기회 누락",
+      "expectedMissingConcepts": [
+        "action",
+        "precautions",
+        "invite-questions"
+      ]
+    },
+    {
+      "itemId": "im:9",
+      "mode": "strict_semantic",
+      "answer": "프라이버시를 유지하며 대상자에게 편안한 체위를 취해주고, 주사부위(배둔근, 측둔근, 외측광근 등)를 노출시킨다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:9",
+      "mode": "strict_semantic",
+      "answer": "커튼을 쳐서 프라이버시를 지키고 편안한 자세를 취하게 한 뒤 주사부위를 노출한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "예시 부위(등)는 생략 가능"
+    },
+    {
+      "itemId": "im:9",
+      "mode": "strict_semantic",
+      "answer": "주사부위를 노출시킨다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "프라이버시·편안한 체위 누락",
+      "expectedMissingConcepts": [
+        "privacy",
+        "comfort-position"
+      ]
+    },
+    {
+      "itemId": "im:10",
+      "mode": "strict_semantic",
+      "answer": "대상자의 상태와 약물 용량에 따라 적합한 주사부위를 다음 중 선택한다. ※ 해부학적 지점을 설명하면서 부위를 찾는다. ① 둔부의 배면 부위: 엎드려 누운 자세에서 엄지발가락을 안쪽으로 모으고 둔부를 노출시킨 다음 대전자와 후상장골극을 연결한 사선의 상외측이나 장골능에서 5cm 아래, 또는 둔부를 4등분한 상외측부위. ② 둔부의 복면 부위: 왼쪽 측위로 누워 오른쪽 무릎을 구부린 자세에서 둔부를 노출시킨 다음 간호사의 왼손 손바닥을 대상자의 오른쪽 대전자 위에, 집게손가락은 전상장골극(anterior superior iliac spine) 위에 올려놓고 가운데 손가락은 장골능을 따라 가능한 한 넓게 벌려서 둘째 손가락과 셋째 손가락사이의 공간. ③ 대퇴 부위: 앉거나 누운 자세에서 대퇴 부위를 노출시킨 다음 외측광근을 3등분한 가운데 부분, 또는 대퇴직근 부위. ④ 삼각근 중앙 부위: 앉거나 선 자세 또는 측위에서 어깨를 노출시킨 다음 상박의 외측, 견봉돌기에서 5cm 아래 부위.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로(네 부위 모두)"
+    },
+    {
+      "itemId": "im:10",
+      "mode": "near_verbatim",
+      "answer": "대상자의 상태와 약물 용량에 따라 적합한 주사부위를 다음 중 선택한다. ※ 해부학적 지점을 설명하면서 부위를 찾는다. ① 둔부의 배면 부위: 엎드려 누운 자세에서 엄지발가락을 안쪽으로 모으고 둔부를 노출시킨 다음 대전자와 후상장골극을 연결한 사선의 상외측이나 장골능에서 5cm 아래, 또는 둔부를 4등분한 상외측부위. ② 둔부의 복면 부위: 왼쪽 측위로 누워 오른쪽 무릎을 구부린 자세에서 둔부를 노출시킨 다음 간호사의 왼손 손바닥을 대상자의 오른쪽 대전자 위에, 집게손가락은 전상장골극(anterior superior iliac spine) 위에 올려놓고 가운데 손가락은 장골능을 따라 가능한 한 넓게 벌려서 둘째 손가락과 셋째 손가락사이의 공간. ③ 대퇴 부위: 앉거나 누운 자세에서 대퇴 부위를 노출시킨 다음 외측광근을 3등분한 가운데 부분, 또는 대퇴직근 부위. ④ 삼각근 중앙 부위: 앉거나 선 자세 또는 측위에서 어깨를 노출시킨 다음 상박의 외측, 견봉돌기에서 5cm 아래 부위.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 암기 모드"
+    },
+    {
+      "itemId": "im:10",
+      "mode": "strict_semantic",
+      "answer": "대상자의 상태와 약물 용량에 따라 삼각근 중앙 부위를 선택한다. 해부학적 지점을 설명하면서 찾는다. 앉거나 선 자세 또는 측위에서 어깨를 노출시킨 다음 상박의 외측, 견봉돌기에서 5cm 아래 부위에 주사한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "삼각근 선택 상황: 다른 세 부위 해당 없음",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "im_site_gluteal_dorsal": false,
+            "im_site_gluteal_ventral": false,
+            "im_site_thigh": false,
+            "im_site_deltoid": true
+          }
+        }
+      }
+    },
+    {
+      "itemId": "im:10",
+      "mode": "strict_semantic",
+      "answer": "대상자의 상태와 약물 용량에 따라 삼각근 중앙 부위를 선택한다. 해부학적 지점을 설명하면서 찾는다. 앉거나 선 자세 또는 측위에서 어깨를 노출시킨 다음 상박의 외측, 견봉돌기에서 2cm 아래 부위에 주사한다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "삼각근 상황: 견봉돌기에서 2cm(핵심 수치 오류)",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "im_site_gluteal_dorsal": false,
+            "im_site_gluteal_ventral": false,
+            "im_site_thigh": false,
+            "im_site_deltoid": true
+          }
+        }
+      },
+      "expectedNumericErrors": [
+        "del-acromion-5cm"
+      ]
+    },
+    {
+      "itemId": "im:10",
+      "mode": "strict_semantic",
+      "answer": "대상자 상태와 약물 용량에 따라 둔부의 배면 부위를 선택한다. 해부학적 지점을 설명하면서 찾는다. 엎드려 누운 자세에서 엄지발가락을 안쪽으로 모으고 둔부를 노출시킨 다음 대전자와 후상장골극을 연결한 사선의 상외측이나 장골능에서 5cm 아래, 또는 둔부를 4등분한 상외측부위.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "배면 부위 선택 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "im_site_gluteal_dorsal": true,
+            "im_site_gluteal_ventral": false,
+            "im_site_thigh": false,
+            "im_site_deltoid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "im:10",
+      "mode": "strict_semantic",
+      "answer": "둔부의 배면 부위를 선택하고, 엎드린 자세에서 둔부를 4등분한 상외측에 놓는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "배면 상황: 기준·해부학적 지점·발가락·노출·사선·장골능 누락",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "im_site_gluteal_dorsal": true,
+            "im_site_gluteal_ventral": false,
+            "im_site_thigh": false,
+            "im_site_deltoid": false
+          }
+        }
+      },
+      "expectedMissingConcepts": [
+        "criteria",
+        "landmarks",
+        "d-toes",
+        "d-expose",
+        "d-line",
+        "d-crest"
+      ]
+    },
+    {
+      "itemId": "im:10",
+      "mode": "strict_semantic",
+      "answer": "대상자의 상태와 약물 용량에 따라 둔부의 복면 부위를 선택한다. 해부학적 지점을 설명하면서 찾는다. 왼쪽 측위로 누워 오른쪽 무릎을 구부린 자세에서 둔부를 노출시킨 다음, 왼손 손바닥을 오른쪽 대전자 위에, 검지는 전상장골극 위에, 중지는 장골능을 따라 넓게 벌려 검지와 중지 사이의 공간에 주사한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "복면 부위 선택 상황, 집게·가운데손가락→검지·중지",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "im_site_gluteal_dorsal": false,
+            "im_site_gluteal_ventral": true,
+            "im_site_thigh": false,
+            "im_site_deltoid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "im:10",
+      "mode": "concept",
+      "answer": "대상자의 상태와 약물 용량에 따라 대퇴 부위를 선택하고 해부학적 지점을 설명하며 찾는다. 앉거나 누운 자세에서 대퇴 부위를 노출시킨 다음 외측광근을 3등분한 가운데 부분 또는 대퇴직근 부위에 주사한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "대퇴 부위 선택 상황(일반 학습)",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "im_site_gluteal_dorsal": false,
+            "im_site_gluteal_ventral": false,
+            "im_site_thigh": true,
+            "im_site_deltoid": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "im:11",
+      "mode": "near_verbatim",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:11",
+      "mode": "concept",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:11",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "im:11",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "손소독제 누락",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ]
+    },
+    {
+      "itemId": "im:12",
+      "mode": "strict_semantic",
+      "answer": "주사부위를 알코올솜으로 닦는다. (5cm 정도 부위를 안에서 밖으로 직경 5-8cm 정도 원을 그리면서 닦는다)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:12",
+      "mode": "strict_semantic",
+      "answer": "알코올솜으로 주사부위를 중심에서 바깥쪽으로 직경 5~8cm 원을 그리며 닦는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "안에서 밖으로→중심에서 바깥쪽으로"
+    },
+    {
+      "itemId": "im:12",
+      "mode": "strict_semantic",
+      "answer": "주사부위를 알코올솜으로 바깥에서 안으로 원을 그리며 닦는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "소독 방향 반대",
+      "expectedContradictions": [
+        "outside-in"
+      ]
+    },
+    {
+      "itemId": "im:12",
+      "mode": "strict_semantic",
+      "answer": "주사부위를 알코올솜으로 안에서 밖으로 직경 2-3cm 원을 그리며 닦는다.",
+      "expectedStatus": "partial",
+      "case": "numeric_error",
+      "description": "직경 값 오류(비핵심 수치)",
+      "expectedNumericErrors": [
+        "diameter"
+      ]
+    },
+    {
+      "itemId": "im:12",
+      "mode": "strict_semantic",
+      "answer": "주사부위를 알코올솜으로 닦는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "방향·원 누락",
+      "expectedMissingConcepts": [
+        "inside-out",
+        "circle"
+      ]
+    },
+    {
+      "itemId": "im:13",
+      "mode": "strict_semantic",
+      "answer": "알코올이 마른 후 오른(왼)손으로 주사기를 집어 올려 주사바늘 뚜껑을 제거하고 왼(오른)쪽 첫째손가락과 둘째손가락으로 주사할 부위 피부를 팽팽하게 눌러 잡는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:13",
+      "mode": "strict_semantic",
+      "answer": "알코올이 건조된 후 주사기를 들어 바늘 캡을 제거하고 반대 손 엄지와 검지로 피부를 팽팽하게 잡는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:13",
+      "mode": "strict_semantic",
+      "answer": "알코올이 마르기 전에 주사기 뚜껑을 제거하고 피부를 팽팽하게 잡는다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "알코올이 마르기 전에 진행",
+      "expectedContradictions": [
+        "before-dry"
+      ]
+    },
+    {
+      "itemId": "im:13",
+      "mode": "strict_semantic",
+      "answer": "주사바늘 뚜껑을 제거하고 피부를 팽팽하게 잡는다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "알코올 건조·주사기 집기·손가락 누락",
+      "expectedMissingConcepts": [
+        "alcohol-dry",
+        "pick-syringe",
+        "fingers"
+      ]
+    },
+    {
+      "itemId": "im:14",
+      "mode": "strict_semantic",
+      "answer": "주사바늘(주로 23G)을 90°각도로 빠른 동작으로 피부 속으로 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:14",
+      "mode": "strict_semantic",
+      "answer": "23G 바늘을 직각으로 빠르게 피부에 찔러 넣는다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "90°→직각, 삽입→찔러 넣다"
+    },
+    {
+      "itemId": "im:14",
+      "mode": "strict_semantic",
+      "answer": "주사바늘을 45도 각도로 빠르게 삽입한다.",
+      "expectedStatus": "incorrect",
+      "case": "numeric_error",
+      "description": "각도 오류(핵심 수치)",
+      "expectedNumericErrors": [
+        "angle-90",
+        "gauge-23"
+      ]
+    },
+    {
+      "itemId": "im:14",
+      "mode": "strict_semantic",
+      "answer": "주사바늘(주로 23G)을 90도 각도로 천천히 삽입한다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "빠른 동작 대신 천천히",
+      "expectedContradictions": [
+        "slow-insert"
+      ]
+    },
+    {
+      "itemId": "im:14",
+      "mode": "concept",
+      "answer": "바늘을 90도로 빠르게 삽입한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드: 주로 23G는 비핵심"
+    },
+    {
+      "itemId": "im:15",
+      "mode": "strict_semantic",
+      "answer": "피부를 잡았던 손의 엄지와 집게손가락으로 주사기 hub을 붙잡고 다른 손으로 주사기 내관을 약간 뒤로 당겨 혈액이 나오는지를 본다(만일 혈액이 나오면 바늘을 빼서 다시 준비하여 다른 부위에 주사를 놓아야 한다).",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:15",
+      "mode": "strict_semantic",
+      "answer": "피부를 잡았던 손의 엄지와 검지로 hub를 잡고 다른 손으로 내관을 살짝 당겨 혈액이 역류하는지 확인한다. 혈액이 나오면 바늘을 빼고 다시 준비해서 다른 부위에 주사한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:15",
+      "mode": "strict_semantic",
+      "answer": "내관을 뒤로 당겨 혈액이 나오는지 본다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "hub 잡기·손·혈액 시 처치 누락",
+      "expectedMissingConcepts": [
+        "hub-grip",
+        "same-hand",
+        "if-blood-withdraw",
+        "reprepare",
+        "other-site"
+      ]
+    },
+    {
+      "itemId": "im:15",
+      "mode": "concept",
+      "answer": "내관을 뒤로 당겨 혈액이 나오는지 본다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "im:16",
+      "mode": "strict_semantic",
+      "answer": "주사기로 혈액이 나오지 않는다면 내관을 당겼던 손의 엄지손가락으로 내관을 밀어 약물을 천천히 조직 속으로 주사한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:16",
+      "mode": "strict_semantic",
+      "answer": "혈액이 안 나오면 내관을 밀어 약물을 천천히 주입한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "나오지 않는다면→안 나오면"
+    },
+    {
+      "itemId": "im:16",
+      "mode": "strict_semantic",
+      "answer": "혈액이 나오면 내관을 밀어 약물을 천천히 주입한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "조건 반대: 혈액이 나오는데 주입",
+      "expectedContradictions": [
+        "inject-with-blood"
+      ]
+    },
+    {
+      "itemId": "im:16",
+      "mode": "strict_semantic",
+      "answer": "혈액이 나오지 않으면 내관을 빠르게 밀어 약물을 주입한다.",
+      "expectedStatus": "partial",
+      "case": "wrong_method",
+      "description": "천천히 대신 빠르게",
+      "expectedContradictions": [
+        "fast-inject"
+      ]
+    },
+    {
+      "itemId": "im:17",
+      "mode": "strict_semantic",
+      "answer": "약물을 다 주입하면 알코올 솜으로 주사부위를 누르면서 삽입할 때와 같은 각도로 신속하게 주사바늘을 빼서 주사기를 트레이에 놓는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:17",
+      "mode": "strict_semantic",
+      "answer": "약물 주입이 끝나면 알코올솜으로 주사부위를 누르며 삽입한 각도 그대로 재빨리 바늘을 빼고 주사기를 트레이에 둔다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:17",
+      "mode": "strict_semantic",
+      "answer": "주사바늘을 뺀다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "누르기·같은 각도·신속·트레이 누락",
+      "expectedMissingConcepts": [
+        "press",
+        "same-angle",
+        "quick",
+        "syringe-tray"
+      ]
+    },
+    {
+      "itemId": "im:17",
+      "mode": "concept",
+      "answer": "알코올 솜으로 누르면서 바늘을 신속하게 뺀다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "im:18",
+      "mode": "strict_semantic",
+      "answer": "주사 놓은 부위에 알코올 솜을 대고 가볍게 문질러 준다. (주사바늘 제거 후 출혈이 있을 때는 주사부위를 1~2분 정도 압박한다.)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:18",
+      "mode": "strict_semantic",
+      "answer": "주사 부위에 알코올솜을 대고 가볍게 마사지한다. 출혈이 있으면 1~2분 정도 압박한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "문지르다→마사지"
+    },
+    {
+      "itemId": "im:18",
+      "mode": "strict_semantic",
+      "answer": "주사 놓은 부위를 문지르지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "원문은 가볍게 문지름"
+    },
+    {
+      "itemId": "im:18",
+      "mode": "strict_semantic",
+      "answer": "알코올 솜을 대고 가볍게 문질러 준다. 출혈이 있을 때는 5분 정도 압박한다.",
+      "expectedStatus": "partial",
+      "case": "numeric_error",
+      "description": "압박 시간 오류(비핵심 수치)",
+      "expectedNumericErrors": [
+        "press-1-2min"
+      ]
+    },
+    {
+      "itemId": "im:18",
+      "mode": "concept",
+      "answer": "알코올솜으로 가볍게 문질러 준다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "im:19",
+      "mode": "strict_semantic",
+      "answer": "대상자의 환의를 입힌 후 자세를 편안하게 해준다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:19",
+      "mode": "strict_semantic",
+      "answer": "환자복을 입혀 드린 후 편안한 자세를 취해 준다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "환의→환자복"
+    },
+    {
+      "itemId": "im:19",
+      "mode": "strict_semantic",
+      "answer": "환의를 입히지 않고 자세만 편안하게 해준다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "환의 입히기를 부정"
+    },
+    {
+      "itemId": "im:20",
+      "mode": "strict_semantic",
+      "answer": "기대효과와 부작용을 설명해주고 이상증상이 생기면 알리도록 한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:20",
+      "mode": "strict_semantic",
+      "answer": "약의 기대 효과와 부작용을 설명하고 이상 반응이 나타나면 바로 알려 달라고 한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:20",
+      "mode": "strict_semantic",
+      "answer": "기대효과와 부작용을 설명한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "이상증상 시 알리도록 함 누락",
+      "expectedMissingConcepts": [
+        "report-abnormal"
+      ]
+    },
+    {
+      "itemId": "im:20",
+      "mode": "concept",
+      "answer": "기대효과와 부작용을 설명한다.",
+      "expectedStatus": "correct",
+      "case": "core_only",
+      "description": "일반 학습 모드"
+    },
+    {
+      "itemId": "im:21",
+      "mode": "strict_semantic",
+      "answer": "커튼(스크린)을 걷는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:21",
+      "mode": "strict_semantic",
+      "answer": "커튼을 친다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "커튼을 걷는 대신 침",
+      "expectedContradictions": [
+        "close-curtain"
+      ]
+    },
+    {
+      "itemId": "im:21",
+      "mode": "concept",
+      "answer": "스크린을 걷어 준다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "스크린만 씀"
+    },
+    {
+      "itemId": "im:21",
+      "mode": "near_verbatim",
+      "answer": "스크린을 걷는다.",
+      "expectedStatus": "partial",
+      "case": "paraphrase",
+      "description": "원문 암기: 커튼 생략으로 유사도 부족"
+    },
+    {
+      "itemId": "im:22",
+      "mode": "strict_semantic",
+      "answer": "손소독제로 손위생을 실시한다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:22",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 소독한다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "같은 뜻 다른 표현"
+    },
+    {
+      "itemId": "im:22",
+      "mode": "strict_semantic",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "손소독제 대신 물·비누 손씻기",
+      "expectedContradictions": [
+        "wash-instead"
+      ]
+    },
+    {
+      "itemId": "im:22",
+      "mode": "strict_semantic",
+      "answer": "손위생을 실시한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "손소독제 누락",
+      "expectedMissingConcepts": [
+        "rub-agent"
+      ]
+    },
+    {
+      "itemId": "im:23",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. (주사바늘은 뚜껑을 되씌우지 않은 채 손상성폐기물 전용용기에 버리고 사용했던 알코올솜과 주사기는 일반 의료 폐기물 전용용기에 버린다)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:23",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리하고, 바늘은 리캡하지 않고 손상성 폐기물 용기에, 알코올솜과 주사기는 일반의료폐기물 용기에 버린다.",
+      "expectedStatus": "correct",
+      "case": "paraphrase",
+      "description": "되씌우지 않음→리캡하지 않음"
+    },
+    {
+      "itemId": "im:23",
+      "mode": "strict_semantic",
+      "answer": "주사바늘은 뚜껑을 다시 씌운 후 손상성폐기물 용기에 버리고 알코올솜과 주사기는 일반의료폐기물 용기에 버린다. 사용한 물품을 정리한다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "뚜껑을 다시 씌움(원문 금지)"
+    },
+    {
+      "itemId": "im:23",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다. 주사바늘과 주사기, 알코올솜은 모두 일반 의료 폐기물 용기에 버리고 뚜껑은 씌우지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "주사바늘을 일반 의료 폐기물에 버림",
+      "expectedContradictions": [
+        "needle-general"
+      ]
+    },
+    {
+      "itemId": "im:23",
+      "mode": "strict_semantic",
+      "answer": "사용한 물품을 정리한다.",
+      "expectedStatus": "incorrect",
+      "case": "missing_detail",
+      "description": "핵심(뚜껑 되씌우지 않음)과 분리 배출 누락"
+    },
+    {
+      "itemId": "im:24",
+      "mode": "near_verbatim",
+      "answer": "물과 비누로 손을 씻는다.",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:24",
+      "mode": "strict_semantic",
+      "answer": "손을 씻지 않는다.",
+      "expectedStatus": "incorrect",
+      "case": "negation",
+      "description": "손씻기를 부정"
+    },
+    {
+      "itemId": "im:24",
+      "mode": "strict_semantic",
+      "answer": "알코올 손소독제로 손을 문질러 소독한다.",
+      "expectedStatus": "incorrect",
+      "case": "wrong_method",
+      "description": "물·비누 대신 손소독제",
+      "expectedContradictions": [
+        "rub-instead"
+      ]
+    },
+    {
+      "itemId": "im:24",
+      "mode": "strict_semantic",
+      "answer": "손위생을 한다.",
+      "expectedStatus": "partial",
+      "case": "core_only",
+      "description": "방법(물·비누) 누락",
+      "expectedMissingConcepts": [
+        "wash-method",
+        "soap-water"
+      ]
+    },
+    {
+      "itemId": "im:25",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 Chart 또는 EMR에 기록한다. (대상자명, 약명, 용량, 경로, 시간, 서명, 필요시 투약목적, 주사부위, 대상자의 반응, 투약 못한 이유)",
+      "expectedStatus": "correct",
+      "case": "verbatim",
+      "description": "원문 그대로"
+    },
+    {
+      "itemId": "im:25",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 EMR에 대상자명, 약명, 용량, 경로, 시간, 서명, 주사부위, 대상자의 반응을 기록한다.",
+      "expectedStatus": "correct",
+      "case": "condition",
+      "description": "정규 투약·투약함 상황",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "prn_medication": false,
+            "medication_not_given": false
+          }
+        }
+      }
+    },
+    {
+      "itemId": "im:25",
+      "mode": "strict_semantic",
+      "answer": "투약카드를 보면서 EMR에 대상자명, 약명, 용량, 경로, 시간, 서명, 주사부위, 대상자의 반응을 기록한다.",
+      "expectedStatus": "partial",
+      "case": "missing_detail",
+      "description": "원문 암기(상황 없음): 조건부 항목 누락",
+      "expectedMissingConcepts": [
+        "rec-prn-purpose",
+        "rec-not-given"
+      ]
+    },
+    {
+      "itemId": "im:25",
+      "mode": "strict_semantic",
+      "answer": "EMR에 대상자명, 약명, 용량, 경로, 시간, 서명, 대상자의 반응을 기록한다.",
+      "expectedStatus": "partial",
+      "case": "condition",
+      "description": "필요시 투약 상황: 투약목적·주사부위·투약카드 참고 누락",
+      "context": {
+        "scenario": {
+          "conditions": {
+            "prn_medication": true,
+            "medication_not_given": false
+          }
+        }
+      },
+      "expectedMissingConcepts": [
+        "view-card",
+        "rec-prn-purpose",
+        "rec-site"
+      ]
+    }
+  ]
+}

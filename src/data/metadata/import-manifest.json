@@ -1,0 +1,120 @@
+{
+  "rawPath": "data/raw/nursing_step_database.json",
+  "rawSha256": "8f18bea1fe5f470c4547cee0602d41502ec1717aae03d87c660a3d2074100d44",
+  "schemaVersion": "1.0.0",
+  "skillOrder": [
+    "oral",
+    "im",
+    "sc-bst",
+    "sc",
+    "id",
+    "iv",
+    "transfusion"
+  ],
+  "files": [
+    {
+      "path": "skills/oral.json",
+      "rawPointer": "/skills/0 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/oral.json",
+      "rawPointer": "/skills/0/emr"
+    },
+    {
+      "path": "rubrics/oral.json",
+      "rawPointer": "/skills/0/rubric"
+    },
+    {
+      "path": "skills/im.json",
+      "rawPointer": "/skills/1 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/im.json",
+      "rawPointer": "/skills/1/emr"
+    },
+    {
+      "path": "rubrics/im.json",
+      "rawPointer": "/skills/1/rubric"
+    },
+    {
+      "path": "skills/sc-bst.json",
+      "rawPointer": "/skills/2 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/sc-bst.json",
+      "rawPointer": "/skills/2/emr"
+    },
+    {
+      "path": "rubrics/sc-bst.json",
+      "rawPointer": "/skills/2/rubric"
+    },
+    {
+      "path": "skills/sc.json",
+      "rawPointer": "/skills/3 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/sc.json",
+      "rawPointer": "/skills/3/emr"
+    },
+    {
+      "path": "rubrics/sc.json",
+      "rawPointer": "/skills/3/rubric"
+    },
+    {
+      "path": "skills/id.json",
+      "rawPointer": "/skills/4 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/id.json",
+      "rawPointer": "/skills/4/emr"
+    },
+    {
+      "path": "rubrics/id.json",
+      "rawPointer": "/skills/4/rubric"
+    },
+    {
+      "path": "skills/iv.json",
+      "rawPointer": "/skills/5 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/iv.json",
+      "rawPointer": "/skills/5/emr"
+    },
+    {
+      "path": "rubrics/iv.json",
+      "rawPointer": "/skills/5/rubric"
+    },
+    {
+      "path": "skills/transfusion.json",
+      "rawPointer": "/skills/6 (emr, rubric 제외)"
+    },
+    {
+      "path": "emr/transfusion.json",
+      "rawPointer": "/skills/6/emr"
+    },
+    {
+      "path": "rubrics/transfusion.json",
+      "rawPointer": "/skills/6/rubric"
+    },
+    {
+      "path": "written-exam/written-exam.json",
+      "rawPointer": "/writtenExam"
+    },
+    {
+      "path": "sources/sources.json",
+      "rawPointer": "/sources"
+    },
+    {
+      "path": "metadata/review-issues.json",
+      "rawPointer": "/reviewIssues"
+    },
+    {
+      "path": "metadata/handwritten-annotations.json",
+      "rawPointer": "/handwrittenAnnotations"
+    },
+    {
+      "path": "metadata/database.json",
+      "rawPointer": "/{schemaVersion, project, language, sourcePolicy, settings, validation}"
+    }
+  ]
+}

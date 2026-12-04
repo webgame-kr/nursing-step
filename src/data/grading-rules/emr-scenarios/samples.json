@@ -1,0 +1,46 @@
+{
+  "notice": "채점 엔진 확인용 가상 사례입니다. 실제 환자·처방이 아니며, 약물명·용량은 임상 기준이 아닙니다. R-I Scale 값에서 계산한 투여량이 아닙니다(자료집에 R-I Scale 표 없음).",
+  "scenarios": [
+    {
+      "id": "im-case-1",
+      "skillId": "im",
+      "fictional": true,
+      "description": "가상 사례: 대상자 홍길동, 처방 약물A 50mg 근육주사, 오전 9시, 우측 둔부의 복면 부위에 주사, 주사 후 특이 반응 없음, 기록자 김간호.",
+      "conditions": { "prn_medication": false, "medication_not_given": false },
+      "values": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "약물A", "expressions": ["약물a"], "conflicting": ["약물b", "약물c"] },
+        "dose": { "kind": "quantity", "display": "50mg", "value": 50, "unit": "mg" },
+        "route": { "kind": "text", "display": "근육주사(IM)", "expressions": ["근육주사", "근육 주사", "근육*투여", "im", "근주"], "conflicting": ["피하", "정맥", "iv", "sc", "경구", "po", "피내"] },
+        "time": { "kind": "time", "display": "09:00", "hour": 9, "minute": 0 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "injection-site": { "kind": "text", "display": "우측 둔부의 복면 부위", "expressions": ["우측*둔부*복면", "오른쪽*둔부*복면", "우측*복면", "rt*복면"], "conflicting": ["좌측", "왼쪽", "배면", "삼각근", "대퇴"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없", "특이*소견*없"] }
+      },
+      "unconfirmedReactions": [
+        { "label": "발적", "expressions": ["발적"] },
+        { "label": "통증 호소", "expressions": ["통증*호소", "통증*있"] }
+      ]
+    },
+    {
+      "id": "sc-bst-case-1",
+      "skillId": "sc-bst",
+      "fictional": true,
+      "description": "가상 사례: 대상자 홍길동, 오전 7시 30분 간이 혈당 182mg/dL, 처방에 따라 인슐린A 4U 피하주사(가상 처방값), 좌측 복부, 특이 반응 없음, 기록자 김간호.",
+      "conditions": { "prn_medication": false, "medication_not_given": false },
+      "values": {
+        "patient-name": { "kind": "text", "display": "홍길동", "expressions": ["홍길동"] },
+        "drug": { "kind": "text", "display": "인슐린A", "expressions": ["인슐린a"], "conflicting": ["인슐린b"] },
+        "dose": { "kind": "quantity", "display": "4U", "value": 4, "unit": "u", "contextExpressions": ["인슐린", "용량", "투여"] },
+        "route": { "kind": "text", "display": "피하주사(SC)", "expressions": ["피하주사", "피하 주사", "피하*투여", "sc", "sq"], "conflicting": ["근육", "im", "정맥", "iv", "피내"] },
+        "time": { "kind": "time", "display": "07:30", "hour": 7, "minute": 30 },
+        "signature": { "kind": "signature", "display": "김간호(서명)", "expressions": ["김간호", "서명"] },
+        "injection-site": { "kind": "text", "display": "좌측 복부", "expressions": ["좌측*복부", "왼쪽*복부", "lt*복부", "좌측*복근", "좌*복부"], "conflicting": ["우측", "오른쪽", "삼각근", "대퇴", "둔부"] },
+        "patient-response": { "kind": "text", "display": "특이 반응 없음", "expressions": ["특이*반응*없", "특이사항*없", "이상*반응*없", "반응*없"] },
+        "glucose-result": { "kind": "quantity", "display": "182mg/dL", "value": 182, "unit": "mg/dl" },
+        "insulin-dose": { "kind": "quantity", "display": "4U", "value": 4, "unit": "u", "contextExpressions": ["인슐린", "투여", "용량"] }
+      },
+      "unconfirmedReactions": [{ "label": "저혈당 증상", "expressions": ["저혈당*증상", "식은땀", "떨림"] }]
+    }
+  ]
+}

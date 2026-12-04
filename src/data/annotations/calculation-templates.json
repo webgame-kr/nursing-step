@@ -1,0 +1,26 @@
+[
+  {
+    "key": "drops-per-minute",
+    "label": "분당 방울 수",
+    "topicId": "iv-rate",
+    "relatedItemIds": [],
+    "formulaStatus": "source_formula",
+    "inputs": [
+      { "key": "volumeMl", "unit": "ml" },
+      { "key": "dropFactorGttPerMl", "unit": "gtt/ml" },
+      { "key": "durationMinutes", "unit": "분" }
+    ],
+    "resultUnit": "gtt/min",
+    "roundingStatus": "question_dependent"
+  },
+  {
+    "key": "hourly-volume",
+    "label": "시간당 주입량(주입펌프 설정)",
+    "topicId": null,
+    "relatedItemIds": ["iv:31", "iv:33"],
+    "formulaStatus": "no_source_formula",
+    "inputs": [],
+    "resultUnit": null,
+    "roundingStatus": "not_applicable"
+  }
+]

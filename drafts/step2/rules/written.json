@@ -1,0 +1,266 @@
+{
+  "rights6": {
+    "requiredConcepts": [
+      { "label": "정확한 대상자", "acceptedExpressions": ["대상자", "환자"] },
+      { "label": "정확한 약물", "acceptedExpressions": ["약물", "약명", "약 이름", "약품"] },
+      { "label": "정확한 용량", "acceptedExpressions": ["용량", "투여량"] },
+      { "label": "정확한 경로", "acceptedExpressions": ["경로"] },
+      { "label": "정확한 시간", "acceptedExpressions": ["시간"] },
+      { "label": "정확한 기록", "acceptedExpressions": ["기록"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral-education": {
+    "requiredConcepts": [
+      { "label": "잊은 약을 한꺼번에 복용하지 않음", "acceptedExpressions": ["한꺼번에 복용하지", "한꺼번에 먹지", "같이 복용하지", "함께 복용하지", "한번에 복용하지"] },
+      { "label": "쓴 약은 얼음조각·박하사탕으로 미각을 둔하게", "acceptedExpressions": ["얼음", "박하사탕"] },
+      { "label": "위액에 비활성화되는 약은 갈거나 캡슐 제거하지 않음", "acceptedExpressions": ["가루로 복용하지", "갈지 않", "갈아서 복용하지", "캡슐을 제거하지", "캡슐을 벗기지", "분쇄하지"] },
+      { "label": "자극적인 약물은 물로 희석", "acceptedExpressions": ["물로 희석", "희석하여 복용", "희석해서 복용"] },
+      { "label": "공복보다 식간 또는 식후", "acceptedExpressions": ["식간 또는 식후", "식후", "식간"] },
+      { "label": "염산·철분제제는 빨대 사용", "acceptedExpressions": ["빨대"] },
+      { "label": "복용 후 물이나 구강세척제로 헹굼", "acceptedExpressions": ["헹구", "헹궈", "헹군", "구강 세척"] }
+    ],
+    "contradictions": ["가루로 복용한다", "갈아서 복용한다", "갈아서 먹인다", "공복에 복용한다", "한꺼번에 복용한다", "한꺼번에 복용하게 한다"],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "oral-contra": {
+    "requiredConcepts": [
+      { "label": "연하곤란", "acceptedExpressions": ["연하곤란", "연하 곤란", "삼킴곤란", "삼킴 곤란"] },
+      { "label": "무의식", "acceptedExpressions": ["무의식", "의식이 없"] },
+      { "label": "금식", "acceptedExpressions": ["금식", "npo"] },
+      { "label": "소화기 장애", "acceptedExpressions": ["소화기 장애", "소화기계 장애"] },
+      { "label": "오심 및 구토", "acceptedExpressions": ["오심*구토", "구토*오심"] },
+      { "label": "구강수술 및 외상", "acceptedExpressions": ["구강수술", "구강 외상", "구강*외상"] },
+      { "label": "구강투여 거절", "acceptedExpressions": ["거절", "거부"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "sc-equipment": {
+    "requiredConcepts": [
+      { "label": "주사기", "acceptedExpressions": ["주사기"] },
+      { "label": "바늘", "acceptedExpressions": ["바늘"] },
+      { "label": "각도", "acceptedExpressions": ["각도"] }
+    ],
+    "numericConstraints": [
+      { "label": "주사기 용량", "unit": "ml", "min": 1, "max": 3 },
+      { "label": "바늘 규격", "unit": "g", "min": 23, "max": 27 },
+      { "label": "바늘 길이", "unit": "인치", "min": 0.5, "max": 0.625 },
+      { "label": "주사 각도", "unit": "도", "min": 45, "max": 90 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "바늘 길이 1/2~5/8인치는 분수 그대로 쓰거나 0.5~0.625인치로 써야 인정된다."
+  },
+  "im-equipment": {
+    "requiredConcepts": [
+      { "label": "성인", "acceptedExpressions": ["성인"] },
+      { "label": "소아나 유아", "acceptedExpressions": ["소아", "유아"] }
+    ],
+    "numericConstraints": [
+      { "label": "성인 주사기 용량", "unit": "ml", "min": 3, "max": 10 },
+      { "label": "성인 바늘 규격", "unit": "g", "min": 21, "max": 23 },
+      { "label": "소아·유아 주사기 용량", "unit": "ml", "min": 1, "max": 5 },
+      { "label": "소아·유아 바늘 규격", "unit": "g", "min": 23, "max": 26 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "수치가 성인/소아 중 어느 쪽에 붙었는지는 자동 판정하지 않는다. 성인과 소아 값을 바꿔 쓴 답은 수동 확인 필요."
+  },
+  "id-equipment": {
+    "requiredConcepts": [
+      { "label": "주사기", "acceptedExpressions": ["주사기"] },
+      { "label": "바늘", "acceptedExpressions": ["바늘"] }
+    ],
+    "numericConstraints": [
+      { "label": "주사기 용량", "unit": "ml", "value": 1 },
+      { "label": "바늘 규격", "unit": "g", "min": 26, "max": 27 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "im-sites": {
+    "requiredConcepts": [
+      { "label": "배둔부위", "acceptedExpressions": ["배둔", "둔부의 배면"] },
+      { "label": "측둔부위(중둔근)", "acceptedExpressions": ["측둔", "중둔근", "둔부의 복면"] },
+      { "label": "외측광근", "acceptedExpressions": ["외측광근"] },
+      { "label": "장골능", "acceptedExpressions": ["장골능"] },
+      { "label": "후상장골극", "acceptedExpressions": ["후상장골극"] },
+      { "label": "대전자", "acceptedExpressions": ["대전자"] },
+      { "label": "전상장골극", "acceptedExpressions": ["전상장골극"] },
+      { "label": "4등분 상외측", "acceptedExpressions": ["상외측"] },
+      { "label": "외측광근 가운데 1/3", "acceptedExpressions": ["1/3", "3등분", "삼등분"] },
+      { "label": "자세: 엎드림", "acceptedExpressions": ["엎드리", "복위"] },
+      { "label": "자세: 측위", "acceptedExpressions": ["측위"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "부위별 기준·자세의 짝이 맞는지는 자동 판정하지 않는다. 대퇴직근·삼각근·삼두근은 '이 밖에'로 제시되어 필수에서 뺐다."
+  },
+  "im-contra": {
+    "requiredConcepts": [
+      { "label": "통증·경결 부위 근육", "acceptedExpressions": ["경결"] },
+      { "label": "피부 찰과상", "acceptedExpressions": ["찰과상"] },
+      { "label": "신경이나 골 조직 손상부위", "acceptedExpressions": ["신경이나 골", "신경*손상", "골*손상"] },
+      { "label": "화농 괴사부위", "acceptedExpressions": ["화농"] },
+      { "label": "조직 괴사를 일으킬 수 있는 약물", "acceptedExpressions": ["괴사를 일으킬", "괴사*약물", "괴사를 유발"] },
+      { "label": "혈액응고 장애 대상자", "acceptedExpressions": ["혈액응고", "응고 장애", "응고장애"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "sc-sites": {
+    "requiredConcepts": [
+      { "label": "상지의 외측", "acceptedExpressions": ["상지", "팔의 외측", "팔 바깥"] },
+      { "label": "대퇴의 안쪽", "acceptedExpressions": ["대퇴", "허벅지"] },
+      { "label": "복부", "acceptedExpressions": ["복부"] },
+      { "label": "견갑골 부위", "acceptedExpressions": ["견갑골", "견갑"] },
+      { "label": "둔부", "acceptedExpressions": ["둔부", "엉덩이"] },
+      { "label": "주사 부위 회전(교대)", "acceptedExpressions": ["회전", "교대", "돌아가며", "번갈아"] },
+      { "label": "피부를 집은 높이의 1/2 = 삽입 길이", "acceptedExpressions": ["1/2", "절반", "2분의 1", "이분의 일"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문 flag: 대퇴 안쪽 등 부위와 삽입 길이는 실제 임상 적용 전 기구/기관 지침 확인. 학교 시험 대비용 채점."
+  },
+  "fasting-glucose": {
+    "numericConstraints": [
+      { "label": "공복 혈당 정상 범위", "unit": "mg/dl", "min": 70, "max": 110 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "자료집 기준값. 임상 진단 기준과 혼용 금지(원문 flag)."
+  },
+  "id-sites": {
+    "requiredConcepts": [
+      { "label": "전박의 내측", "acceptedExpressions": ["전박", "아래팔 안쪽", "팔 안쪽"] },
+      { "label": "흉곽 상부", "acceptedExpressions": ["흉곽"] },
+      { "label": "견갑골 아래쪽", "acceptedExpressions": ["견갑골", "견갑"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id-contra": {
+    "requiredConcepts": [
+      { "label": "찰과상", "acceptedExpressions": ["찰과상"] },
+      { "label": "국소적 염증", "acceptedExpressions": ["염증"] },
+      { "label": "부종", "acceptedExpressions": ["부종"] },
+      { "label": "반흔", "acceptedExpressions": ["반흔", "흉터"] },
+      { "label": "소양감", "acceptedExpressions": ["소양감", "가려움", "가려운"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "id-reading": {
+    "requiredConcepts": [
+      { "label": "양성", "acceptedExpressions": ["양성"] },
+      { "label": "의양성", "acceptedExpressions": ["의양성"] },
+      { "label": "음성", "acceptedExpressions": ["음성"] },
+      { "label": "경결의 크기로 판정", "acceptedExpressions": ["경결"] },
+      { "label": "양성 기준: 이상", "acceptedExpressions": ["이상"] },
+      { "label": "음성 기준: 미만", "acceptedExpressions": ["미만"] }
+    ],
+    "numericConstraints": [
+      { "label": "양성 기준", "unit": "cm", "value": 1 },
+      { "label": "의양성 범위", "unit": "cm", "min": 0.5, "max": 0.9 },
+      { "label": "음성 기준", "unit": "cm", "value": 0.5 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "수치가 어느 판정에 붙었는지는 자동 판정하지 않는다. 특정 학교 시험 기준(원문 flag)."
+  },
+  "id-reading-time": {
+    "requiredConcepts": [
+      { "label": "알러지 반응검사", "acceptedExpressions": ["알러지", "알레르기", "skin test"] },
+      { "label": "결핵 반응검사", "acceptedExpressions": ["결핵", "투베르쿨린", "ppd"] }
+    ],
+    "numericConstraints": [
+      { "label": "알러지 반응검사 판독시간", "unit": "분", "min": 15, "max": 20 },
+      { "label": "결핵 반응검사 판독시간", "unit": "시간", "min": 48, "max": 72 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "eye": {
+    "requiredConcepts": [
+      { "label": "위를 보면 눈을 덜 깜빡임", "acceptedExpressions": ["깜빡", "깜박"] },
+      { "label": "각막이 상안검에 의해 보호", "acceptedExpressions": ["각막"] },
+      { "label": "약물이 코나 인두로 흐르는 것 예방", "acceptedExpressions": ["인두", "코로 흘러", "코로 넘어"] },
+      { "label": "체순환 흡수 방지", "acceptedExpressions": ["체순환", "전신 순환", "전신으로 흡수"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "ear": {
+    "requiredConcepts": [
+      { "label": "성인", "acceptedExpressions": ["성인"] },
+      { "label": "성인: 후상방", "acceptedExpressions": ["후상방", "뒤쪽 위", "위쪽 뒤", "뒤위", "위뒤"] },
+      { "label": "영아", "acceptedExpressions": ["영아"] },
+      { "label": "영아: 후하방", "acceptedExpressions": ["후하방", "뒤쪽 아래", "아래쪽 뒤", "뒤아래", "아래뒤"] }
+    ],
+    "contradictions": ["성인은 후하방", "성인 후하방", "성인은 뒤쪽 아래", "영아는 후상방", "영아 후상방", "영아는 뒤쪽 위"],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "vaginal": {
+    "requiredConcepts": [
+      { "label": "앙와위로 누워 있기", "acceptedExpressions": ["앙와위", "바로 누", "바로 눕", "똑바로 누", "똑바로 눕"] },
+      { "label": "둔부 밑에 베개", "acceptedExpressions": ["베개"] },
+      { "label": "둔부 상승", "acceptedExpressions": ["둔부를 상승", "둔부*올", "엉덩이*올", "둔부*상승", "엉덩이*높"] },
+      { "label": "용해된 약물이 후원개로 흘러 들어가도록", "acceptedExpressions": ["후원개", "posterior fornix"] }
+    ],
+    "numericConstraints": [
+      { "label": "누워 있는 시간", "unit": "분", "min": 5, "max": 10 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "rectal": {
+    "requiredConcepts": [
+      { "label": "좌측위", "acceptedExpressions": ["좌측위", "왼쪽으로 누", "왼쪽으로 눕", "좌측으로 누", "좌측으로 눕", "왼쪽 옆으로", "왼쪽 측위", "좌측 측위"] },
+      { "label": "우측 다리 굴곡", "acceptedExpressions": ["우측 다리를 굴곡", "우측 다리*구부", "오른쪽 다리*굴곡", "오른쪽 다리*구부", "오른 다리*구부"] },
+      { "label": "S상 결장", "acceptedExpressions": ["s상 결장", "에스상 결장", "s자 결장", "s결장"] },
+      { "label": "직장보다 낮아짐", "acceptedExpressions": ["낮아", "낮게", "낮은"] }
+    ],
+    "contradictions": ["우측위", "오른쪽으로 누", "오른쪽으로 눕", "좌측 다리를 굴곡", "왼쪽 다리를 구부"],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "powder": {
+    "requiredConcepts": [
+      { "label": "살짝 두드리듯 바름", "acceptedExpressions": ["두드리", "두드려"] },
+      { "label": "수분이 많으면 뭉쳐 덩어리가 됨", "acceptedExpressions": ["뭉쳐", "덩어리", "뭉침", "뭉친"] },
+      { "label": "수분을 완전히 건조시킨 후 바름", "acceptedExpressions": ["건조 시킨 후", "건조시킨 후", "건조 후", "말린 후", "말리고"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "iv-sites": {
+    "requiredConcepts": [
+      { "label": "성인", "acceptedExpressions": ["성인"] },
+      { "label": "성인 채취: 척측피정맥", "acceptedExpressions": ["척측피정맥"] },
+      { "label": "성인 채취: 중척골정맥", "acceptedExpressions": ["중척골정맥"] },
+      { "label": "성인 수액: 중수정맥", "acceptedExpressions": ["중수정맥"] },
+      { "label": "성인 수액: 요측피정맥", "acceptedExpressions": ["요측피정맥"] },
+      { "label": "영아", "acceptedExpressions": ["영아"] },
+      { "label": "영아 채취: 외경정맥", "acceptedExpressions": ["외경정맥"] },
+      { "label": "영아 채취: 대퇴정맥", "acceptedExpressions": ["대퇴정맥"] },
+      { "label": "영아 수액: 두피정맥", "acceptedExpressions": ["두피정맥"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "원문 flag: 해부학 용어/오탈자 재확인 권장(예: 중척골정맥). 원문 용어 그대로만 인정한다. 채취/수액 구분 짝은 자동 판정하지 않는다."
+  },
+  "iv-rate": {
+    "requiredConcepts": [
+      { "label": "전체 주입량", "acceptedExpressions": ["주입량", "총 주입량", "총량"] },
+      { "label": "방울수/cc", "acceptedExpressions": ["방울수", "gtt"] },
+      { "label": "주입 시간(분)", "acceptedExpressions": ["시간"] }
+    ],
+    "numericConstraints": [
+      { "label": "계산 결과(분당 방울 수)", "unit": "gtt/min", "value": 33.3, "tolerance": 0.35 }
+    ],
+    "reviewStatus": "draft_needs_instructor_review",
+    "note": "자료집 예시 결과는 약 33.3방울/분. 반올림 규칙은 문제에 따라 다르므로(원문 roundingRule) 33과 33.3을 모두 인정한다."
+  },
+  "iv-complications": {
+    "requiredConcepts": [
+      { "label": "국소감염", "acceptedExpressions": ["국소감염", "국소 감염"] },
+      { "label": "침윤", "acceptedExpressions": ["침윤"] },
+      { "label": "정맥염", "acceptedExpressions": ["정맥염"] },
+      { "label": "순환과잉", "acceptedExpressions": ["순환과잉", "순환 과잉", "순환과부하", "순환 과부하"] },
+      { "label": "색전증", "acceptedExpressions": ["색전"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  },
+  "stopcock": {
+    "requiredConcepts": [
+      { "label": "정맥을 통해", "acceptedExpressions": ["정맥"] },
+      { "label": "2가지 이상의 약물", "acceptedExpressions": ["2가지 이상", "두 가지 이상", "2개 이상", "두 개 이상", "여러 약물", "여러 가지 약물"] },
+      { "label": "지속적 또는 간헐적 투여", "acceptedExpressions": ["지속적 또는 간헐적", "지속적*간헐적", "간헐적*지속적"] }
+    ],
+    "reviewStatus": "draft_needs_instructor_review"
+  }
+}
