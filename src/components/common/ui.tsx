@@ -17,7 +17,7 @@ const STATUS_STYLE: Record<ResultStatus, { cls: string; icon: ReactNode }> = {
 export function StatusBadge({ status, label }: { status: ResultStatus; label?: string }) {
   const s = STATUS_STYLE[status];
   return (
-    <span className={`inline-flex items-center gap-1 whitespace-nowrap rounded border px-1.5 py-0.5 text-xs font-semibold ${s.cls}`}>
+    <span className={`inline-flex max-w-full items-center gap-1 break-keep rounded border px-1.5 py-0.5 text-xs font-semibold ${s.cls}`}>
       {s.icon}
       {label ?? RESULT_STATUS_LABELS[status]}
     </span>
