@@ -5,6 +5,7 @@ import type {
   DatabaseMetadataFileSchema,
   RecordKindSchema,
   RelatedRecordsFileSchema,
+  InjectionSitesFileSchema,
   RIScaleFileSchema,
   SkillAreasFileSchema,
   SkillMetaFileSchema,
@@ -80,6 +81,8 @@ export type BranchScenario = z.infer<typeof BranchScenariosFileSchema>[number];
 export type ItemSubconcepts = z.infer<typeof SubconceptsFileSchema>[number];
 export type RecordKind = z.infer<typeof RecordKindSchema>;
 export type RelatedRecord = z.infer<typeof RelatedRecordsFileSchema>[number];
+export type InjectionSiteGuide = z.infer<typeof InjectionSitesFileSchema>;
+export type InjectionSiteSkill = InjectionSiteGuide['skills'][number];
 export type RIScale = z.infer<typeof RIScaleFileSchema>[number];
 export type WrittenTopicMeta = z.infer<typeof WrittenTopicMetaFileSchema>[number];
 export type CalculationTemplate = z.infer<typeof CalculationTemplatesFileSchema>[number];

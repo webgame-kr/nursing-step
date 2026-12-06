@@ -4,6 +4,7 @@ import {
   CalculationTemplatesFileSchema,
   DatabaseMetadataFileSchema,
   HandwrittenAnnotationsFileSchema,
+  InjectionSitesFileSchema,
   ImportManifestSchema,
   NormalizedEMRFileSchema,
   NormalizedRubricFileSchema,
@@ -23,6 +24,7 @@ import { zodToIssues, type ValidationIssue } from './validation/format';
 
 import branchScenarios from './annotations/branch-scenarios.json';
 import calculationTemplates from './annotations/calculation-templates.json';
+import injectionSites from './annotations/injection-sites.json';
 import relatedRecords from './annotations/related-records.json';
 import riScale from './annotations/ri-scale.json';
 import skillAreas from './annotations/skill-areas.json';
@@ -103,6 +105,7 @@ export interface Dataset {
     calculationTemplates: z.infer<typeof CalculationTemplatesFileSchema>;
     sourceDifferences: z.infer<typeof SourceDifferencesFileSchema>;
     skillMeta: z.infer<typeof SkillMetaFileSchema>;
+    injectionSites: z.infer<typeof InjectionSitesFileSchema>;
   };
 }
 
@@ -131,6 +134,11 @@ export const dataset: Dataset = {
       parse(`${annotationsDir}/calculation-templates.json`, CalculationTemplatesFileSchema, calculationTemplates) ?? [],
     sourceDifferences: parse(`${annotationsDir}/source-differences.json`, SourceDifferencesFileSchema, sourceDifferences) ?? [],
     skillMeta: parse(`${annotationsDir}/skill-meta.json`, SkillMetaFileSchema, skillMeta) ?? [],
+    injectionSites: parse(`${annotationsDir}/injection-sites.json`, InjectionSitesFileSchema, injectionSites) ?? {
+      skills: [],
+      noSiteSkillIds: [],
+      memos: [],
+    },
   },
 };
 

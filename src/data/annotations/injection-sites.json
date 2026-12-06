@@ -1,0 +1,61 @@
+{
+  "skills": [
+    {
+      "skillId": "im",
+      "summary": {
+        "site": { "itemId": "im:9", "quote": "배둔근, 측둔근, 외측광근 등" },
+        "angle": { "itemId": "im:14", "quote": "주사바늘(주로 23G)을 90°각도로" },
+        "cleanse": { "itemId": "im:12", "quote": "안에서 밖으로 직경 5-8cm 정도 원을 그리면서" }
+      },
+      "itemIds": ["im:9", "im:10", "im:12", "im:13", "im:14", "im:15", "im:17", "im:18"],
+      "writtenTopicIds": ["im-sites", "im-contra"]
+    },
+    {
+      "skillId": "sc-bst",
+      "summary": {
+        "site": { "itemId": "sc-bst:25", "quote": "주사부위(삼각근, 대퇴근, 복근 등)" },
+        "angle": { "itemId": "sc-bst:29", "quote": "45°~90°각도로 1.5cm 가량" },
+        "cleanse": { "itemId": "sc-bst:27", "quote": "중심에서 가장자리로 직경 5-8cm 정도의 원을 그리며" }
+      },
+      "itemIds": ["sc-bst:24", "sc-bst:25", "sc-bst:27", "sc-bst:28", "sc-bst:29", "sc-bst:31", "sc-bst:32"],
+      "writtenTopicIds": ["sc-sites", "sc-equipment"]
+    },
+    {
+      "skillId": "sc",
+      "summary": {
+        "site": { "itemId": "sc:9", "quote": "주사부위(삼각근, 대퇴근, 복근 등)" },
+        "angle": { "itemId": "sc:13", "quote": "45°~90°각도로 1.5cm 가량" },
+        "cleanse": { "itemId": "sc:11", "quote": "중심에서 가장자리로 직경 5-8cm 정도의 원을 그리며" }
+      },
+      "itemIds": ["sc:8", "sc:9", "sc:11", "sc:12", "sc:13", "sc:15", "sc:16"],
+      "writtenTopicIds": ["sc-sites", "sc-equipment"]
+    },
+    {
+      "skillId": "id",
+      "summary": {
+        "site": { "itemId": "id:15", "quote": "전완의 내측면" },
+        "angle": { "itemId": "id:19", "quote": "10~15°각도" },
+        "cleanse": { "itemId": "id:17", "quote": "안에서 바깥쪽으로 직경 5-8cm 정도 둥글게" }
+      },
+      "itemIds": ["id:15", "id:17", "id:18", "id:19", "id:23", "id:28"],
+      "writtenTopicIds": ["id-sites", "id-contra"]
+    },
+    {
+      "skillId": "iv",
+      "summary": {
+        "site": { "itemId": "iv:17", "quote": "정맥이 곧고 길게 두드러진 부위를 주사부위로 선정" },
+        "angle": { "itemId": "iv:21", "quote": "15-30° 각도로 혈류방향을 따라" },
+        "cleanse": { "itemId": "iv:19", "quote": "중심에서 가장자리로 직경 5-8cm의 원을 그리며 적어도 30초간" }
+      },
+      "itemIds": ["iv:16", "iv:17", "iv:19", "iv:21"],
+      "writtenTopicIds": ["iv-sites"]
+    }
+  ],
+  "noSiteSkillIds": ["oral", "transfusion"],
+  "memos": [
+    "근육주사 부위 이름이 출처마다 다르다: 체크리스트 9번은 \"배둔근, 측둔근\", 10번은 \"둔부의 배면/복면 부위\", 수기 자료는 \"배둔부위, 측둔부위(중둔근)\". 원문대로 각각 둔다.",
+    "주사 후 처치: 근육주사 18번은 \"가볍게 문질러 준다\", 피하주사와 피내주사는 \"마사지하지 않는다\".",
+    "정맥 이름(척측피정맥 등)은 수기 자료에만 있고 정맥주사 체크리스트에는 없다.",
+    "각도: 근육 90° / 피하 45°~90° / 피내 10~15° / 정맥 15-30°."
+  ]
+}

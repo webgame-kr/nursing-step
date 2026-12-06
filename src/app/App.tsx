@@ -1,4 +1,4 @@
-import { ClipboardList, Code2, FileText, History, Home, MoreHorizontal, NotebookPen, PenLine, Settings, Timer, X } from 'lucide-react';
+import { ClipboardList, Code2, FileText, History, Home, MoreHorizontal, NotebookPen, PenLine, Settings, Syringe, Timer, X } from 'lucide-react';
 import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react';
 import { ErrorBoundary, LoadingState, StorageErrorBanner } from '../components/common/states';
 import { ToastHost } from '../components/common/toast';
@@ -18,6 +18,7 @@ const MockExamPage = lazy(() => import('../features/mock-exam/MockExamPage').the
 const MockResultPage = lazy(() => import('../features/mock-exam/MockResultPage').then((m) => ({ default: m.MockResultPage })));
 const PeerEvalPage = lazy(() => import('../features/peer/PeerEvalPage').then((m) => ({ default: m.PeerEvalPage })));
 const WrittenHomePage = lazy(() => import('../features/written-exam/WrittenHomePage').then((m) => ({ default: m.WrittenHomePage })));
+const InjectionSitesPage = lazy(() => import('../features/sites/InjectionSitesPage').then((m) => ({ default: m.InjectionSitesPage })));
 const ExamPage = lazy(() => import('../features/exam/ExamPage').then((m) => ({ default: m.ExamPage })));
 const RecordsPage = lazy(() => import('../features/records/RecordsPage').then((m) => ({ default: m.RecordsPage })));
 const ResultPage = lazy(() => import('../features/results/ResultPage').then((m) => ({ default: m.ResultPage })));
@@ -86,6 +87,7 @@ const NAV: NavItem[] = [
   { route: { page: 'learn' }, label: '실습 학습', short: '실습', icon: <ClipboardList size={18} aria-hidden />, match: ['learn', 'result'] },
   { route: { page: 'emr' }, label: 'EMR', short: 'EMR', icon: <FileText size={18} aria-hidden />, match: ['emr', 'emrCompare'] },
   { route: { page: 'writtenExam' }, label: '수기 시험', short: '수기', icon: <PenLine size={18} aria-hidden />, match: ['writtenExam'] },
+  { route: { page: 'sites' }, label: '주사부위 정리', short: '주사부위', icon: <Syringe size={18} aria-hidden />, match: ['sites'] },
   { route: { page: 'exam' }, label: '모의시험', short: '시험', icon: <Timer size={18} aria-hidden />, match: ['exam', 'mockResult', 'peer'] },
   { route: { page: 'wrong' }, label: '오답노트', short: '오답', icon: <NotebookPen size={18} aria-hidden />, match: ['wrong'] },
   { route: { page: 'records' }, label: '학습기록', short: '기록', icon: <History size={18} aria-hidden />, match: ['records'] },
@@ -293,6 +295,7 @@ export function App() {
                   {route.page === 'peer' && <PeerEvalPage />}
                   {route.page === 'wrong' && <WrongNotePage />}
                   {route.page === 'records' && <RecordsPage />}
+                  {route.page === 'sites' && <InjectionSitesPage />}
                   {route.page === 'settings' && <SettingsPage />}
                   {route.page === 'notFound' && <NotFound path={route.path} />}
                   {dev && <DevMenu route={route} />}

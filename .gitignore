@@ -10,3 +10,4 @@ blob-report/
 .vite/
 .DS_Store
 Thumbs.db
+exports/

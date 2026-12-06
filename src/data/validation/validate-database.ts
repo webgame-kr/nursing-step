@@ -165,6 +165,15 @@ export function validateDataset(ds: Dataset): ValidationIssue[] {
       add(`${ANN}/related-records.json`, r.itemId, `linkedEmrItemId ${r.linkedEmrItemId}가 이 실습의 EMR 항목이 아님`);
     }
   }
+  for (const s of ann.injectionSites.skills) {
+    const F = `${ANN}/injection-sites.json`;
+    for (const id of s.itemIds) if (!itemIn(s.skillId, id)) add(F, id, `${s.skillId}의 항목이 아님`);
+    for (const q of Object.values(s.summary)) {
+      if (!itemIn(s.skillId, q.itemId)) add(F, q.itemId, `${s.skillId}의 항목이 아님`);
+      else if (!(itemById.get(q.itemId)?.originalText ?? '').includes(q.quote)) add(F, q.itemId, `인용 "${q.quote}"가 원문에 없음`);
+    }
+    for (const t of s.writtenTopicIds) if (!topicIds.has(t)) add(F, t, '없는 수기 주제');
+  }
   for (const ri of ann.riScale) for (const id of ri.referencedByItemIds) if (!itemIn(ri.skillId, id)) add(`${ANN}/ri-scale.json`, id, `${ri.skillId}의 항목이 아님`);
   const metaTopicIds = ann.writtenTopicMeta.map((m) => m.topicId);
   for (const id of metaTopicIds) if (!topicIds.has(id)) add(`${ANN}/written-topics.json`, id, '없는 수기 주제');

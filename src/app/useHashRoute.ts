@@ -3,7 +3,7 @@ import { ALL_MODES, type StudyMode } from '../engine/learning/types';
 
 /**
  * 해시 경로. 정적 호스팅에서도 새로고침이 깨지지 않는다.
- * 사용자 화면: #/ · #/learn · #/learn/<skill> · #/learn/<skill>/<mode> · #/session/<id> · #/result/<id>
+ * 사용자 화면: #/ · #/sites · #/learn · #/learn/<skill> · #/learn/<skill>/<mode> · #/session/<id> · #/result/<id>
  *             #/emr · #/emr/<skill> · #/emr-compare · #/written-exam · #/written-exam/<topic>
  *             #/exam · #/mock/<examId> · #/mock-result/<examId> · #/peer · #/wrong · #/records · #/settings
  * 개발자 메뉴: #/dev · #/dev/overview · #/dev/skills/<skill> · #/dev/written/<topic> · #/dev/review · #/dev/grading
@@ -28,6 +28,8 @@ export type Route =
   | { page: 'peer' }
   | { page: 'wrong' }
   | { page: 'records' }
+  /** 실습별 주사부위 정리(원문 모음, 시험 중 접근 불가) */
+  | { page: 'sites' }
   | { page: 'settings' }
   | { page: 'dev' }
   | { page: 'overview' }
@@ -90,6 +92,8 @@ export function parseHash(hash: string): Route {
       return { page: 'wrong' };
     case 'records':
       return { page: 'records' };
+    case 'sites':
+      return { page: 'sites' };
     case 'settings':
       return { page: 'settings' };
     case 'dev':
@@ -135,6 +139,7 @@ export function hrefOf(route: Route): string {
     case 'exam':
     case 'wrong':
     case 'records':
+    case 'sites':
     case 'settings':
     case 'dev':
       return `#/${route.page}`;

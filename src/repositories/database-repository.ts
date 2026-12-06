@@ -9,6 +9,7 @@ import type {
   CalculationTemplate,
   ChecklistItem,
   EMRDefinition,
+  InjectionSiteGuide,
   ItemSubconcepts,
   RelatedRecord,
   ReviewIssue,
@@ -190,6 +191,11 @@ export function getRIScale(skillId: string): RIScale | undefined {
 
 export function getCalculationTemplates(): CalculationTemplate[] {
   return [...ds.annotations.calculationTemplates];
+}
+
+/** 실습별 주사부위 정리(원문 행·수기 주제 ID 참조 + 학습용 비교 메모) */
+export function getInjectionSiteGuide(): InjectionSiteGuide {
+  return ds.annotations.injectionSites;
 }
 
 export function getSourceDifferences(): SourceDifference[] {

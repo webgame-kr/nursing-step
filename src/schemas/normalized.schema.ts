@@ -193,3 +193,23 @@ export const SkillMetaFileSchema = z.array(
     })
     .strict(),
 );
+
+/** 실습별 주사부위 정리(학습용 모음). 원문은 ID로만 참조하고, quote는 그 행 원문에 그대로 있어야 한다 */
+const SiteQuoteSchema = z.object({ itemId: z.string().min(1), quote: z.string().min(1) }).strict();
+export const InjectionSitesFileSchema = z
+  .object({
+    skills: z.array(
+      z
+        .object({
+          skillId: z.string().min(1),
+          summary: z.object({ site: SiteQuoteSchema, angle: SiteQuoteSchema, cleanse: SiteQuoteSchema }).strict(),
+          itemIds: z.array(z.string().min(1)).min(1),
+          writtenTopicIds: z.array(z.string().min(1)),
+        })
+        .strict(),
+    ),
+    noSiteSkillIds: z.array(z.string().min(1)),
+    /** 학습용 비교 메모(원문 아님). 화면에서 원문과 구분해 보인다 */
+    memos: z.array(z.string().min(1)),
+  })
+  .strict();
